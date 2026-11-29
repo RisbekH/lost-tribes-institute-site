@@ -65,7 +65,7 @@ He grants that clay and flood stories are found all over the world and that one 
 
 Japhet's most daring video argues that Chinese New Year is a remembered Passover.[^jw-cny] The festival's name, 過年, *guò nián*, can be read as "passing over the Nian," a monster said to come at midnight for the children. The reunion dinner is for the household alone, as Exodus 12:3 asks for a lamb "for his family, one per household." Families wait up until midnight, as Israel did on the night of the Exodus (Exodus 12:29), and red goes on the doors. The festival's other name is 春節, the Spring Festival, and the Passover is a spring feast (Exodus 12:2).
 
-![A brown apartment door in Beijing with tall red couplets on both sides, a red banner across the top and a large red diamond with the character for blessing in the middle](https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_New_Year_couplets_on_a_door_in_Beijing_%2820220131125222%29.jpg?width=1000)
+![A brown apartment door in Beijing with tall red couplets on both sides, a red banner across the top and a large red diamond with the character for blessing in the middle](/images/backup/Chinese_New_Year_couplets_on_a_door_in_Beijing_20220131125222.jpg)
 
 *New Year couplets on a front door in Beijing, January 2022: red paper on both doorposts and across the top. Photo: N509FZ, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chinese_New_Year_couplets_on_a_door_in_Beijing_%2820220131125222%29.jpg).*
 
