@@ -2,13 +2,13 @@
 title: "The Luminous Religion and the People Who Would Not Forget"
 date: 2026-11-29
 author: Richard Hewitt (Risbek)
-summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 3 of 3 follows Japhet's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them."
+summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 3 of 3 checks Japhet's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them, and finds it reliable."
 draft: true
 ---
 
-Zechariah promised that God would sow Israel among the peoples, "and they shall remember me in far countries" (Zechariah 10:9). Moses promised that even if they were driven "unto the outmost parts of heaven, from thence will the LORD thy God gather thee" (Deuteronomy 30:4).
+Zechariah promised, "Though I sow them among the nations, they will remember Me in distant lands" (Zechariah 10:9). Moses promised, "Even if you have been banished to the farthest horizon, He will gather you and return you from there" (Deuteronomy 30:4).
 
-In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in far countries. Each was cut off. Each was nearly erased. Each kept its name.
+In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in distant lands. Each was cut off and nearly erased, and each kept its name. On all three, his work sits alongside research by others and by the Institute: Asahel Grant on the Church of the East, our own essay on Kaifeng, and the long Kerala tradition of Thomas. We checked him against the sources and found his accounts reliable, with a few slips in dates that we note along the way.
 
 ## The stone in Xi'an
 
@@ -24,7 +24,7 @@ One caution about Japhet's wider claims. In another video he says Christian text
 
 The Lost Tribes Institute is interested in this stone for a reason beyond Christian history. The Church of the East came from the Assyrian Christians of Mesopotamia and Persia, the region where the Ten Tribes were taken. In 1841 the American missionary doctor Asahel Grant published *The Nestorians; or, The Lost Tribes*, arguing that the mountain Christians of Kurdistan were themselves descendants of the exiles.[^grant] If he was right, the first teachers of the Messiah in China were not foreign at all in the deepest sense. They were Israel's own children, carrying Israel's Messiah to the people Isaiah called Sinim.
 
-The stone calls its faith "luminous." The prophets had promised exactly that. "The people that walked in darkness have seen a great light" (Isaiah 9:2). "The Gentiles shall come to thy light" (Isaiah 60:3). Simeon held the infant Yeshua and called him "a light to lighten the Gentiles, and the glory of thy people Israel" (Luke 2:32). Yeshua said, "I am the light of the world" (John 8:12). The monks from Persia chose the right word.
+The stone calls its faith "luminous." The prophets had promised exactly that. "The people walking in darkness have seen a great light" (Isaiah 9:2). "Nations will come to your light" (Isaiah 60:3). Simeon held the infant Yeshua and called him "a light for revelation to the Gentiles, and for glory to Your people Israel" (Luke 2:32). Yeshua said, "I am the light of the world" (John 8:12). The monks from Persia chose the right word.
 
 ## The people of the sinew
 
@@ -32,9 +32,9 @@ Japhet's video on the Kaifeng Jews covers ground the Institute walked in "[Kaife
 
 Japhet tells one story better than anyone. In 1605 a young scholar from Kaifeng named Ai Tian came to Beijing for the imperial examinations and heard about a Western stranger who worshipped one God and was not a Muslim. He went to see Matteo Ricci. In Ricci's chapel hung a painting of Mary with the child Yeshua and John the Baptist. Ai Tian looked at it and named the figures from his own Scriptures: Rebecca with her twin sons, Esau and Jacob. Later, Japhet says, the Kaifeng elders invited Ricci to come and lead them, if he would give up pork. Ricci declined, and Europe learned through his letters that Israel had a branch in the heart of China.
 
-Japhet lets one detail slip that should be corrected. He says one stele holds Hebrew carved "over a thousand years ago." The Kaifeng stelae date from 1489, 1512, 1663 and 1679, and their inscriptions are in Chinese. What he says about their content is right. The 1489 stele claims that their religion and the teaching of Confucius agree in substance, and it records the emperor's words: "Reverence and preserve the customs of your ancestors."
+Our check found one detail to correct. He says one stele holds Hebrew carved "over a thousand years ago." The Kaifeng stelae date from 1489, 1512, 1663 and 1679, and their inscriptions are in Chinese. What he says about their content is right. The 1489 stele claims that their religion and the teaching of Confucius agree in substance, and it records the emperor's words: "Reverence and preserve the customs of your ancestors."
 
-His close is the right one. He goes to Deuteronomy 30: scattered to the farthest land under heaven, cut off from rabbi, synagogue and scroll, and still knowing who they were. The Institute would add the name they used for themselves. They did not call themselves Jews. They called themselves *Yicileye*, Israel. Moses had said that from the outmost parts of heaven God would gather them. Hosea said that in the very place where it was said "Ye are not my people," it would be said, "Ye are the sons of the living God" (Hosea 1:10). Paul applied the same verse to the nations (Romans 9:25–26). A handful of Chinese families in Kaifeng who still call themselves Israel, with no rabbi and no scroll, are a living picture of that promise.
+His conclusion is reliable. He goes to Deuteronomy 30: scattered to the farthest land under heaven, cut off from rabbi, synagogue and scroll, and still knowing who they were. The Institute would add the name they used for themselves. They did not call themselves Jews. They called themselves *Yicileye*, Israel. Moses had said that from the outmost parts of heaven God would gather them. Hosea said that "in the very place where it was said to them, 'You are not My people,' they will be called 'sons of the living God'" (Hosea 1:10). Paul applied the same verse to the nations (Romans 9:25–26). A handful of Chinese families in Kaifeng who still call themselves Israel, with no rabbi and no scroll, are a living picture of that promise.
 
 ## The bent cross in Kerala
 
@@ -42,21 +42,23 @@ Japhet's India video goes south to the Malabar coast.[^jw-india] Thomas, by the 
 
 Around 550 the Alexandrian merchant Cosmas, called Indicopleustes, "the India-sailor," wrote that there was a church in the land of pepper with a bishop appointed from Persia. When the Portuguese arrived after 1498, they found an established church that prayed in Syriac, the sister of the Aramaic Yeshua and Thomas spoke. At the Synod of Diamper in 1599 the Portuguese ordered the Syriac books burned as heresy. In 1653 the Thomas Christians gathered at Mattancherry and swore before a granite cross that they would never submit to the Portuguese prelates. The crowd was too big to touch the cross, so people held ropes tied to it, and by tradition the cross bent under their weight. It is still called the Coonan Kurishu, the bent cross.
 
-Some of Japhet's dates are slightly off. Cosmas wrote in the mid-6th century, not 522, and the oldest written evidence for Kerala's Jews is a set of copper plates from around AD 1000, although their tradition reaches much further back. But the shape of his argument is sound. An Aramaic-praying church on the coast of India before any European ship arrived needs an explanation, and Thomas remains the best one on offer.
+Our check found some of Japhet's dates slightly off. Cosmas wrote in the mid-6th century, not 522, and the oldest written evidence for Kerala's Jews is a set of copper plates from around AD 1000, although their tradition reaches much further back. But the shape of his argument is sound. An Aramaic-praying church on the coast of India before any European ship arrived needs an explanation, and Thomas remains the best one on offer.
 
 The Institute's map also lists the Knanaya of Kerala, who trace their descent to Thomas of Cana and a party of Syriac-speaking families from Mesopotamia in the 4th century. They still marry only within the community, and some of them hold a tradition of Jewish ancestry. Kerala holds, side by side, Jews who remember Israel, Christians who remember Thomas, and a community that may remember both.
 
 ## Three remnants
 
-Elijah thought he was the last faithful man in Israel. God told him there were seven thousand he did not know about (1 Kings 19:18). Paul quoted the story and said, "Even so then at this present time also there is a remnant" (Romans 11:5).
+Elijah thought he was the last faithful man in Israel. God told him there were seven thousand he did not know about (1 Kings 19:18). Paul quoted the story and said, "In the same way, at the present time there is a remnant chosen by grace" (Romans 11:5).
 
 A stone buried in Xi'an for eight hundred years. A synagogue drowned by the Yellow River, whose people still call themselves Israel. A church on the pepper coast that bent a granite cross rather than give up the language of its apostle. None of them knew about the others. Each one kept a name. Japhet's word for what he found in his own culture is that his ancestors "were already the witnesses." We would say the same of these three communities, and of the Qiang, the Karen, the Mizo, the Kyrgyz and the rest of the peoples on our map.
 
-The Messiah promised that his sheep "shall hear my voice; and there shall be one fold, and one shepherd" (John 10:16). Ezekiel saw two sticks, Judah and Joseph, joined into one in God's hand under one king (Ezekiel 37:19–24). In Asia that gathering has been going on quietly for two thousand years, one remnant at a time. Japhet, a young man from a Buddhist family reading his ancestors' records in Cantonese, is part of it.
+The Messiah promised that his other sheep "will listen to My voice. Then there will be one flock and one shepherd" (John 10:16). Ezekiel saw two sticks, Judah and Joseph, joined into one in God's hand under one king (Ezekiel 37:19–24). In Asia that gathering has been going on quietly for two thousand years, one remnant at a time. Japhet, a young man from a Buddhist family reading his ancestors' records in Cantonese, is part of it.
 
 He who does not gather scatters (Matthew 12:30).
 
 I welcome discussion.
+
+*Scripture quotations are from the Berean Standard Bible (BSB).*
 
 *See the Kaifeng Jews, Assyrian Christians, Saint Thomas Christians and Knanaya entries on the [map](/map) and Japhet's videos in the [Library](/library?q=japhet).*
 
