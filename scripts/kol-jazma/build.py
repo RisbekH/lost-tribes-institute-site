@@ -22,6 +22,19 @@ TITLE = 'Олуя-пайгамбарлардын кол жазмасы'
 SITE = 'https://losttribesinstitute.com'
 OT_COUNT = 39
 
+# Other names people search for. Shown on the contents page, put in the page metadata,
+# the structured data (JSON-LD) and the download files, so search engines match them.
+ALT_KY = ['Ыйык Китеп', 'Библия', 'Ыйык Жазма', 'Ыйык Жазуу', 'Бичик жазмалар', 'Кудайдын Сөзү',
+          'Тоорат', 'Забур', 'Инжил', 'Пайгамбарлардын китептери', 'Байыркы Келишим', 'Эски Келишим',
+          'Эски Осуят', 'Жаңы Келишим', 'Жаңы Осуят', 'Чаар китеп', 'Чаар китеб',
+          'Аллахтын байыркы китептери', 'Алланын байыркы китептери', 'Кыргызча Библия', 'Кыргызча Инжил']
+ALT_RU = ['Библия на кыргызском языке', 'Библия на киргизском языке', 'Ветхий Завет на кыргызском',
+          'Новый Завет на кыргызском', 'Священное Писание на кыргызском', 'Инжил на кыргызском']
+ALT_EN = ['Kyrgyz Bible', 'Kirghiz Bible', 'Holy Bible in Kyrgyz', 'Kyrgyz Old Testament', 'Kyrgyz OT',
+          'Kyrgyz New Testament', 'Kyrgyz NT', 'Kyrgyz Scriptures', 'Kyrgyz Injil', 'Kyrgyz Torah',
+          'Iyik Kitep', 'Kyrgyzcha Bibliya']
+ALT_ALL = ALT_KY + ALT_RU + ALT_EN
+
 esc = lambda s: html.escape(s, quote=True)
 
 
@@ -163,6 +176,9 @@ CSS = '''<style>
 .intro{font-size:1.02rem;color:var(--ink-2)}
 .intro h2{font-size:1.25rem;color:var(--ink);margin-top:1.6em}
 h2.sect{margin-top:2.2em}
+h2.sect .aka{display:block;font:400 13px var(--body);color:var(--ink-3);margin-top:4px}
+.aka-box{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--rule);font-size:.88rem;color:var(--ink-3)}
+.aka-box h2{font-size:1rem;color:var(--ink-2)}
 .kj-go{margin:4px 0 14px}
 .kj-form{display:flex;gap:6px;flex-wrap:wrap}
 .kj-form input{flex:1 1 12rem;min-width:0;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:9px 11px}
@@ -189,10 +205,14 @@ h2.sect{margin-top:2.2em}
 SIZE_JS = '''<script>document.querySelectorAll('[data-rs]').forEach(function(b){b.addEventListener('click',function(){var s=getComputedStyle(document.documentElement).getPropertyValue('--rs')||1;s=Math.min(1.6,Math.max(.8,(parseFloat(s)||1)+parseFloat(b.dataset.rs)));document.documentElement.style.setProperty('--rs',s.toFixed(2));try{localStorage.setItem('kj-size',s.toFixed(2));}catch(e){}});});</script>'''
 
 
-def page(title, desc, path, body, size_controls=False):
+def page(title, desc, path, body, size_controls=False, keywords=None, ld=None):
     canon = SITE + '/kol-jazma/' + path.replace('.html', '').replace('index', '')
+    extra = f'<meta name="keywords" content="{esc(", ".join(keywords))}">' if keywords else ''
+    if ld:
+        ld = dict(ld, url=canon)
+        extra += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     return f'''<!doctype html><html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canon}">
+<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canon}">{extra}
 <meta property="og:type" content="book"><meta property="og:site_name" content="Lost Tribes Institute"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{SITE}/images/brand/lti-banner.jpg">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/images/brand/lti-mark-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -220,6 +240,18 @@ def fmt_size(path):
     return f'{n / 1048576:.1f} MB' if n >= 1048576 else f'{max(1, round(n / 1024))} KB'
 
 
+def _en_names():
+    out = {}
+    rows = [l.split('\t') for l in open(os.path.join(HERE, 'books.tsv'), encoding='utf-8').read().strip().split('\n')]
+    for i, r in enumerate(rows, 1):
+        first = r[3].split('|')[0].strip()
+        out[i] = re.sub(r'^(\d)', r'\1 ', first).title().replace('  ', ' ') if first else ''
+    return out
+
+
+EN_NAMES = _en_names()
+
+
 def build_reader(front, books, glossary, defs):
     os.makedirs(OUT, exist_ok=True)
     info = []
@@ -243,9 +275,18 @@ def build_reader(front, books, glossary, defs):
         pn += f'<a href="book-{next_[0]:02d}.html" style="text-align:right"><small>Кийинки китеп →</small>{esc(nice(next_[1]))}</a>' if next_ else '<a href="index.html" style="text-align:right"><small>Мазмуну →</small>Бардык китептер</a>'
         pn += '</nav>'
         testament = 'Байыркы Келишим' if num <= OT_COUNT else 'Жаңы Келишим'
+        en = EN_NAMES.get(num, '')
+        if num <= OT_COUNT:
+            t_long, t_en, kw_t = 'Байыркы (Эски) Келишим', 'Kyrgyz Old Testament', ['Байыркы Келишим', 'Эски Келишим', 'Тоорат', 'Ветхий Завет', 'Kyrgyz Old Testament', 'Kyrgyz OT']
+        else:
+            t_long, t_en, kw_t = 'Жаңы Келишим (Инжил)', 'Kyrgyz New Testament', ['Жаңы Келишим', 'Инжил', 'Новый Завет', 'Kyrgyz New Testament', 'Kyrgyz NT']
+        b_title = f'{nice(title)} — {t_long} кыргызча | {TITLE}'
+        b_desc = (f'{nice(title)}: {t_long}, Ыйык Китеп (Библия) кыргыз тилинде — {TITLE}. '
+                  f'{en} in Kyrgyz: {t_en}, Kyrgyz Bible. Онлайн окуу, бөлүм жана аят боюнча издөө.')
+        b_kw = [nice(title), f'{nice(title)} кыргызча', f'{en} in Kyrgyz'] + kw_t + ['Ыйык Китеп', 'Библия', 'Kyrgyz Bible', TITLE]
         body = (size_bar(f'{home} · {testament}') + f'<h1 id="top">{esc(nice(title))}</h1>' + chaps
                 + f'<div class="txt">{body_html}</div>' + pn)
-        write(f'book-{num:02d}.html', page(f'{nice(title)} — {TITLE}', f'{nice(title)}: {TITLE}, кыргызча котормо.', f'book-{num:02d}.html', body, True))
+        write(f'book-{num:02d}.html', page(b_title, b_desc, f'book-{num:02d}.html', body, True, keywords=b_kw))
     # glossary
     g = re.sub(r'^# .+$', '', glossary, count=1, flags=re.M)
     body = size_bar(home) + '<h1 id="top">Сөздүк / Негизги терминдер</h1>' + f'<div class="txt">{pandoc_html(g)}</div>'
@@ -265,13 +306,28 @@ def build_reader(front, books, glossary, defs):
             dl.append(f'<a href="{f(ext)}" download>{label}<small>{note} · {fmt_size(p)}</small></a>')
     dl.append('</div>')
     body = (f'<p class="eyebrow">Library · Кыргызча</p><h1 id="top">{TITLE}</h1>'
-            '<p class="lead">Ыйык Жазуунун кыргызча котормосу: Байыркы Келишим жана Жаңы Келишим, 66 китеп.</p>'
+            '<p class="lead">Ыйык Китеп (Библия) кыргыз тилинде — Ыйык Жазуунун кыргызча котормосу: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп.</p>'
             + ''.join(dl)
-            + f'<h2 class="sect">Байыркы Келишим</h2>{lst([x for x in info if x[0] <= OT_COUNT])}'
-            + f'<h2 class="sect">Жаңы Келишим</h2>{lst([x for x in info if x[0] > OT_COUNT])}'
+            + f'<h2 class="sect">Байыркы Келишим <small class="aka">Эски Келишим · Тоорат, Забур, пайгамбарлар · Old Testament</small></h2>{lst([x for x in info if x[0] <= OT_COUNT])}'
+            + f'<h2 class="sect">Жаңы Келишим <small class="aka">Инжил · Жаңы Осуят · New Testament</small></h2>{lst([x for x in info if x[0] > OT_COUNT])}'
             + '<p style="margin-top:1.5em"><a href="glossary.html">Сөздүк / Негизги терминдер →</a></p>'
-            + f'<div class="intro">{pandoc_html(intro)}</div>')
-    write('index.html', page(TITLE, 'Ыйык Жазуунун кыргызча котормосу: 66 китеп, онлайн окуу жана жүктөп алуу (EPUB, PDF, Word).', 'index.html', body, True))
+            + f'<div class="intro">{pandoc_html(intro)}</div>'
+            + '<section class="aka-box" aria-labelledby="aka-h"><h2 id="aka-h">Бул китептин башка аттары</h2>'
+            + f'<p>{esc(", ".join(ALT_KY))}.</p>'
+            + f'<p lang="ru">{esc(", ".join(ALT_RU))}.</p>'
+            + f'<p lang="en">{esc(", ".join(ALT_EN))}.</p></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'Book', 'name': TITLE, 'alternateName': ALT_ALL,
+          'inLanguage': 'ky', 'bookFormat': 'https://schema.org/EBook', 'genre': 'Scripture',
+          'about': ['Old Testament', 'New Testament', 'Torah', 'Psalms', 'Injil'],
+          'description': 'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп. The Kyrgyz Bible: Old and New Testaments.',
+          'publisher': {'@type': 'Organization', 'name': 'Lost Tribes Institute', 'url': SITE},
+          'isAccessibleForFree': True,
+          'encoding': [{'@type': 'MediaObject', 'contentUrl': f'{SITE}/kol-jazma/files/{BASENAME}.{e}', 'encodingFormat': m}
+                       for e, m in [('epub', 'application/epub+zip'), ('pdf', 'application/pdf'),
+                                    ('docx', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document')]]}
+    write('index.html', page(f'{TITLE} — Ыйык Китеп (Библия) кыргызча: Эски жана Жаңы Келишим, Инжил | Kyrgyz Bible',
+                             'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим, Тоорат, Забур, Жаңы Келишим (Инжил) — 66 китеп. Онлайн окуу жана жүктөп алуу (EPUB, PDF, Word). Kyrgyz Bible: Old Testament and New Testament. Библия на кыргызском языке.',
+                             'index.html', body, True, keywords=ALT_ALL, ld=ld))
     rows = [l.split('\t') for l in open(os.path.join(HERE, 'books.tsv'), encoding='utf-8').read().strip().split('\n')]
     data = []
     for (num, title, md, chapters), (grp, short, ky, en) in zip(info, rows):
@@ -304,7 +360,12 @@ def build_files(text, pdf):
         md = os.path.join(tmp, 'src.md')
         with open(md, 'w', encoding='utf-8') as f:
             f.write(src)
-        meta = ['--metadata', f'title={TITLE}', '--metadata', 'lang=ky', '--metadata', 'author=Lost Tribes Institute']
+        meta = ['--metadata', f'title={TITLE}', '--metadata', 'lang=ky', '--metadata', 'author=Lost Tribes Institute',
+                '--metadata', 'subtitle=Ыйык Китеп (Библия) кыргыз тилинде — Kyrgyz Bible',
+                '--metadata', 'subject=' + ', '.join(ALT_ALL),
+                '--metadata', 'description=Ыйык Китеп кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил). Kyrgyz Bible: Old and New Testaments.']
+        for k in ALT_ALL:
+            meta += ['--metadata', f'keywords={k}']
         epub = os.path.join(FILES, BASENAME + '.epub')
         subprocess.run(['pandoc', md, '-f', 'markdown', '-o', epub, '--toc', '--toc-depth=2', '--split-level=1',
                         '--css', os.path.join(HERE, 'epub.css')] + meta, check=True)
