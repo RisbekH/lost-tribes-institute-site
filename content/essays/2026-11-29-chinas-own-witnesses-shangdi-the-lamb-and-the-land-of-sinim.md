@@ -16,7 +16,7 @@ We have added his videos to our [map](/map#e-han) and [Library](/library?q=japhe
 
 Before the dragons, the Jade Emperor and the crowded heavens of later Chinese religion, the Shang kings (about 1600–1046 BC) prayed to Di, or Shangdi, the "Lord on High." For more than two thousand years afterward, China's emperors went out once a year to an open altar and burned an unblemished animal to Heaven, alone, on behalf of the whole people. The last place this Border Sacrifice was held still stands in Beijing as the Temple of Heaven, where the halls held no statue or painting of God, only a tablet bearing his name.[^shangdi]
 
-![The round Imperial Vault of Heaven in Beijing, with its blue-tiled roof and gilded top, seen through a gateway](https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%A9kin_Temple_of_Heaven_in_2011_%282%29.jpg?width=1000)
+![The round Imperial Vault of Heaven in Beijing, with its blue-tiled roof and gilded top, seen through a gateway](/images/backup/Pekin_Temple_of_Heaven_in_2011_2.jpg)
 
 *The Imperial Vault of Heaven in Beijing, which housed the tablet of Heaven used in the Border Sacrifice. Photo: Pierre André Leclercq, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P%C3%A9kin_Temple_of_Heaven_in_2011_%282%29.jpg).*
 
@@ -53,7 +53,7 @@ Two of them stand on firmer ground. 義 really is written with 羊 on top, and C
 
 Every Chinese child knows Fuxi and Nüwa as the first man and woman. The Han-era *Fengsu Tongyi* says Nüwa kneaded yellow earth with her hands to make the first people. Han tomb murals and painted hemp banners from the Astana tombs near Turpan show the pair with human bodies above and serpent tails twined together below.[^fuxi]
 
-![Tang-dynasty painting on hemp from Astana: Fuxi and Nüwa face each other, holding a carpenter's square and compasses, their serpent tails twisted together, with the sun above and the moon below](https://commons.wikimedia.org/wiki/Special:FilePath/Fuxi_and_N%C3%BCwa._1964_Astana_Cemetery.png?width=1000)
+![Tang-dynasty painting on hemp from Astana: Fuxi and Nüwa face each other, holding a carpenter's square and compasses, their serpent tails twisted together, with the sun above and the moon below](/images/backup/Fuxi_and_Nuwa._1964_Astana_Cemetery.png)
 
 *Fuxi and Nüwa with intertwined serpent tails. Tang-dynasty painting on hemp from tomb 45 at Astana, Turpan, excavated 1964; Xinjiang Uygur Autonomous Region Museum. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuxi_and_N%C3%BCwa._1964_Astana_Cemetery.png).*
 
@@ -65,7 +65,7 @@ He grants that clay and flood stories are found all over the world and that one 
 
 Japhet's most daring video argues that Chinese New Year is a remembered Passover.[^jw-cny] The festival's name, 過年, *guò nián*, can be read as "passing over the Nian," a monster said to come at midnight for the children. The reunion dinner is for the household alone, as Exodus 12:3 asks for a lamb "for his family, one per household." Families wait up until midnight, as Israel did on the night of the Exodus (Exodus 12:29), and red goes on the doors. The festival's other name is 春節, the Spring Festival, and the Passover is a spring feast (Exodus 12:2).
 
-![A doorway in an apartment block framed by red paper couplets with black Chinese characters on both sides and across the top](https://commons.wikimedia.org/wiki/Special:FilePath/Chunlian.jpg?width=1000)
+![A doorway in an apartment block framed by red paper couplets with black Chinese characters on both sides and across the top](/images/backup/Chunlian.jpg)
 
 *Red spring couplets on both sides and across the top of a door for the New Year. Photo: Aaaatu, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chunlian.jpg).*
 

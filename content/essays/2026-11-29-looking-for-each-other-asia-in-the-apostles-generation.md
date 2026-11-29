@@ -46,7 +46,7 @@ Japhet's own conclusion is gentler than his title: the annals, he says, never te
 
 Japhet's best video is the one where he is most careful, and our check confirms it point by point.[^jw-ming] Emperor Ming, Guangwu's son, dreamed of a tall golden man with light shining from the top of his head. He asked his ministers what it meant. Someone answered that in the West there was a god called Fo, the Buddha. Ming sent envoys west, toward Tianzhu, India. The *Hou Han Shu* chapter on the Western Regions records it, and tradition says they came home with two Indian monks and scriptures on a white horse, and the emperor built the White Horse Temple outside Luoyang.[^hhs-xiyu]
 
-![The entrance gate of the White Horse Temple in Luoyang, with stone horses in front and trees behind](https://commons.wikimedia.org/wiki/Special:FilePath/27495-Luoyang,_White_Horse_Temple.jpg?width=1000)
+![The entrance gate of the White Horse Temple in Luoyang, with stone horses in front and trees behind](/images/backup/27495-Luoyang_White_Horse_Temple.jpg)
 
 *The White Horse Temple outside Luoyang, traditionally founded after Emperor Ming's envoys returned. Photo: xiquinhosilva, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:27495-Luoyang,_White_Horse_Temple.jpg).*
 
@@ -76,13 +76,13 @@ James wrote "to the twelve tribes of the Dispersion" (James 1:1), as if all twel
 
 On the upper Tigris, in the heartland of the old Assyrian empire that had carried Israel away, Queen Helena of Adiabene and her son King Izates embraced the God of Israel around AD 30, the very years of Yeshua's ministry. Josephus tells their story at length. When famine struck Judea under Claudius, the same famine the prophet Agabus foretold in Acts 11:28, Helena bought grain in Egypt and figs in Cyprus for Jerusalem's poor.[^adiabene] Her tomb, now called the Tomb of the Kings, still stands in Jerusalem.
 
-![The rock-cut entrance of the Tomb of the Kings in Jerusalem, with a carved frieze of grapes and wreaths over a wide porch](https://commons.wikimedia.org/wiki/Special:FilePath/Fa%C3%A7ade_of_the_Tomb_of_the_Kings.jpg?width=1000)
+![The rock-cut entrance of the Tomb of the Kings in Jerusalem, with a carved frieze of grapes and wreaths over a wide porch](/images/backup/Facade_of_the_Tomb_of_the_Kings.jpg)
 
 *The Tomb of the Kings in Jerusalem, the burial place of Queen Helena of Adiabene. Photo: American Colony, Jerusalem; public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_the_Tomb_of_the_Kings.jpg).*
 
 Origen, as quoted by Eusebius, says the apostles divided the world among them and that Thomas received Parthia, while Andrew received Scythia.[^eusebius] The *Acts of Thomas*, written in Syriac in the 3rd century, sends Thomas to the court of King Gudnaphar in India. For a long time this was thought to be pure legend. Then coins and a stone inscription turned up. The Takht-i-Bahi inscription near Peshawar is dated to the 26th year of the great king Guduvhara, around AD 46. Gondophares was a real Indo-Parthian king who ruled from about AD 19 to 46, and his dynasty rose out of Sakastan, "the land of the Saka."[^gondophares]
 
-![Aerial view of stone ruins of a Buddhist monastery on a hilltop: courtyards, cells and stupa bases](https://commons.wikimedia.org/wiki/Special:FilePath/Takht-i-Bahi_Buddhist_Monastery.jpg?width=1000)
+![Aerial view of stone ruins of a Buddhist monastery on a hilltop: courtyards, cells and stupa bases](/images/backup/Takht-i-Bahi_Buddhist_Monastery.jpg)
 
 *Takht-i-Bahi near Peshawar, where the inscription dated to the 26th year of Gondophares was found. Photo: Muzamil Hassain Toori, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takht-i-Bahi_Buddhist_Monastery.jpg).*
 

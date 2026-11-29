@@ -18,11 +18,11 @@ In the 1620s, workmen digging near Xi'an turned up a limestone slab more than ni
 
 *The cross rising from the lotus, between Daoist cloud scrolls, as carved at the top of the Xi'an Stele. Sketch by the Lost Tribes Institute.*
 
-![The carved stone head of the Xi'an Stele: two coiling dragons frame a panel of nine large Chinese characters, with a small cross carved above the panel](https://commons.wikimedia.org/wiki/Special:FilePath/Nestorian_stele_1.jpg?width=1000)
+![The carved stone head of the Xi'an Stele: two coiling dragons frame a panel of nine large Chinese characters, with a small cross carved above the panel](/images/backup/Nestorian_stele_1.jpg)
 
 *The head of the stele in Xi'an's Forest of Stelae. The cross on the lotus sits just above the title panel, between the dragons. Photo: David Castor, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nestorian_stele_1.jpg).*
 
-![A 19th-century drawing of the cross from the Xi'an Stele, with cloud scrolls and the top of a lotus at its foot](https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_the_East_Cross_on_the_Nestorian_Stele.jpg?width=1000)
+![A 19th-century drawing of the cross from the Xi'an Stele, with cloud scrolls and the top of a lotus at its foot](/images/backup/Church_of_the_East_Cross_on_the_Nestorian_Stele.jpg)
 
 *An older drawing of the same cross, from a 19th-century study of the stele. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Church_of_the_East_Cross_on_the_Nestorian_Stele.jpg).*
 
@@ -46,7 +46,7 @@ Japhet tells one story especially well. In 1605 a young scholar from Kaifeng nam
 
 Our check found one detail to correct. He says one stele holds Hebrew carved "over a thousand years ago." The Kaifeng stelae date from 1489, 1512, 1663 and 1679, and their inscriptions are in Chinese. What he says about their content is right. The 1489 stele claims that their religion and the teaching of Confucius agree in substance, and it records the emperor's words: "Reverence and preserve the customs of your ancestors."
 
-![Two black-and-white ink rubbings of tall stone inscriptions in Chinese, side by side](https://commons.wikimedia.org/wiki/Special:FilePath/Composite_kaifeng_stone_inscriptions-1-.JPG?width=1000)
+![Two black-and-white ink rubbings of tall stone inscriptions in Chinese, side by side](/images/backup/Composite_kaifeng_stone_inscriptions-1-.JPG)
 
 *Ink rubbings of the Kaifeng Jews' stone inscriptions of 1489 (left) and 1512 (right). Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Composite_kaifeng_stone_inscriptions-1-.JPG).*
 
@@ -58,7 +58,7 @@ Japhet's India video goes south to the Malabar coast.[^jw-india] Thomas, by the 
 
 Around 550 the Alexandrian merchant Cosmas, called Indicopleustes, "the India-sailor," wrote that there was a church in the land of pepper with a bishop appointed from Persia. When the Portuguese arrived after 1498, they found an established church that prayed in Syriac, the sister of the Aramaic Yeshua and Thomas spoke. At the Synod of Diamper in 1599 the Portuguese ordered the Syriac books burned as heresy. In 1653 the Thomas Christians gathered at Mattancherry and swore before a granite cross that they would never submit to the Portuguese prelates. The crowd was too big to touch the cross, so people held ropes tied to it, and by tradition the cross bent under their weight. It is still called the Coonan Kurishu, the bent cross.
 
-![A tall dark stone cross with two crossbars on a carved base, in front of the brick front of a church in Mattancherry, Kochi](https://commons.wikimedia.org/wiki/Special:FilePath/Coonan_Cross_Mattancherry_Kochi_Kerala.jpg?width=1000)
+![A tall dark stone cross with two crossbars on a carved base, in front of the brick front of a church in Mattancherry, Kochi](/images/backup/Coonan_Cross_Mattancherry_Kochi_Kerala.jpg)
 
 *The Coonan Cross at Mattancherry, Kochi, where the Thomas Christians took their oath in 1653. Photo: Koonankurish, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coonan_Cross_Mattancherry_Kochi_Kerala.jpg).*
 

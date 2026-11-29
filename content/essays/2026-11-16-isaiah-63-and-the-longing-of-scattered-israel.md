@@ -6,7 +6,7 @@ summary: "Isaiah 63 gives voice to a people so long away that Abraham would not 
 draft: false
 ---
 
-![The Great Isaiah Scroll from Qumran, shown as three long strips of aged parchment covered in columns of Hebrew text](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Great_Isaiah_Scroll.jpg/1280px-Great_Isaiah_Scroll.jpg)
+![The Great Isaiah Scroll from Qumran, shown as three long strips of aged parchment covered in columns of Hebrew text](/images/backup/1280px-Great_Isaiah_Scroll.jpg)
 
 *The Great Isaiah Scroll from Qumran, copied about the second century BC. It holds the whole book of Isaiah, the lament of chapter 63 included, and is kept at the Israel Museum in Jerusalem. Photographs by Ardon Bar Hama. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg).*
 

@@ -10,7 +10,7 @@ A man runs along the black lava of the Kona coast. He ate with the women, or let
 
 That was the puʻuhonua at Hōnaunau, on the island of Hawaiʻi. It sheltered kapu-breakers, defeated warriors, children, the old, and anyone else who could not fight.[^nps] When the missionary William Ellis walked the coast in 1823, he called it a "City of Refuge." He was a Bible reader, and he knew where that phrase came from.[^ellis]
 
-![Puʻuhonua o Hōnaunau on the Kona coast: a thatched temple house behind a wooden fence with carved figures, palms, and a black lava shore](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pu%CA%BBuhonua_o_H%C5%8Dnaunau.jpg/1280px-Pu%CA%BBuhonua_o_H%C5%8Dnaunau.jpg)
+![Puʻuhonua o Hōnaunau on the Kona coast: a thatched temple house behind a wooden fence with carved figures, palms, and a black lava shore](/images/backup/1280px-Pu_uhonua_o_Honaunau.jpg)
 
 *The place of refuge at Hōnaunau today, with the restored Hale o Keawe temple and its carved kiʻi figures. Photograph by Carol M. Highsmith, 2005, for the Library of Congress. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pu%CA%BBuhonua_o_H%C5%8Dnaunau.jpg).*
 
