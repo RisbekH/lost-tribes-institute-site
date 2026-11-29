@@ -1,0 +1,75 @@
+---
+title: "The Luminous Religion and the People Who Would Not Forget"
+date: 2026-11-29
+author: Richard Hewitt (Risbek)
+summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 3 of 3 follows Japhet's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them."
+draft: true
+---
+
+Zechariah promised that God would sow Israel among the peoples, "and they shall remember me in far countries" (Zechariah 10:9). Moses promised that even if they were driven "unto the outmost parts of heaven, from thence will the LORD thy God gather thee" (Deuteronomy 30:4).
+
+In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in far countries. Each was cut off. Each was nearly erased. Each kept its name.
+
+## The stone in Xi'an
+
+In the 1620s, workmen digging near Xi'an turned up a limestone slab more than nine feet tall. Across the top, under a cross rising out of a lotus, it reads: "Memorial of the propagation in China of the Luminous Religion from Daqin." Daqin was China's name for the Roman world. The Luminous Religion, 景教, was what the Church of the East called its faith in China. The stone was set up in 781. Its Chinese text is edged with Syriac, the language of the Christians of Persia and Mesopotamia.[^stele]
+
+Japhet reads the stone aloud in Cantonese, which keeps old final consonants that Mandarin lost.[^jw-stele] He is candid about his limits. Saturday Chinese school, he says, does not get you near Tang-dynasty Chinese, so his readings were prepared and checked before he recorded. The stone tells how a monk named Alopen reached the capital, Chang'an, in 635. The emperor Taizong had his books translated in the imperial library, studied them and in 638 ordered a monastery built with twenty-one monks. The stone calls the Messiah 彌施訶, *Mishihe*, the Syriac *Mshiha* in Chinese letters. It says a bright star announced his birth and that men from Persia saw it and came with gifts. It says the community kept no slaves and treated noble and poor alike, and that its patron Yisi, a priest from Balkh in Afghanistan, fed the hungry, clothed the cold and buried the dead.
+
+When the Jesuits sent the text to Europe, critics there, Voltaire among them, called it a Jesuit forgery. Japhet notes his own problem with the stone: it is the Christians' monument about themselves, so it could be self-promotion. He answers both doubts the same way. The emperor's edict of 638 also appears in the *Tang Huiyao*, a government compilation of 961, with the same opening line, "the Way has no constant name, and the sages no constant form." There the Christian monk is not "a great man of virtue." He is simply "the Persian monk Alopen." China's own clerks confirmed the story in their dry way. Even Edward Gibbon, no friend of the church, mocked the doubters for becoming "the dupes of their own cunning."
+
+In 845 the court turned on foreign religions. The *Old Book of Tang* records that more than three thousand clergy of the Luminous Religion and the Zoroastrian and Manichaean faiths were sent back to ordinary life. The stone went into the ground, probably then, and stayed there for nearly eight hundred years. In 1907 a Danish adventurer, Frits Holm, came to buy it for a Western museum. Local officials moved it into Xi'an's Forest of Stelae instead, and it is now on China's list of relics that may not leave the country. A second Christian monument, a carved pillar from the 9th century, turned up in Luoyang in 2006.[^luoyang]
+
+One caution about Japhet's wider claims. In another video he says Christian texts in Chinese from the 7th century were found sealed in the Dunhuang caves. The Dunhuang library cave is real and some Church of the East texts from it are genuine, but scholars have shown that several of the most famous "Jesus sutras" that came onto the market after the cave was opened are probably 20th-century forgeries.[^dunhuang] The Xi'an stone does not depend on them.
+
+The Lost Tribes Institute is interested in this stone for a reason beyond Christian history. The Church of the East came from the Assyrian Christians of Mesopotamia and Persia, the region where the Ten Tribes were taken. In 1841 the American missionary doctor Asahel Grant published *The Nestorians; or, The Lost Tribes*, arguing that the mountain Christians of Kurdistan were themselves descendants of the exiles.[^grant] If he was right, the first teachers of the Messiah in China were not foreign at all in the deepest sense. They were Israel's own children, carrying Israel's Messiah to the people Isaiah called Sinim.
+
+The stone calls its faith "luminous." The prophets had promised exactly that. "The people that walked in darkness have seen a great light" (Isaiah 9:2). "The Gentiles shall come to thy light" (Isaiah 60:3). Simeon held the infant Yeshua and called him "a light to lighten the Gentiles, and the glory of thy people Israel" (Luke 2:32). Yeshua said, "I am the light of the world" (John 8:12). The monks from Persia chose the right word.
+
+## The people of the sinew
+
+Japhet's video on the Kaifeng Jews covers ground the Institute walked in "[Kaifeng: The People Who Kept Jacob's Limp](/essays/2026-11-20-kaifeng-the-people-who-kept-jacobs-limp)."[^jw-kaifeng] Persian-speaking Jewish merchants settled in Kaifeng, capital of the Northern Song, by about 1120. They built a synagogue they called the Temple of Purity and Truth. Seven family names survive among their descendants: Li, Zhao, Ai, Zhang, Shi, Gao and Jin. The Yellow River destroyed the synagogue again and again. Their last rabbi died around 1800, and the Torah scrolls were sold off to the West. Since about 2015 the government has removed the plaques, broken up gatherings and allows them to call themselves only Han Chinese.
+
+Japhet tells one story better than anyone. In 1605 a young scholar from Kaifeng named Ai Tian came to Beijing for the imperial examinations and heard about a Western stranger who worshipped one God and was not a Muslim. He went to see Matteo Ricci. In Ricci's chapel hung a painting of Mary with the child Yeshua and John the Baptist. Ai Tian looked at it and named the figures from his own Scriptures: Rebecca with her twin sons, Esau and Jacob. Later, Japhet says, the Kaifeng elders invited Ricci to come and lead them, if he would give up pork. Ricci declined, and Europe learned through his letters that Israel had a branch in the heart of China.
+
+Japhet lets one detail slip that should be corrected. He says one stele holds Hebrew carved "over a thousand years ago." The Kaifeng stelae date from 1489, 1512, 1663 and 1679, and their inscriptions are in Chinese. What he says about their content is right. The 1489 stele claims that their religion and the teaching of Confucius agree in substance, and it records the emperor's words: "Reverence and preserve the customs of your ancestors."
+
+His close is the right one. He goes to Deuteronomy 30: scattered to the farthest land under heaven, cut off from rabbi, synagogue and scroll, and still knowing who they were. The Institute would add the name they used for themselves. They did not call themselves Jews. They called themselves *Yicileye*, Israel. Moses had said that from the outmost parts of heaven God would gather them. Hosea said that in the very place where it was said "Ye are not my people," it would be said, "Ye are the sons of the living God" (Hosea 1:10). Paul applied the same verse to the nations (Romans 9:25–26). A handful of Chinese families in Kaifeng who still call themselves Israel, with no rabbi and no scroll, are a living picture of that promise.
+
+## The bent cross in Kerala
+
+Japhet's India video goes south to the Malabar coast.[^jw-india] Thomas, by the Kerala tradition, landed near Muziris in AD 52. Since 2007 excavations at Pattanam, believed to be ancient Muziris, have turned up Roman amphorae, Mediterranean pottery and coins, which prove that the sea road from the Red Sea to Kerala was busy in the apostles' day. The Thomas Christians say he baptised Brahmin families whose names their descendants still carry. A Jewish community was already on that coast, and Japhet points out that the apostles always began in the synagogue. Acts shows Paul doing it in town after town (Acts 17:1–2).
+
+Around 550 the Alexandrian merchant Cosmas, called Indicopleustes, "the India-sailor," wrote that there was a church in the land of pepper with a bishop appointed from Persia. When the Portuguese arrived after 1498, they found an established church that prayed in Syriac, the sister of the Aramaic Yeshua and Thomas spoke. At the Synod of Diamper in 1599 the Portuguese ordered the Syriac books burned as heresy. In 1653 the Thomas Christians gathered at Mattancherry and swore before a granite cross that they would never submit to the Portuguese prelates. The crowd was too big to touch the cross, so people held ropes tied to it, and by tradition the cross bent under their weight. It is still called the Coonan Kurishu, the bent cross.
+
+Some of Japhet's dates are slightly off. Cosmas wrote in the mid-6th century, not 522, and the oldest written evidence for Kerala's Jews is a set of copper plates from around AD 1000, although their tradition reaches much further back. But the shape of his argument is sound. An Aramaic-praying church on the coast of India before any European ship arrived needs an explanation, and Thomas remains the best one on offer.
+
+The Institute's map also lists the Knanaya of Kerala, who trace their descent to Thomas of Cana and a party of Syriac-speaking families from Mesopotamia in the 4th century. They still marry only within the community, and some of them hold a tradition of Jewish ancestry. Kerala holds, side by side, Jews who remember Israel, Christians who remember Thomas, and a community that may remember both.
+
+## Three remnants
+
+Elijah thought he was the last faithful man in Israel. God told him there were seven thousand he did not know about (1 Kings 19:18). Paul quoted the story and said, "Even so then at this present time also there is a remnant" (Romans 11:5).
+
+A stone buried in Xi'an for eight hundred years. A synagogue drowned by the Yellow River, whose people still call themselves Israel. A church on the pepper coast that bent a granite cross rather than give up the language of its apostle. None of them knew about the others. Each one kept a name. Japhet's word for what he found in his own culture is that his ancestors "were already the witnesses." We would say the same of these three communities, and of the Qiang, the Karen, the Mizo, the Kyrgyz and the rest of the peoples on our map.
+
+The Messiah promised that his sheep "shall hear my voice; and there shall be one fold, and one shepherd" (John 10:16). Ezekiel saw two sticks, Judah and Joseph, joined into one in God's hand under one king (Ezekiel 37:19–24). In Asia that gathering has been going on quietly for two thousand years, one remnant at a time. Japhet, a young man from a Buddhist family reading his ancestors' records in Cantonese, is part of it.
+
+He who does not gather scatters (Matthew 12:30).
+
+I welcome discussion.
+
+*See the Kaifeng Jews, Assyrian Christians, Saint Thomas Christians and Knanaya entries on the [map](/map) and Japhet's videos in the [Library](/library?q=japhet).*
+
+[^stele]: "Xi'an Stele" (大秦景教流行中國碑), *Wikipedia*. <https://en.wikipedia.org/wiki/Xi%27an_Stele>
+
+[^jw-stele]: Japhet, "China Won't Let This Christian Stone Leave The Country," YouTube, 12 November 2026. <https://www.youtube.com/watch?v=YV3wipKP_5g>
+
+[^luoyang]: On the Luoyang pillar found in 2006: Matteo Nicolini-Zani, *The Luminous Way to the East* (Oxford University Press, 2022).
+
+[^dunhuang]: Lin Wushu and others on the Tomioka and Takakusu manuscripts; summarised in "Jesus Sutras," *Wikipedia*. <https://en.wikipedia.org/wiki/Jesus_Sutras>; and see Leiden University's study "A documentary history of Dunhuang Christians." <https://scholarlypublications.universiteitleiden.nl/access/item%3A2951289/view>
+
+[^grant]: Asahel Grant, *The Nestorians; or, The Lost Tribes* (New York, 1841). Listed in the Institute [Library](/library?q=Grant).
+
+[^jw-kaifeng]: Japhet, "What China Doesn't Want You To Know," YouTube, 4 November 2026. <https://www.youtube.com/watch?v=7wG86aodTqs>
+
+[^jw-india]: Japhet, "India Had Jesus Before Europe Did (3 Times History Confirms It)," YouTube, 23 August 2026. <https://www.youtube.com/watch?v=PVXf2Ke1KQI>
