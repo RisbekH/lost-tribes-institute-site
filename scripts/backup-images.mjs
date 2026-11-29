@@ -1,5 +1,5 @@
 // Saves copies of the photos (Wikimedia Commons) and book covers (Amazon) that the
-// site shows, into images/backup/, and points the pages at those copies, so the
+// site and its essays show, into images/backup/, and points the pages at those copies, so the
 // pictures stay up even if Wikimedia or Amazon moves or removes them.
 // Run by the "Back up pictures" GitHub workflow; safe to run again any time:
 // it only fetches pictures it doesn't have yet.
@@ -11,7 +11,8 @@ const DIR = path.join(ROOT, 'images', 'backup');
 fs.mkdirSync(DIR, { recursive: true });
 
 const FILES = fs.readdirSync(ROOT).filter(f => f.endsWith('.html'))
-  .concat(fs.readdirSync(path.join(ROOT, 'assets')).filter(f => f.endsWith('.json')).map(f => path.join('assets', f)));
+  .concat(fs.readdirSync(path.join(ROOT, 'assets')).filter(f => f.endsWith('.json')).map(f => path.join('assets', f)))
+  .concat(fs.readdirSync(path.join(ROOT, 'content', 'essays')).filter(f => f.endsWith('.md')).map(f => path.join('content', 'essays', f)));
 
 // Any Wikimedia or Amazon picture address, with or without ?width=…
 const RE = /https?:\/\/(?:commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^"'\s)<>?]+|upload\.wikimedia\.org\/[^"'\s)<>?]+|m\.media-amazon\.com\/images\/I\/[^"'\s)<>?]+)(?:\?width=\d+)?/g;

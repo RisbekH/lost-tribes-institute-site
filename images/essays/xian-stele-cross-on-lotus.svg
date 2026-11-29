@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Sketch of the cross on the Xi'an Stele: a cross with flared arms, each ending in three pearls, rising out of an open lotus flower between scrolls of cloud">
+<style>
+.ink{fill:none;stroke:#3a2f24;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.thin{fill:none;stroke:#3a2f24;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pearl{fill:#f7f1e4;stroke:#3a2f24;stroke-width:2.6}
+.petal{fill:#f4e3dc;stroke:#3a2f24;stroke-width:2.8;stroke-linejoin:round}
+.cross{fill:#efe6d2;stroke:#3a2f24;stroke-width:3.2;stroke-linejoin:round}
+text{font:15px Georgia,serif;fill:#6b5d48}
+</style>
+<rect width="600" height="640" fill="#fbf7ee"/>
+<!-- flame / jewel above -->
+<path class="thin" d="M300,58 q-12,-18 0,-34 q12,16 0,34 z" fill="#f4e3dc"/>
+<!-- cross: flared (cross pattée style) arms -->
+<path class="cross" d="M286,78 L314,78 L306,200 L404,192 L404,232 L306,224 L312,388 L288,388 L294,224 L196,232 L196,192 L294,200 Z"/>
+<circle class="pearl" cx="300" cy="212" r="17"/><circle class="pearl" cx="300" cy="212" r="7"/>
+<!-- pearls at arm ends -->
+<g>
+<circle class="pearl" cx="300" cy="70" r="9"/><circle class="pearl" cx="283" cy="74" r="7"/><circle class="pearl" cx="317" cy="74" r="7"/>
+<circle class="pearl" cx="412" cy="212" r="9"/><circle class="pearl" cx="408" cy="195" r="7"/><circle class="pearl" cx="408" cy="229" r="7"/>
+<circle class="pearl" cx="188" cy="212" r="9"/><circle class="pearl" cx="192" cy="195" r="7"/><circle class="pearl" cx="192" cy="229" r="7"/>
+</g>
+<!-- cloud scrolls -->
+<g transform="translate(78,420) scale(1,1)"><path class="ink" d="M0,0 c20,-34 64,-34 72,-6 c6,22 -20,30 -30,16 c-8,-12 6,-22 14,-14"/><path class="ink" d="M60,-24 c18,-30 66,-34 78,-4 c8,22 -18,32 -30,18 c-9,-11 4,-22 13,-14"/><path class="ink" d="M0,0 c40,22 100,24 150,6"/><path class="thin" d="M14,14 c30,12 80,14 120,2"/></g><g transform="translate(522,420) scale(-1,1)"><path class="ink" d="M0,0 c20,-34 64,-34 72,-6 c6,22 -20,30 -30,16 c-8,-12 6,-22 14,-14"/><path class="ink" d="M60,-24 c18,-30 66,-34 78,-4 c8,22 -18,32 -30,18 c-9,-11 4,-22 13,-14"/><path class="ink" d="M0,0 c40,22 100,24 150,6"/><path class="thin" d="M14,14 c30,12 80,14 120,2"/></g>
+<!-- lotus -->
+<path class="petal" d="M300,380 C330,410 338,460 300,500 C262,460 270,410 300,380 Z"/>
+<path class="petal" d="M300,500 C330,462 372,430 420,430 C410,470 360,505 300,505 Z"/>
+<path class="petal" d="M300,500 C270,462 228,430 180,430 C190,470 240,505 300,505 Z"/>
+<path class="petal" d="M300,506 C350,490 420,486 470,500 C430,530 360,540 300,520 Z"/>
+<path class="petal" d="M300,506 C250,490 180,486 130,500 C170,530 240,540 300,520 Z"/>
+
+<!-- stem base -->
+<path class="ink" d="M240,540 q60,22 120,0"/>
+<text x="300" y="600" text-anchor="middle">The cross rising from the lotus, Xi'an Stele, AD 781 (sketch)</text>
+</svg>

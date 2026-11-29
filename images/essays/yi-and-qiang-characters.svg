@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="Sketch of two Chinese characters taken apart: righteousness, yi, is a sheep written above the word for I or me; Qiang, the people's name, is a sheep written above a person">
+<style>
+.cjk{font-family:'Noto Serif CJK TC','Noto Serif CJK SC','Songti TC','Songti SC','PMingLiU','SimSun',serif;fill:#2b2620}
+.big{font-size:150px}.part{font-size:78px}
+.lab{font:17px Georgia,serif;fill:#4a4034}.cap{font:italic 15px Georgia,serif;fill:#7a6c55}
+.op{font:44px Georgia,serif;fill:#9b8a6c}
+.box{fill:#fbf7ee;stroke:#c9bb9c;stroke-width:1.5}
+.lamb{fill:#b23a2e}
+</style>
+<rect width="900" height="420" fill="#f6f1e6"/>
+<g transform="translate(30,30)">
+<rect class="box" width="400" height="340" rx="10"/>
+<text class="cjk big" x="88" y="185" text-anchor="middle">義</text>
+<text class="lab" x="88" y="230" text-anchor="middle">yì</text>
+<text class="lab" x="88" y="252" text-anchor="middle">righteousness</text>
+<text class="op" x="182" y="140" text-anchor="middle">=</text>
+<text class="cjk part lamb" x="300" y="100" text-anchor="middle">羊</text>
+<text class="lab" x="300" y="126" text-anchor="middle">sheep, lamb</text>
+<text class="op" x="300" y="170" text-anchor="middle">+</text>
+<text class="cjk part" x="300" y="245" text-anchor="middle">我</text>
+<text class="lab" x="300" y="271" text-anchor="middle">I, me</text>
+<text class="cap" x="200" y="318" text-anchor="middle">"The lamb over me"</text>
+</g>
+<g transform="translate(470,30)">
+<rect class="box" width="400" height="340" rx="10"/>
+<text class="cjk big" x="88" y="185" text-anchor="middle">羌</text>
+<text class="lab" x="88" y="230" text-anchor="middle">Qiāng</text>
+<text class="lab" x="88" y="252" text-anchor="middle">the Qiang people</text>
+<text class="op" x="182" y="140" text-anchor="middle">=</text>
+<text class="cjk part lamb" x="300" y="100" text-anchor="middle">羊</text>
+<text class="lab" x="300" y="126" text-anchor="middle">sheep, lamb</text>
+<text class="op" x="300" y="170" text-anchor="middle">+</text>
+<text class="cjk part" x="300" y="245" text-anchor="middle">儿</text>
+<text class="lab" x="300" y="271" text-anchor="middle">person</text>
+<text class="cap" x="200" y="318" text-anchor="middle">"Western shepherds" (Shuowen, c. AD 100)</text>
+</g>
+</svg>
