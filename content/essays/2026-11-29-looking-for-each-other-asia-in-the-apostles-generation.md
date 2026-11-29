@@ -152,11 +152,11 @@ I welcome discussion.
 
 [^tacitus]: Tacitus, *Annals* 15.44.
 
-[^adiabene]: Josephus, *Antiquities* 20.17–96; "Helena of Adiabene," *Wikipedia*, which dates her conversion to about AD 30. <https://en.wikipedia.org/wiki/Helena_of_Adiabene>; "Josephus, Antiquities XX, 17–95: The Conversion of the House of Adiabene," Center for Online Judaic Studies. <https://cojs.org/the_conversion_of_the_house_of_adiabene/>
+[^adiabene]: Josephus, *Antiquities* 20.17–96; Malka Z. Simkovich, "Queen Helena of Adiabene and Her Sons in Midrash and History," *TheTorah.com* (2018), <https://www.thetorah.com/article/queen-helena-of-adiabene-and-her-sons-in-midrash-and-history>; and "Josephus, Antiquities XX, 17–95: The Conversion of the House of Adiabene," Center for Online Judaic Studies, <https://cojs.org/the_conversion_of_the_house_of_adiabene/>.
 
 [^eusebius]: Eusebius, *Ecclesiastical History* 3.1, quoting Origen's commentary on Genesis.
 
-[^gondophares]: "Gondophares," *Encyclopaedia Iranica*. <https://www.iranicaonline.org/?p=2850>; "Gondophares," *Encyclopaedia Britannica*; "Gondophares," *Wikipedia*. <https://en.wikipedia.org/wiki/Gondophares>
+[^gondophares]: "Gondophares," *Encyclopaedia Iranica*, <https://www.iranicaonline.org/?p=2850>; and "Gondophernes," *Encyclopaedia Britannica*, <https://www.britannica.com/print/article/238390>, which dates his reign to about AD 19–45 from the Takht-i-Bahi inscription.
 
 [^pantaenus]: Eusebius, *Ecclesiastical History* 5.10.
 

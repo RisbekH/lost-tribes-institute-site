@@ -32,7 +32,7 @@ When the Jesuits sent the text to Europe, critics there, Voltaire among them, ca
 
 In 845 the court turned on foreign religions. The *Old Book of Tang* records that more than three thousand clergy of the Luminous Religion and the Zoroastrian and Manichaean faiths were sent back to ordinary life. The stone went into the ground, probably then, and stayed there for nearly eight hundred years. In 1907 a Danish adventurer, Frits Holm, came to buy it for a Western museum. Local officials moved it into Xi'an's Forest of Stelae instead, and it is now on China's list of relics that may not leave the country. A second Christian monument, a carved pillar from the 9th century, turned up in Luoyang in 2006.[^luoyang]
 
-One caution about Japhet's wider claims. In another video he says Christian texts in Chinese from the 7th century were found sealed in the Dunhuang caves. The Dunhuang library cave is real and some Church of the East texts from it are genuine, but scholars have shown that several of the most famous "Jesus sutras" that came onto the market after the cave was opened are probably 20th-century forgeries.[^dunhuang] The Xi'an stone does not depend on them.
+One caution about Japhet's wider claims. In another video he says Christian texts in Chinese from the 7th century were found sealed in the Dunhuang caves. The Dunhuang library cave is real and some Church of the East texts from it are genuine, but the Chinese scholars Lin Wushu and Rong Xinjiang have argued that several of the best-known "Jesus sutras" sold after the cave was opened are 20th-century forgeries. Others answer that the case for forgery is not proven, and the debate is still open.[^dunhuang] The Xi'an stone does not depend on them.
 
 The Lost Tribes Institute is interested in this stone for a reason beyond Christian history. The Church of the East came from the Assyrian Christians of Mesopotamia and Persia, the region where the Ten Tribes were taken. In 1841 the American missionary doctor Asahel Grant published *The Nestorians; or, The Lost Tribes*, arguing that the mountain Christians of Kurdistan were themselves descendants of the exiles.[^grant] If he was right, the first teachers of the Messiah in China were Israel's own children, carrying Israel's Messiah to the people Isaiah called Sinim.
 
@@ -82,13 +82,13 @@ I welcome discussion.
 
 *See the Kaifeng Jews, Assyrian Christians, Saint Thomas Christians and Knanaya entries on the [map](/map) and Japhet's videos in the [Library](/library?q=japhet).*
 
-[^stele]: "Xi'an Stele" (大秦景教流行中國碑), *Wikipedia*. <https://en.wikipedia.org/wiki/Xi%27an_Stele>
+[^stele]: "Xi'an monument," *Encyclopaedia Britannica*, <https://www.britannica.com/topic/Xian-monument>; and Samuel N. C. Lieu, "The Bilingual Xi'an Monument," Macquarie University, <https://www.mq.edu.au/__data/assets/pdf_file/0010/22231/51269.pdf>.
 
 [^jw-stele]: Japhet, "China Won't Let This Christian Stone Leave The Country," YouTube, 12 November 2026. <https://www.youtube.com/watch?v=YV3wipKP_5g>
 
 [^luoyang]: On the Luoyang pillar found in 2006: Matteo Nicolini-Zani, *The Luminous Way to the East* (Oxford University Press, 2022).
 
-[^dunhuang]: Lin Wushu and others on the Tomioka and Takakusu manuscripts; summarised in "Jesus Sutras," *Wikipedia*. <https://en.wikipedia.org/wiki/Jesus_Sutras>; and see Leiden University's study "A documentary history of Dunhuang Christians." <https://scholarlypublications.universiteitleiden.nl/access/item%3A2951289/view>
+[^dunhuang]: Lin Wushu and Rong Xinjiang raised the doubts; see Sun Jianqiang, *Re-dating the Seven Early Chinese Christian Manuscripts: Christians in Dunhuang before 1200* (PhD thesis, Leiden University, 2018), <https://hdl.handle.net/1887/61237>. For a reply arguing that the case for forgery is not proven, see "Authenticity doubt on the Tomioka (Yishen Lun) manuscript: A discourse analysis," *HTS Teologiese Studies* 80.3 (2024), <https://hts.org.za/index.php/hts/article/view/10135/27922>.
 
 [^grant]: Asahel Grant, *The Nestorians; or, The Lost Tribes* (New York, 1841). Listed in the Institute [Library](/library?q=Grant).
 

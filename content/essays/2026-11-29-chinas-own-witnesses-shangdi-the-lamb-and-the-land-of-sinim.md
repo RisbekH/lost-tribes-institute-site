@@ -65,9 +65,9 @@ He grants that clay and flood stories are found all over the world and that one 
 
 Japhet's most daring video argues that Chinese New Year is a remembered Passover.[^jw-cny] The festival's name, 過年, *guò nián*, can be read as "passing over the Nian," a monster said to come at midnight for the children. The reunion dinner is for the household alone, as Exodus 12:3 asks for a lamb "for his family, one per household." Families wait up until midnight, as Israel did on the night of the Exodus (Exodus 12:29), and red goes on the doors. The festival's other name is 春節, the Spring Festival, and the Passover is a spring feast (Exodus 12:2).
 
-![A doorway in an apartment block framed by red paper couplets with black Chinese characters on both sides and across the top](/images/backup/Chunlian.jpg)
+![A brown apartment door in Beijing with tall red couplets on both sides, a red banner across the top and a large red diamond with the character for blessing in the middle](https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_New_Year_couplets_on_a_door_in_Beijing_%2820220131125222%29.jpg?width=1000)
 
-*Red spring couplets on both sides and across the top of a door for the New Year. Photo: Aaaatu, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chunlian.jpg).*
+*New Year couplets on a front door in Beijing, January 2022: red paper on both doorposts and across the top. Photo: N509FZ, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chinese_New_Year_couplets_on_a_door_in_Beijing_%2820220131125222%29.jpg).*
 
 Then he brings in the people the Institute knows best in China: the Qiang. In the 1920s and 30s the Scottish missionary Thomas Torrance lived among the Qiang of the Min River valley in western Sichuan. He wrote that they worshipped one God, offered on altars of uncut stone, kept a rite like the Day of Atonement and told of a lost book. In *China's First Missionaries: Ancient Israelites* (1937), and in a paper to the Victoria Institute in 1939, he set their customs beside the Torah's.[^torrance] Japhet adds that the very character for the Qiang, 羌, is a sheep above a person. China's first dictionary, the *Shuowen* of about AD 100, defines it plainly: the western shepherds, "from person and from sheep."[^shuowen]
 
@@ -107,11 +107,11 @@ I welcome discussion.
 
 [^jw-shangdi]: Japhet, "I Grew Up Saying God's Ancient Name Without Knowing It," YouTube, 12 October 2026. <https://www.youtube.com/watch?v=NJ1cBhH803w>
 
-[^shangdi]: On Shangdi, the Border Sacrifice (郊祀) and the tablet in the Temple of Heaven: "Shangdi," *Wikipedia*, <https://en.wikipedia.org/wiki/Shangdi>; and "Temple of Heaven," *Wikipedia*, <https://en.wikipedia.org/wiki/Temple_of_Heaven>.
+[^shangdi]: "Shangdi," *Encyclopaedia Britannica*, <https://www.britannica.com/topic/Shangdi>; and "Temple of Heaven: an Imperial Sacrificial Altar in Beijing," UNESCO World Heritage List, <https://whc.unesco.org/en/list/881/>.
 
 [^ricci]: Matteo Ricci, *Tianzhu shiyi* (天主實義, *The True Meaning of the Lord of Heaven*), 1603. Quoted by Japhet in the video above.
 
-[^term]: On the "Term Question," the Shangdi and Shen editions of the Chinese Union Version, and James Legge's *The Notions of the Chinese Concerning God and Spirits* (1852): "Chinese Union Version," *Wikipedia*, <https://en.wikipedia.org/wiki/Chinese_Union_Version>.
+[^term]: Jost Oliver Zetzsche, *The Bible in China: The History of the Union Version* (Monumenta Serica, 1999); Irene Eber, "The Interminable Term Question," in *The Bible in Modern China* (1999), 135–161; and Joseph K. Ma, "Commemorating the 100th Anniversary of the Chinese Union Version," *Journal of the Evangelical Theological Society* 62.3 (2019): 453–62, <https://etsjets.org/wp-content/uploads/2019/09/files_JETS-PDFs_62_62-3_JETS_62.3_453-462_Ma.pdf>. See also James Legge, *The Notions of the Chinese Concerning God and Spirits* (1852).
 
 [^shang]: David N. Keightley, *Sources of Shang History* (1978) and *The Ancestral Landscape* (2000), on Di among the Shang royal ancestors and nature powers.
 
@@ -119,7 +119,7 @@ I welcome discussion.
 
 [^jw-five]: Japhet, "China Accidentally Proved Jesus 5 Times (Their Own Records)," YouTube, 14 July 2026. <https://www.youtube.com/watch?v=zN440ypK_Kc>
 
-[^fuxi]: Ying Shao, *Fengsu Tongyi* (風俗通義, late 2nd century AD), on Nüwa making people of yellow earth; "Fuxi and Nüwa," Astana Cemetery silk painting, Xinjiang Uygur Autonomous Region Museum. "Nüwa," *Wikipedia*, <https://en.wikipedia.org/wiki/N%C3%BCwa>.
+[^fuxi]: Ying Shao, *Fengsu Tongyi* (風俗通義, late 2nd century AD), on Nüwa making people of yellow earth; the Astana painting of Fuxi and Nüwa (tomb 45, excavated 1964) is in the Xinjiang Uygur Autonomous Region Museum, Ürümqi. Kenneth Pletcher, "Fu Xi," *Encyclopaedia Britannica*, <https://www.britannica.com/topic/Fu-Xi>.
 
 [^jw-fuxi]: Japhet, "China Wrote Them Before Moses Wrote Genesis," YouTube, 26 September 2026. <https://www.youtube.com/watch?v=bxS3_t8T4NY>
 
