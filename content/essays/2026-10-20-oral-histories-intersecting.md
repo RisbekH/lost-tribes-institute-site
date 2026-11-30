@@ -197,7 +197,7 @@ One of the names the Mizo call themselves is Chhinlung, which means "cave dwelle
 
 My story is available in Mizo for this first Scientific Symposium on the Interconnectedness of Israelites in Asia. Most of the events recorded there could not have happened without the guiding hand of a higher power. The Living God seems to want these truths and histories to surface at this time.
 
-In 2016 I took Zaithanchhungi and her daughter, Lalremruati, to Chengdu in the hope that someone could take us to meet the Ch'iang Min. Friends from Australia came to meet us, and they had Esther Chen's number. She agreed to take us up the mountains to Ch'iang Min villages such as Taoping, and to the two relevant museums. As if by appointment, she was hosting a "Lost Tribes of Israel in China" conference while we were there, and at the conference we met Damin Wu. He had been hoping to go to Mizoram for Lost Tribes research and was overjoyed to meet Zaithanchhungi in Chengdu. She told him about the village of Chhinlung, or Sinlung, that she had read about.
+In 2016 I took Zaithanchhungi and her daughter, Lalremruati, to Chengdu in the hope that someone could take us to meet the Ch'iang Min. Friends from Australia came to meet us, and they had Esther Chen's number. She agreed to take us up the mountains to Ch'iang Min villages such as Taoping, and to the two relevant museums. As if by appointment, she was hosting a "Lost Tribes of Israel in China" conference while we were there, and at the conference we met a Chinese colleague. He had been hoping to go to Mizoram for Lost Tribes research and was overjoyed to meet Zaithanchhungi in Chengdu. She told him about the village of Chhinlung, or Sinlung, that she had read about.
 
 ![Stone watchtower of the Ch'iang village of Taoping](/images/essays/oral-histories-taoping.jpg)
 
@@ -237,7 +237,7 @@ Around AD 820 there was a Chinese prince called Chinlung, and the Mizo may have 
 
 ### Xinlong, west of Chengdu, and its caves
 
-Since 2016, Damin Wu has been to this village twice. It is spelled Xinlong on Google Maps and lies in the Garzê Tibetan Autonomous Prefecture of Sichuan, China. On his first visit he found people who looked like Mizos, a Q'iang Min area called Xinlong, and many caves that people had lived in hundreds of years ago.
+Since 2016, our Chinese colleague has been to this village twice. It is spelled Xinlong on Google Maps and lies in the Garzê Tibetan Autonomous Prefecture of Sichuan, China. On his first visit he found people who looked like Mizos, a Q'iang Min area called Xinlong, and many caves that people had lived in hundreds of years ago.
 
 ![Portrait of a young man from Xinlong](/images/essays/oral-histories-xinlong-villager-2021.jpg)
 
@@ -245,7 +245,7 @@ Since 2016, Damin Wu has been to this village twice. It is spelled Xinlong on Go
 
 So let us return to China as the migration path of these Peoples of the Lost Book. In her book *The Hidden Qiang, "Sons of Sheep,"* Esther Chen argues that wave after wave of tribes came into China from Central Asia and beyond, tribes she considers largely Israelite under many different names, and that most of them assimilated into the wider Chinese population. But, she says, a select group of priestly families moved into the mountains of southwestern China to preserve their customs, so that their traditions and history would not be lost.[^53]
 
-The Chhinlung cave-dwelling evidence that Damin Wu found supports the view that the Mizo came from this region and these people, and so strengthens their claim to be Lost Tribes of Israel, specifically Manasseh.
+The Chhinlung cave-dwelling evidence that our Chinese colleague found supports the view that the Mizo came from this region and these people, and so strengthens their claim to be Lost Tribes of Israel, specifically Manasseh.
 
 ![A man with a headlamp standing inside a dark cave](/images/essays/oral-histories-xinlong-cave.jpg)
 
