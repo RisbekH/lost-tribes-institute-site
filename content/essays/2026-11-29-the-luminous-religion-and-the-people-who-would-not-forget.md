@@ -2,13 +2,13 @@
 title: "The Luminous Religion and the People Who Would Not Forget"
 date: 2026-11-29
 author: Richard Hewitt (Risbek)
-summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 3 of 3 checks Japhet's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them, and finds it reliable."
+summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 3 of 3 checks Japhet Nip's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them, finds it reliable, and adds a fourth: the Qiang."
 draft: true
 ---
 
 Zechariah promised, "Though I sow them among the nations, they will remember Me in distant lands" (Zechariah 10:9). Moses promised, "Even if you have been banished to the farthest horizon, He will gather you and return you from there" (Deuteronomy 30:4).
 
-In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in distant lands. Each was cut off and nearly erased, and each kept its name. On all three, his work sits alongside research by others and by the Institute: Asahel Grant on the Church of the East, our own essay on Kaifeng, and the long Kerala tradition of Thomas. We checked him against the sources and found his accounts reliable, with a few slips in dates that we note along the way.
+In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet Nip ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him and Ryan Steed Parks into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in distant lands. Each was cut off and nearly erased, and each kept its name. On all three, his work sits alongside research by others and by the Institute: Asahel Grant on the Church of the East, our own essay on Kaifeng, and the long Kerala tradition of Thomas. We checked him against the sources and found his accounts reliable, with a few slips in dates that we note along the way.
 
 ## The stone in Xi'an
 
@@ -34,7 +34,7 @@ In 845 the court turned on foreign religions. The *Old Book of Tang* records tha
 
 One caution about Japhet's wider claims. In another video he says Christian texts in Chinese from the 7th century were found sealed in the Dunhuang caves. The Dunhuang library cave is real and some Church of the East texts from it are genuine, but the Chinese scholars Lin Wushu and Rong Xinjiang have argued that several of the best-known "Jesus sutras" sold after the cave was opened are 20th-century forgeries. Others answer that the case for forgery is not proven, and the debate is still open.[^dunhuang] The Xi'an stone does not depend on them.
 
-The Lost Tribes Institute is interested in this stone for a reason beyond Christian history. The Church of the East came from the Assyrian Christians of Mesopotamia and Persia, the region where the Ten Tribes were taken. In 1841 the American missionary doctor Asahel Grant published *The Nestorians; or, The Lost Tribes*, arguing that the mountain Christians of Kurdistan were themselves descendants of the exiles.[^grant] If he was right, the first teachers of the Messiah in China were Israel's own children, carrying Israel's Messiah to the people Isaiah called Sinim.
+The Lost Tribes Institute is interested in this stone for a reason beyond Christian history. The Church of the East came from the Assyrian Christians of Mesopotamia and Persia, the region where the Ten Tribes were taken. In 1841 the American missionary doctor Asahel Grant published *The Nestorians; or, The Lost Tribes*, arguing that the mountain Christians of Kurdistan were themselves descendants of the exiles.[^grant] If he was right, the first teachers of the Messiah in China were Israel's own children, carrying Israel's Messiah to the people Isaiah called Sinim. Nearly a century after Grant, Thomas Torrance made a parallel claim from the other end of the road. He titled his 1937 book *China's First Missionaries: Ancient Israelites*, arguing that Israelites had reached western China long before Alopen, and that the Qiang still kept their altar and their lamb.[^torrance] On this reading, the monks of 635 were the second wave of Israel's witness in China.
 
 The stone calls its faith "luminous." The prophets had promised exactly that. "The people walking in darkness have seen a great light" (Isaiah 9:2). "Nations will come to your light" (Isaiah 60:3). Simeon held the infant Yeshua and called him "a light for revelation to the Gentiles, and for glory to Your people Israel" (Luke 2:32). Yeshua said, "I am the light of the world" (John 8:12). The monks from Persia chose their word well.
 
@@ -66,13 +66,15 @@ Our check found some of Japhet's dates slightly off. Cosmas wrote in the mid-6th
 
 The Institute's map also lists the Knanaya of Kerala, who trace their descent to Thomas of Cana and a party of Syriac-speaking families from Mesopotamia in the 4th century. They still marry only within the community, and some of them hold a tradition of Jewish ancestry. Kerala holds, side by side, Jews who remember Israel, Christians who remember Thomas, and a community that may remember both.
 
-## Three remnants
+## Remnants
 
 Elijah thought he was the last faithful man in Israel. God told him there were seven thousand he did not know about (1 Kings 19:18). Paul quoted the story and said, "In the same way, at the present time there is a remnant chosen by grace" (Romans 11:5).
 
-The stone in Xi'an lay buried for eight hundred years. The synagogue in Kaifeng was drowned again and again by the Yellow River, and its people still call themselves Israel. The church on the pepper coast bent a granite cross rather than give up the language of its apostle. None of the three knew about the others, yet each kept its name. Japhet's word for what he found in his own culture is that his ancestors "were already the witnesses." We would say the same of these three communities, and of the Qiang, the Karen, the Mizo, the Kyrgyz and the rest of the peoples on our map.
+The stone in Xi'an lay buried for eight hundred years. The synagogue in Kaifeng was drowned again and again by the Yellow River, and its people still call themselves Israel. The church on the pepper coast bent a granite cross rather than give up the language of its apostle. None of the three knew about the others, yet each kept its name.
 
-The Messiah promised that his other sheep "will listen to My voice. Then there will be one flock and one shepherd" (John 10:16). Ezekiel saw two sticks, Judah and Joseph, joined into one in God's hand under one king (Ezekiel 37:19–24). In Asia that gathering has been going on quietly for two thousand years, one remnant at a time. Japhet, a young man from a Buddhist family reading his ancestors' records in Cantonese, is part of it.
+There is a fourth remnant, older than all three, in the mountains west of Chengdu. The Qiang had no stone monument, synagogue or scroll, but they kept the rite itself. In 1925, as Torrance's son later told it, a Qiang priest showed Thomas Torrance the full ceremony of the Day of Atonement and recognized Leviticus 16 as the Scripture his people had lost.[^qiang] Esther Chen describes them as a remnant of priestly families who went up into the mountains to keep their customs, and Rachel Meakin's study of Torrance shows how carefully he recorded what they kept and how weak the case of his critics was.[^meakin] Japhet Nip's word for what he found in his own culture is that his ancestors "were already the witnesses." We would say the same of these four communities, and of the Karen, the Mizo, the Kyrgyz and the rest of the peoples on our map.
+
+The Messiah promised that his other sheep "will listen to My voice. Then there will be one flock and one shepherd" (John 10:16). Ezekiel saw two sticks, Judah and Joseph, joined into one in God's hand under one king (Ezekiel 37:19–24). In Asia that gathering has been going on quietly for two thousand years, one remnant at a time. Japhet Nip, a young man from a Buddhist family reading his ancestors' records in Cantonese, is part of it, and so is everyone who has gone looking for them, from Torrance in Chengdu to Parks and Chen in our own day.
 
 He who does not gather scatters (Matthew 12:30).
 
@@ -80,7 +82,7 @@ I welcome discussion.
 
 *Scripture quotations are from the Berean Standard Bible (BSB).*
 
-*See the Kaifeng Jews, Assyrian Christians, Saint Thomas Christians and Knanaya entries on the [map](/map) and Japhet's videos in the [Library](/library?q=japhet).*
+*See the Kaifeng Jews, Qiang, Assyrian Christians, Saint Thomas Christians and Knanaya entries on the [map](/map) and Japhet's videos in the [Library](/library?q=japhet).*
 
 [^stele]: "Xi'an monument," *Encyclopaedia Britannica*, <https://www.britannica.com/topic/Xian-monument>; and Samuel N. C. Lieu, "The Bilingual Xi'an Monument," Macquarie University, <https://www.mq.edu.au/__data/assets/pdf_file/0010/22231/51269.pdf>.
 
@@ -95,3 +97,9 @@ I welcome discussion.
 [^jw-kaifeng]: Japhet, "What China Doesn't Want You To Know," YouTube, 4 November 2026. <https://www.youtube.com/watch?v=7wG86aodTqs>
 
 [^jw-india]: Japhet, "India Had Jesus Before Europe Did (3 Times History Confirms It)," YouTube, 23 August 2026. <https://www.youtube.com/watch?v=PVXf2Ke1KQI>
+
+[^torrance]: Thomas Torrance, *China's First Missionaries: Ancient Israelites* (1937), <https://tftorrance.org/1937-TT-1>.
+
+[^qiang]: Thomas F. Torrance's foreword to the 1988 second edition of *China's First Missionaries*, quoted in Margot Crossing, "The Peoples of the Lost Book" (Bishkek, 2019). See Part 1 of this series.
+
+[^meakin]: Esther Chen, *The Hidden Qiang: "Sons of Sheep"* (Sichuan, 2012); Rachel Meakin, *Thomas Torrance, China and the Qiang* (Handsel Press, 2023), 376–399, on Torrance's critics, <https://handselpress.org.uk/product/thomas-torrance-china-and-the-qiang/>.

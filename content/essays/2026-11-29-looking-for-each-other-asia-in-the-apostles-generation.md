@@ -2,7 +2,7 @@
 title: "Looking for Each Other: Asia in the Apostles' Generation"
 date: 2026-11-29
 author: Richard Hewitt (Risbek)
-summary: "In the same years the apostles went east looking for the lost sheep of Israel, the emperor of China sent men west looking for a god. Part 2 of 3 checks Japhet's research from the star of 5 BC to the dream of AD 64, and sets it in God's work across Asia, from Parthia to the Saka lands of Thomas's king."
+summary: "In the same years the apostles went east looking for the lost sheep of Israel, the emperor of China sent men west looking for a god. Part 2 of 3 checks the research of Japhet Nip and Ryan Steed Parks from the star of 5 BC to the dream of AD 64, and sets it in God's work across Asia, from the Qiang mountains to Parthia and the Saka lands of Thomas's king."
 draft: true
 ---
 
@@ -10,7 +10,9 @@ When Yeshua sent out the Twelve, his first order was narrow: "Do not go onto the
 
 So the apostles went east. And in those same years, at the other end of Asia, the emperor of China dreamed of a golden man and sent envoys west to find him.
 
-In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) we followed the Cantonese YouTube creator Japhet ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. Here we follow him into the first century, and then step back to look at the whole of Asia in the generation that saw the Messiah. Japhet draws here on the astronomer Mark Matney, the French researcher Pierre Perrier, the theologian Wang Weifan and the old Thomas traditions of India, and the Institute's research on the Saka and the scattered tribes fills in more of the same picture. We checked his claims against the Chinese annals. On the star, the dream of AD 64 and Thomas, his conclusions hold. On the eclipse of AD 31 we part ways with him, and we explain why.
+In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) we followed the Cantonese YouTube creator Japhet Nip ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records, alongside Ryan Steed Parks, Thomas Torrance, Rachel Meakin and Esther Chen. Here we follow them into the first century, and then step back to look at the whole of Asia in the generation that saw the Messiah.
+
+Japhet draws here on the astronomer Mark Matney, the French researcher Pierre Perrier, the theologian Wang Weifan and the old Thomas traditions of India. Parks reached several of the same Chinese records before him, in his book *Ancient China's Hebrew Connection* (2021) and in a video he released in February 2026, "Ancient Chinese Recorded Signs of Jesus Christ." Torrance, Meakin and Chen show who was already living in western China when the emperor looked west, and the Institute's research on the Saka and the scattered tribes fills in more of the same picture. We checked their claims against the Chinese annals. On the star, the dream of AD 64 and Thomas, their conclusions hold. On the eclipse of AD 31 the record turned out stronger than we first thought in one place and weaker in another, and we explain both.
 
 ![Sketch map of Asia from Jerusalem to China, showing the apostles' routes east through Edessa, Adiabene, Babylon and Sakastan to Taxila and by sea to Muziris, and Emperor Ming's envoys going west from Luoyang through Dunhuang and Kashgar toward India](/images/essays/asia-apostles-generation-map.svg)
 
@@ -20,31 +22,39 @@ In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-an
 
 The *Han Shu*, the official history of the Former Han, records a "broom star," a comet, in the second year of Emperor Ai, 5 BC. It appeared in the east and stayed more than seventy days. In December 2025 the NASA planetary scientist Mark Matney, writing on his own account, published a study in the *Journal of the British Astronomical Association* modelling the comet's orbit from the Chinese record. He found that it could have passed very close to the earth in June of 5 BC and appeared to hang still in the sky for hours, which would match Matthew's star that "went ahead of them until it stood over the place where the Child was" (Matthew 2:9).[^matney]
 
-Japhet makes this his number one point. We checked it: the study is real and peer-reviewed.[^jw-five] A fair reader should also hear the caution. The astrophysicist Ralph Neuhäuser has warned that the older a record is, the less detail it keeps, and Matney himself says he would prefer more sources.[^neuhauser] What the record proves is that Chinese court astronomers saw a long-lasting comet in the east in the window when most scholars place the birth of Yeshua (about 6–4 BC). Whether the comet was the star, the record cannot tell us.
+Japhet makes this his number one point. We checked it: the study is real and peer-reviewed.[^jw-five] Parks made the star his first sign as well. He counts five Chinese entries for a new star in the years around the birth, all placing it by the Ox Herd stars next to Altair, the part of the sky where Matney's comet stood. Parks dates the birth more tightly, to early April at the start of Passover, by his own conversion of the Chinese calendar, which we have not been able to check.[^parks-signs] A fair reader should also hear the caution. The astrophysicist Ralph Neuhäuser has warned that the older a record is, the less detail it keeps, and Matney himself says he would prefer more sources.[^neuhauser] What the record proves is that Chinese court astronomers saw a long-lasting comet in the east in the window when most scholars place the birth of Yeshua (about 6–4 BC). Whether the comet was the star, the record cannot tell us.
 
 The Institute would add who came to Bethlehem: "Magi from the east arrived in Jerusalem" (Matthew 2:1). The Magi were a priestly tribe of the Medes, according to Herodotus, and "the cities of the Medes" are exactly where Assyria settled Israel's northern tribes (2 Kings 17:6). Balaam, who first said "a star will come forth from Jacob" (Numbers 24:17), came "from the mountains of the east" (Numbers 23:7). The East had been waiting a long time for that star.
 
 ## The eclipse of Emperor Guangwu
 
-One of Japhet's most-watched videos turns to the *Hou Han Shu*, the history of the Later Han compiled by Fan Ye in the 5th century.[^jw-eclipse] In the seventh year of Emperor Guangwu, on the last day of the third month, a day called *guihai*, "the sun was eclipsed." The emperor left the main throne hall, stood down the army and heard no business for five days. In the fourth month he issued an edict: "Of late yin and yang have gone wrong, and the sun and moon have been eclipsed. The faults of the hundred surnames rest on me, the One Man." He then proclaimed a general amnesty across the empire.[^hhs]
+One of Japhet's most-watched videos turns to the *Hou Han Shu*, the history of the Later Han compiled by Fan Ye in the 5th century.[^jw-eclipse] Parks set out the same records eight months earlier.[^parks-signs] In the seventh year of Emperor Guangwu, on the last day of the third month, a day called *guihai*, "the sun was eclipsed." The emperor left the main throne hall, stood down the army and heard no business for five days. Nineteen days after the eclipse, on the day *renwu* of the fourth month, he issued an edict: "Of late yin and yang have gone wrong, and the sun and moon have been eclipsed. The faults of the hundred surnames rest on me, the One Man." He then proclaimed a general amnesty across the empire.[^hhs]
 
-Japhet reads the edict as the theology of the cross in a pagan emperor's mouth: the sins of all the people laid on one man, and pardon for all under heaven. He sets the darkness beside Luke 23:44–45, where "the sun was darkened" at the crucifixion. He also cites two further lines, that on the eclipse day "a man from heaven died," and that three days later a halo ringed the sun.
+Both men read the edict as the theology of the cross in a pagan emperor's mouth: the sins of all the people laid on one man, and pardon for all under heaven. They set the darkness beside Luke 23:44–45, where "the sun was darkened" at the crucifixion. Both also cite two further lines, that the eclipse meant "a man from heaven died," and that three days later a halo ringed the sun. Parks calls the halo an iris of light around the sun on the morning of the resurrection.
 
-This is the one place where our check parts ways with Japhet, and we have to say why.
+Our check cuts both ways here, and we have to say why.
 
-The first problem is the date. The seventh year of Guangwu (Jianwu 7) is AD 31. Japhet's video dates it to 3 April AD 33, but that is a date proposed for the crucifixion, not the date of this record. The two leading candidate dates for the crucifixion are 7 April AD 30 and 3 April AD 33, and a 2023 study by Japanese astronomers argues for AD 30.[^soma] AD 31 matches neither.
+The line about the man from heaven is real, and it is older than the eclipse. In the *Hou Han Shu*'s treatise on the Five Phases, the entry for this eclipse carries a note by the 6th-century commentator Liu Zhao. He quotes the *Chunqiu Qiantanba*, a Han book of omens: "An eclipse on a *guihai* day: the Heavenly Man dies" (癸亥日蝕，天人崩).[^qiantanba] The word for "dies," 崩, is the word used for the death of a sovereign. Parks is right to call it a prophecy, in the sense that the book foretold what such an eclipse would mean before this one came. A fair reader should know that the same book gives an omen for every one of the sixty day names, and Liu Zhao himself warns that its omens do not always fit the events. The court historians read this eclipse as a sign of war on the border. Even so, a Han book said that an eclipse on this day name meant the death of the Heavenly Man, and in the generation of the cross the sun went dark on that day.
 
-The second problem is the wording of the edict. "The faults of the hundred surnames rest on me, the One Man" (百姓有過，在予一人) did not begin with Guangwu. It is a stock formula of royal self-blame going back to the *Analects* (20.1) and the *Book of Documents*, where the founders of the Shang and Zhou dynasties speak the same words. Eclipses were politically dangerous in Han China, and an edict of self-blame and amnesty was the expected response.[^morgan] The phrase "the sun and moon have been eclipsed" (日月薄食) refers to a run of eclipses, not one impossible event of both at once.
+The date is the weaker point. Guangwu's reign began in AD 25, so the seventh year, Jianwu 7, is AD 31. Both men date the eclipse to early April AD 33, Parks by his own reconciliation of the Chinese and Hebrew calendars, and Japhet uses the same date. We could not reproduce that reconciliation. The two leading candidate dates for the crucifixion are 7 April AD 30 and 3 April AD 33, and a 2023 study by Japanese astronomers argues for AD 30.[^soma] As the Han calendar stands, AD 31 matches neither.
 
-The third problem is the two extra lines. We could not find "a man from heaven died" or the halo three days later in the annals of Guangwu or in the treatise on portents. Both circulate widely online, usually in the same English wording and without a page reference. Until someone produces the Chinese text, they should be set aside.
+The edict needs a closer reading too. "The faults of the hundred surnames rest on me, the One Man" (百姓有過，在予一人) did not begin with Guangwu. It is a stock formula of royal self-blame going back to the *Analects* (20.1) and the *Book of Documents*, where the founders of the Shang and Zhou dynasties speak the same words. Eclipses were politically dangerous in Han China, and an edict of self-blame and amnesty was the expected response.[^morgan] Parks's English version also runs on into words that ask for "the one virtuous and upright Shepherd." The Chinese says something plainer. The dukes, the ministers, the Colonel-Director and the provincial governors, whose title 州牧 means "shepherd of the province," were each to recommend one man who was "worthy and upright" (賢良方正), a standard way of recruiting officials. The phrase "the sun and moon have been eclipsed" (日月薄食) refers to a run of eclipses, not to the sun and moon both going dark at once.
 
-What remains is still worth noticing. In the generation of the crucifixion, the most powerful ruler in Asia stopped his government for five days over darkness in the sky, said the guilt of his people lay on one man, and pardoned the empire. Amos had said that in the day of judgment God would "make the sun go down at noon" and "darken the earth in the daytime" (Amos 8:9). Isaiah had said, "the LORD has laid upon Him the iniquity of us all" (Isaiah 53:6). Guangwu did not know either verse. His words ran along the same groove because Heaven had taught the nations the same grammar of guilt and pardon. It is a picture, and it should not be treated as a record of the cross.
+The halo three days later is still open. The day Parks gives, *bingyin* of the fourth month, is indeed three days after *guihai*, but we have not yet found the entry in the *Hou Han Shu*. It may stand in another Han source. Until the Chinese text is produced, it should be held loosely.
 
-Japhet's own conclusion is gentler than his title: the annals, he says, never tell you who died. We agree, and would leave the record as silent as it is.
+What remains is worth more than we first allowed. In the generation of the crucifixion, the most powerful ruler in Asia stopped his government for five days over darkness in the sky, said the guilt of his people lay on one man, and pardoned the empire, and a Han omen book had already said that such a darkness meant the Heavenly Man would die. Amos had said that in the day of judgment God would "make the sun go down at noon" and "darken the earth in the daytime" (Amos 8:9). Isaiah had said, "the LORD has laid upon Him the iniquity of us all" (Isaiah 53:6). Guangwu knew neither verse. His words ran along the same groove because Heaven had taught the nations the same grammar of guilt and pardon.
+
+Japhet's own conclusion is careful: the annals, he says, never tell you who died. We agree, and we would add that one Han book had already named him the Heavenly Man.
+
+## Israel already in western China
+
+When Emperor Ming looked west for a god, the seed of Israel was already in his own western provinces. Thomas Torrance, the Scottish missionary who lived in Chengdu in the early 1900s and worked among the Qiang into the 1930s, gave his 1937 book a title that says it all: *China's First Missionaries: Ancient Israelites*. He reported that a Dr McGowan had told the British Association in 1860 of a numerous colony of Jews in Chengdu about a century before Jesus.[^torrance] Rachel Meakin's *Thomas Torrance, China and the Qiang* (2023) follows his search for Qiang origins through his own letters and articles, and it answers the critics who dismissed him.[^meakin]
+
+Esther Chen comes to the same place from inside the region. In *The Hidden Qiang: "Sons of Sheep"* she argues that a remnant of priestly families moved up into the mountains of southwestern China to keep their customs and their history.[^chen] Parks gives the same picture a date: Levites among the exiles of the northern tribes settled in the Sichuan basin, and when the state of Qin conquered the region in 316 BC, a group of them withdrew into the mountains of northwestern Sichuan, where he identifies them with the Qiang.[^parks-book] As Part 1 showed, a Qiang priest in 1925 still knew the rite of the Day of Atonement. The emperor's envoys took the road west through Dunhuang and Kashgar. The people who could have told them about the one God of the open altar were living a few days' walk from Chengdu.
 
 ## The emperor's dream, AD 64
 
-Japhet's best video is the one where he is most careful, and our check confirms it point by point.[^jw-ming] Emperor Ming, Guangwu's son, dreamed of a tall golden man with light shining from the top of his head. He asked his ministers what it meant. Someone answered that in the West there was a god called Fo, the Buddha. Ming sent envoys west, toward Tianzhu, India. The *Hou Han Shu* chapter on the Western Regions records it, and tradition says they came home with two Indian monks and scriptures on a white horse, and the emperor built the White Horse Temple outside Luoyang.[^hhs-xiyu]
+Japhet Nip's best video is the one where he is most careful, and our check confirms it point by point.[^jw-ming] Emperor Ming, Guangwu's son, dreamed of a tall golden man with light shining from the top of his head. He asked his ministers what it meant. Someone answered that in the West there was a god called Fo, the Buddha. Ming sent envoys west, toward Tianzhu, India. The *Hou Han Shu* chapter on the Western Regions records it, and tradition says they came home with two Indian monks and scriptures on a white horse, and the emperor built the White Horse Temple outside Luoyang.[^hhs-xiyu]
 
 ![The entrance gate of the White Horse Temple in Luoyang, with stone horses in front and trees behind](/images/backup/27495-Luoyang_White_Horse_Temple.jpg)
 
@@ -92,11 +102,13 @@ Bartholomew may have gone further still. Eusebius says that when the teacher Pan
 
 Japhet's India video follows Thomas south to the Malabar coast in AD 52, where the Roman port of Muziris has now been excavated at Pattanam, full of Mediterranean amphorae. The Thomas Christians there began, by their own tradition, among Brahmin families and among the Jewish traders already on that coast.[^jw-india] We return to them in the third essay.
 
-Few of these stories can be proven on their own. Some are certain (Pentecost, Adiabene, Gondophares). Some rest on church tradition (Thomas, Bartholomew). A few are legend (the letters between Yeshua and King Abgar of Edessa that Eusebius copied are almost certainly not genuine). Taken together, they show a continent in motion in a single generation. The Messiah had said the message of the kingdom would be preached "in all the world as a testimony to all nations" (Matthew 24:14). Asia, where the lost tribes had gone, was never an afterthought in that plan.
+The same generation saw the far end of Asia stirring. North-east of Han China lay the kingdom of Buyeo (夫餘), already old in the apostles' day, and Parks traces Israelite ancestors of the Koreans through Buyeo, and of the Japanese through Buyeo and the Hata (秦) clan that later crossed to Japan.[^parks-east] The Institute's own research on the Japanese runs along the same lines. These are arguments still to be tested, but they show how far east the question reaches.
+
+Few of these stories can be proven on their own. Some are certain (Pentecost, Adiabene, Gondophares, the Qiang customs Torrance recorded). Some rest on church tradition (Thomas, Bartholomew). A few are legend (the letters between Yeshua and King Abgar of Edessa that Eusebius copied are almost certainly not genuine). Taken together, they show a continent in motion in a single generation. The Messiah had said the message of the kingdom would be preached "in all the world as a testimony to all nations" (Matthew 24:14). Asia, where the lost tribes had gone, was never an afterthought in that plan.
 
 ## Buddha and Confucius: an older seed
 
-Japhet does not take up the question of Israelite descent, but his research runs straight into it. Confucius in the Liezi looks to the West for a sage. Emperor Ming dreams of a shining man from the West. The answer China received was the Buddha. Who were these two teachers, and where did they come from?
+Japhet Nip does not take up the question of Israelite descent, but his research runs straight into it. Confucius in the Liezi looks to the West for a sage. Emperor Ming dreams of a shining man from the West. The answer China received was the Buddha. Who were these two teachers, and where did they come from?
 
 The Institute's position, set out in our earlier essays, is that both lived in the centuries after Israel was "sown among the nations," and that both drew from that seed.
 
@@ -120,7 +132,7 @@ I welcome discussion.
 
 *Scripture quotations are from the Berean Standard Bible (BSB).*
 
-*See the Han Chinese, Qiang, Saint Thomas Christians and Assyrian Christians entries on the [map](/map) and Japhet's videos in the [Library](/library?q=japhet).*
+*See the Han Chinese, Qiang, Saint Thomas Christians and Assyrian Christians entries on the [map](/map), and the videos of Japhet Nip and Ryan Steed Parks in the [Library](/library?q=japhet).*
 
 [^josephus]: Josephus, *Antiquities of the Jews* 11.133 (11.5.2).
 
@@ -132,7 +144,7 @@ I welcome discussion.
 
 [^jw-eclipse]: Japhet, "I Found Something in China's Imperial Records That Shouldn't Be There," YouTube, 3 October 2026. <https://www.youtube.com/watch?v=w4Utjo2Wju0>
 
-[^hhs]: Fan Ye, *Hou Han Shu* (後漢書), "Annals of Emperor Guangwu" (光武帝紀), Jianwu 7 (AD 31): 三月癸亥晦，日有食之，避正殿，寢兵，不聽事五日 … 夏四月 … 詔曰：「比陰陽錯謬，日月薄食。百姓有過，在予一人。大赦天下。」
+[^hhs]: Fan Ye, *Hou Han Shu* (後漢書), "Annals of Emperor Guangwu" (光武帝紀), Jianwu 7 (AD 31): 三月癸亥晦，日有食之，避正殿，寢兵，不聽事五日 … 夏四月壬午，詔曰：「比陰陽錯謬，日月薄食。百姓有過，在予一人，大赦天下。公、卿、司隷、州牧舉賢良、方正各一人，遣詣公車，朕將覽試焉。」 Text at Wikisource: <https://zh.wikisource.org/wiki/後漢書/卷1下>.
 
 [^soma]: Mitsuru Sôma, Kiyotaka Tanikawa and Yo-Ichiro Sato, "The Date of Christ's Crucifixion and the Earth's Rotation," *Journal of Astronomical History and Heritage* 26, no. 2 (2023): 489–498.
 
@@ -163,3 +175,18 @@ I welcome discussion.
 [^jw-india]: Japhet, "India Had Jesus Before Europe Did (3 Times History Confirms It)," YouTube, 23 August 2026. <https://www.youtube.com/watch?v=PVXf2Ke1KQI>
 
 [^shiji]: Sima Qian, *Shiji* (史記), "Hereditary House of Confucius" (孔子世家), which traces Confucius's ancestors to the dukes of Song, heirs of the Shang royal line.
+
+[^parks-signs]: Ryan Steed Parks, "Ancient Chinese Recorded Signs of Jesus Christ: Star, Blackout, Iris (Birth Atonement Resurrection)," YouTube, Truth Shall Prevail (official), 4 February 2026, <https://www.youtube.com/watch?v=sNJafK2XlmA>; and "Jesus Christ died on the cross Thursday April 2, 33 (according to Hebrew and Chinese records)," <https://www.youtube.com/watch?v=bKht4_-he1I>.
+
+[^parks-book]: Ryan Steed Parks, *Ancient China's Hebrew Connection: Over 200 Compelling Correlations that Tie Ancient China to Ancient Israel* (2021); and "Chinese Lunar New Year began as the Israelite Passover," YouTube, 23 June 2026, <https://www.youtube.com/watch?v=jF_bne20s6E>. On the Qin conquest of Shu in 316 BC, Sima Qian, *Shiji*, Annals of Qin.
+
+[^parks-east]: Ryan Steed Parks, "The Korean's Ancient Israelite Ancestors: Buyeo (부여=夫餘)," <https://www.youtube.com/watch?v=xYKYi7VFKYI>; and "Ancient Israelite Ancestors of the Japanese: Hata (秦); Buyeo (扶余)," <https://www.youtube.com/watch?v=x00PWrV2ohQ>, YouTube, Truth Shall Prevail (official), 2026.
+
+[^qiantanba]: Fan Ye, *Hou Han Shu*, Treatise on the Five Phases (五行志) 6, Jianwu 7, with Liu Zhao's commentary: 七年三月癸亥晦，日有蝕之。潛潭巴曰：「癸亥日蝕，天人崩。」 In the same treatise, under Jianwu 2, Liu Zhao notes that the *Chunqiu* weft books give an omen for each of the sixty days, so their omens do not always match events. Text at Wikisource: <https://zh.wikisource.org/wiki/後漢書/卷108>.
+
+[^torrance]: Thomas Torrance, *China's First Missionaries: Ancient Israelites* (1937), 8, on Dr McGowan's 1860 paper, as cited by Margot Crossing, "Oral Histories Intersecting" (2023). [On this site](/essays/2026-10-20-oral-histories-intersecting).
+
+[^meakin]: Rachel Meakin, *Thomas Torrance, China and the Qiang: Life in Early 20th Century Chengdu and among the Qiang of Western Sichuan* (Handsel Press, 2023), <https://handselpress.org.uk/product/thomas-torrance-china-and-the-qiang/>.
+
+[^chen]: Esther Chen, *The Hidden Qiang: "Sons of Sheep"* (Sichuan, 2012).
+
