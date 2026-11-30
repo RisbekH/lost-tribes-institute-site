@@ -2,7 +2,7 @@
 title: "China's Own Witnesses: Shangdi, the Lamb and the Land of Sinim"
 date: 2026-11-29
 author: Richard Hewitt (Risbek)
-summary: "A young Cantonese creator called Japhet Nip is reading China's oldest records, characters and customs back into Scripture. We checked his work and found his conclusions reliable. Part 1 of 3: the God of the emperors' altar, the lamb in China's writing, and the Passover kept in the mountains of Sichuan."
+summary: "A young Cantonese creator called Japhet Nip is reading China's oldest records, characters and customs back into Scripture. We checked his work and found his conclusions reliable. Part 1 of 4: the God of the emperors' altar, the lamb in China's writing, and the Passover kept in the mountains of Sichuan."
 ---
 
 Isaiah saw the scattered of Israel coming home "from far away, from the north and from the west," and from a land the Hebrew text calls Sinim (Isaiah 49:12). The Chinese Union Bible, the translation most Chinese readers still use, renders Sinim as 秦國, the land of Qin, which is China.
@@ -98,7 +98,7 @@ His reading holds up, and it has serious scholarly support. Gesenius and most 19
 
 For the Institute the verse is above all a promise: those of Israel who went as far as Sinim would come home from there. Yeshua said, "I was sent only to the lost sheep of the house of Israel" (Matthew 15:24), and "I have other sheep that are not of this fold. I must bring them in as well" (John 10:16). If the shepherds on the Min River, the people whose very name is a sheep over a man, are among them, then the Good Shepherd has been looking for them a long time.
 
-In the next essay we follow Japhet into the generation when the apostles went out looking for the lost sheep, and the emperor of China sent men west looking for a god.
+In the next essay we look at Esther Chen's book on the Qiang, "[Esther Chen's Lost Sheep of Israel in China](/essays/2026-11-30-the-lost-sheep-of-the-house-of-israel-found-in-china)." After that we follow Japhet into the generation when the apostles went out looking for the lost sheep, and the emperor of China sent men west looking for a god.
 
 He who does not gather scatters (Matthew 12:30).
 

@@ -1,8 +1,8 @@
 ---
 title: "Looking for Each Other: Asia in the Apostles' Generation"
-date: 2026-11-29
+date: 2026-12-01
 author: Richard Hewitt (Risbek)
-summary: "In the same years the apostles went east looking for the lost sheep of Israel, the emperor of China sent men west looking for a god. Part 2 of 3 checks the research of Japhet Nip and Ryan Steed Parks from the star of 5 BC to the dream of AD 64, and sets it in God's work across Asia, from the Qiang mountains to Parthia and the Saka lands of Thomas's king."
+summary: "In the same years the apostles went east looking for the lost sheep of Israel, the emperor of China sent men west looking for a god. Part 3 of 4 checks the research of Japhet Nip and Ryan Steed Parks from the star of 5 BC to the dream of AD 64, and sets it in God's work across Asia, from the Qiang mountains to Parthia and the Saka lands of Thomas's king."
 draft: true
 ---
 
@@ -10,7 +10,7 @@ When Yeshua sent out the Twelve, his first order was narrow: "Do not go onto the
 
 So the apostles went east. And in those same years, at the other end of Asia, the emperor of China dreamed of a golden man and sent envoys west to find him.
 
-In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) we followed the Cantonese YouTube creator Japhet Nip ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records, alongside Ryan Steed Parks, Thomas Torrance, Rachel Meakin and Esther Chen. Here we follow them into the first century, and then step back to look at the whole of Asia in the generation that saw the Messiah.
+In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) we followed the Cantonese YouTube creator Japhet Nip ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records, alongside Ryan Steed Parks, Thomas Torrance, Rachel Meakin and Esther Chen. In [the second](/essays/2026-11-30-the-lost-sheep-of-the-house-of-israel-found-in-china) we looked at Esther Chen's own case for the Qiang as Israel's lost sheep. Here we follow them into the first century, and then step back to look at the whole of Asia in the generation that saw the Messiah.
 
 Japhet draws here on the astronomer Mark Matney, the French researcher Pierre Perrier, the theologian Wang Weifan and the old Thomas traditions of India. Parks reached several of the same Chinese records before him, in his book *Ancient China's Hebrew Connection* (2021) and in a video he released in February 2026, "Ancient Chinese Recorded Signs of Jesus Christ." Torrance, Meakin and Chen show who was already living in western China when the emperor looked west, and the Institute's research on the Saka and the scattered tribes fills in more of the same picture. We checked their claims against the Chinese annals. On the star, the dream of AD 64 and Thomas, their conclusions hold. On the eclipse of AD 31 the record turned out stronger than we first thought in one place and weaker in another, and we explain both.
 
@@ -50,7 +50,7 @@ Japhet's own conclusion is careful: the annals, he says, never tell you who died
 
 When Emperor Ming looked west for a god, the seed of Israel was already in his own western provinces. Thomas Torrance, the Scottish missionary who lived in Chengdu in the early 1900s and worked among the Qiang into the 1930s, gave his 1937 book a title that says it all: *China's First Missionaries: Ancient Israelites*. He reported that a Dr McGowan had told the British Association in 1860 of a numerous colony of Jews in Chengdu about a century before Jesus.[^torrance] Rachel Meakin's *Thomas Torrance, China and the Qiang* (2023) follows his search for Qiang origins through his own letters and articles, and it answers the critics who dismissed him.[^meakin]
 
-Esther Chen comes to the same place from inside the region. In *The Hidden Qiang: "Sons of Sheep"* she argues that a remnant of priestly families moved up into the mountains of southwestern China to keep their customs and their history.[^chen] Parks gives the same picture a date: Levites among the exiles of the northern tribes settled in the Sichuan basin, and when the state of Qin conquered the region in 316 BC, a group of them withdrew into the mountains of northwestern Sichuan, where he identifies them with the Qiang.[^parks-book] As Part 1 showed, a Qiang priest in 1925 still knew the rite of the Day of Atonement. The emperor's envoys took the road west through Dunhuang and Kashgar. The people who could have told them about the one God of the open altar were living a few days' walk from Chengdu.
+Esther Chen comes to the same place from inside the region. In *The Hidden Qiang: "Sons of Sheep"* she argues that a remnant of priestly families moved up into the mountains of southwestern China to keep their customs and their history.[^chen] Parks gives the same picture a date: Levites among the exiles of the northern tribes settled in the Sichuan basin, and when the state of Qin conquered the region in 316 BC, a group of them withdrew into the mountains of northwestern Sichuan, where he identifies them with the Qiang.[^parks-book] As Parts 1 and 2 showed, a Qiang priest in 1925 still knew the rite of the Day of Atonement. The emperor's envoys took the road west through Dunhuang and Kashgar. The people who could have told them about the one God of the open altar were living a few days' walk from Chengdu.
 
 ## The emperor's dream, AD 64
 

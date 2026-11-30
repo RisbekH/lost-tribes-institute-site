@@ -1,10 +1,12 @@
 ---
-title: "The Lost Sheep of the House of Israel Found in China"
+title: "Esther Chen's Lost Sheep of Israel in China"
 date: 2026-11-30
 author: Richard Hewitt (Risbek)
-summary: "Esther Chen's The Hidden Qiang argues that the 'sons of sheep' of Sichuan are a priestly remnant of Israel's northern tribes. The door, the uncut altars, the twelve white stones and the priest who knew Leviticus are her strongest pieces; the sound-alike names and early DNA are leads, not settled fact."
+summary: "Part 2 of 4. Esther Chen's The Hidden Qiang argues that the 'sons of sheep' of Sichuan are a priestly remnant of Israel's northern tribes. The door, the uncut altars, the twelve white stones and the priest who knew Leviticus are her strongest pieces; the sound-alike names and early DNA are leads, not settled fact."
 draft: false
 ---
+
+*Part 2 of 4 in our series on Israel in China. Part 1 is "[China's Own Witnesses: Shangdi, the Lamb and the Land of Sinim](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim)."*
 
 On May 12, 2008, a great earthquake tore through the mountain valleys of Aba Prefecture in Sichuan. Esther Chen writes that it took the lives of roughly 30 percent of China's Qiang people. A little over 200,000 remain.
 
@@ -28,15 +30,15 @@ I want to set out her case plainly, and to say where the evidence is strong and 
 
 ## Sons of sheep
 
-Chen dated her preface in Chengdu in December 2012. From 2010 she had walked villages along the Ancient Tea and Horse Trail and among peoples related to the old Qiang. Kristi Stirling, who translated the book into English in 2015, called it a collection of "Puzzle Pieces," some more scientific, others more speculative. Chen often leaves questions open.
+Chen dated her preface in Chengdu in December 2012. From early 2010 she researched ancient Israel and China's history; after reading widely, she returned to China and walked villages along the Ancient Tea and Horse Trail and among peoples related to the old Qiang. Kristi Stirling, who translated the book into English in 2015, called it a collection of "Puzzle Pieces," some more scientific, others more speculative. Chen often leaves questions open.
 
 The Chinese character for Qiang, 羌, combines "sheep" and "son." The Han lexicographer Xu Shen, writing in 121 AD, said: "Qiang: Western Rong shepherds. The Chinese character is classified under the sheep category. Meaning: Sons of sheep."
 
-Chen's claim is larger than the name. She argues that the "Western Qiang," who first stand out in Chinese records in the Eastern Zhou period, about 770 to 221 BC, are among the lost tribes of northern Israel, carried off by Assyria in the 700s BC. Most of them, she says, blended into the Han and into many southwest minority peoples. A priestly remnant kept the old customs in the Sichuan mountains.
+Chen argues that the "Western Qiang," who first stand out in Chinese records in the Eastern Zhou period, about 770 to 221 BC, are among the lost tribes of northern Israel, carried off by Assyria in the 700s BC. Most of them, she says, blended into the Han and into many southwest minority peoples. A priestly remnant kept the old customs in the Sichuan mountains.
 
 If she is right, a great deal of what we call Chinese civilization has a root in northern Israel, reaching back to Solomon, Moses, and Abraham. "If we posit that Chinese civilization is mainly rooted in the culture of the ancient northern kingdom of Israel," she writes, "then the well-known expression that is shared by Chinese and Jews alike, 'The Chinese are the Jews of the East,' really isn't a joke after all."
 
-Chen is not the first to notice how far the Qiang reach. The Chinese anthropologist Fei Xiaotong, one of the founders of sociology in China, wrote that the Qiang's part in forming the Chinese nation was the opposite of the Han's: "The Han were mainly on the receiving end, and grew their population, while the Qiang mainly supplied, and contributed to the strength of other ethnic groups. Many ethnic groups, including the Han, were recipients of Qiang blood."
+Chen is not the first to notice how far the Qiang reach. The Chinese anthropologist Fei Xiaotong, one of the founders of sociology in China, wrote that the Qiang's part in forming the Chinese nation was the opposite of the Han's: "The Han were mainly on the receiving end, and grew their population, while the Qiang mainly supplied, and contributed to the strength of other ethnic groups. Many ethnic groups, including the Han, were recipient of Qiang blood."
 
 Chen renders his point as a people who have "transfused blood" to Asia's other ethnic peoples. A people that small, and who mixed into everyone around them, is the kind of remnant Scripture described:
 
@@ -92,11 +94,7 @@ Leviticus 16 is the chapter of the scapegoat:
 
 > Then he is to lay both hands on the head of the live goat and confess over it all the iniquities and rebellious acts of the Israelites in regard to all their sins. He is to put them on the goat's head and send it away into the wilderness by the hand of a man appointed for the task. (Leviticus 16:21)
 
-Writing more than fifty years later, the younger Torrance was still convinced of his father's main thesis, "that the origins of the Chiang and their religion lie deep in antiquity, in the prehistory of ancient Israel."
-
-American anthropologist and missionary David Crockett Graham also worked in the Qiang country from the 1920s to the 1940s. Chen cites his 1958 Smithsonian monograph, *The Customs and Religion of the Ch'iang*, for a tradition he shared with the Chinese ethnographer Zhuang Xueben: two peoples, the Tzula and the Gula, went to war; the Tzula — the Qiang — lost and scattered. Zhuang recorded the same story under the name Zila, and a word from heaven: "The Zila will not be wiped out."
-
-A people that remembers a lost book, eaten by a sheep or a goat on a long flight, is a people that knows it once had Scriptures and no longer does.
+Writing more than fifty years later, the younger Torrance was still convinced of his father's main thesis, "that the origins of the Chiang and their religion lie deep in antiquity, in the prehistory of ancient Israel." Chen records the same memory of a lost book. "We originally had a script and holy writings but an ancient Qiang priest, migrating to escape from troubles, grew tired and fell asleep. As he slept, a sheep stole the sacred scroll and ate it" (p. 90). She also gives a mountain-goat version (p. 132), and cites Zhuang Xueben: during the flight, "some sheep ate their books" (p. 223). Is that the book the priest at Oir recognized?
 
 ## Which tribes she names
 
@@ -106,21 +104,21 @@ The first is Simeon, especially the clan of Zerah. Some Qiang of Wenchuan, Lixia
 
 I will be honest about that last step. A living self-name like Zila or Zerah, recorded by more than one fieldworker, is a lead worth following. The leap from Zerah to the word "China" is much more speculative. Chen is allowed to ask the question. We are not required to treat the answer as settled.
 
-The second is Levi. She links the Naxi of Lijiang, historically called Moxie, to the name Moses — Moshi in her rendering — and points to their seven-star sheepskin capes as a memory of the seven-branched lampstand. Sound-alike names are weaker than a cape you can photograph. The cape is the better witness.
+The second is Levi. She links the Naxi of Lijiang, historically called Moxie, to the name Moses — Moshi in her rendering — and points to their seven-star sheepskin capes as a memory of the seven-branched lampstand. In our work we find a lot of material, just as archaeologists would at a dig. We sift through material like this to choose whether or not we will present it. I don't consider this level of speculation worthwhile.
 
-The third is Naphtali. Some Tibetans, she argues, hold the deer sacred and prize turquoise, matching that tribe's symbols.
+The third tribe is Naphtali. Some Tibetans, she argues, hold the deer sacred and prize turquoise, matching that tribe's symbols.
 
 Three questions she leaves open. Some Han in Shaanxi, Henan, and Shandong may, she thinks, be tied to Issachar. The Dulong of northwestern Yunnan, descendants of the ancient Qiang, "may have their origins in the tribe of Manasseh." Some groups in China's northeast may be Dan. "With regard to these three tribes," she says, "research is currently still in process."
 
-I note that last point for my own work. Chen's Manasseh is an open question about the Dulong of Yunnan. She does not discuss the Kyrgyz, the Manas epic, or the genealogy traditions I have spent my years on. Her road still matters: it treats China as a bridge, not a dead end.
+Chen's Manasseh is an open question about the Dulong of Yunnan. She does not discuss the Kyrgyz, the Manas epic, or the genealogy traditions I have spent my years on. But she acknowledges that the Qiang came from the west. Her research presents China as a hub for the tribes of Israel coming and going throughout the ages.
 
 ![Sketch map of the tribal placements proposed by Esther Chen: Simeon among the Qiang of Sichuan, Levi among the Naxi of Lijiang, Naphtali among Tibetans, and open questions for Issachar in Shaanxi, Henan and Shandong, Manasseh among the Dulong of Yunnan, and Dan in the northeast](/images/essays/esther-chen-tribal-placements.svg)
 
 *Tribal placements proposed by Esther Chen. Solid markers are identifications she offers; open markers are questions she leaves open. Source: The Hidden Qiang, pp. 221–231. Sketch map by the Lost Tribes Institute.*
 
-## Two roads east
+## Two Roads East
 
-On the date of their arrival, Chen is more careful than the tourist signs. "Reliable evidence from archeological discoveries and traditions preserved by Qiang themselves both similarly only point to the presence of Qiang in China from the Warring States period (475-221 BC)." The popular claim of a five-thousand-year descent from the emperor Yan, she says, is not what the ground shows. "Therefore, we can infer that the Qiang migrated to today's Aba Prefecture in Sichuan sometime between 700 and 200 BC, which is precisely the period in which Israel's northern kingdom of Israel suffered defeat and was scattered in all directions."
+On the date of their arrival, Chen is more careful. Both archaeology and the Qiang's own traditions, she writes, only point to the presence of Qiang in China from the Warring States period (475-221 BC). The popular claim of a five-thousand-year descent from the emperor Yan, she says, is not what the ground shows. "Therefore, we can infer that the Qiang migrated to today's Aba Prefecture in Sichuan sometime between 700 and 200 BC, which is precisely the period in which Israel's northern kingdom of Israel suffered defeat and was scattered in all directions."
 
 Where did they come from? Elders of the Naxi, a people she counts among the Western Qiang's descendants, recall: "Our forefathers came from the direction of Turkey and passed through Siberia...."
 
@@ -142,7 +140,7 @@ The prophets never treated the northern tribes as gone for good.
 
 > Hear, O nations, the word of the LORD, and proclaim it in distant coastlands: "The One who scattered Israel will gather them and keep them as a shepherd keeps his flock." (Jeremiah 31:10)
 
-Isaiah adds, "He will raise a banner for the nations and gather the exiles of Israel; He will collect the scattered of Judah from the four corners of the earth" (Isaiah 11:12). He even names a far horizon: "Behold, they will come from far away, from the north and from the west, and from the land of Aswan" (Isaiah 49:12). The traditional Hebrew text, as the translators note, says "the land of Sinim." I will not pretend that old debate is closed. I will only say that Scripture itself keeps looking far away, and east, for a people who were scattered.
+Isaiah adds, "He will raise a banner for the nations and gather the exiles of Israel; He will collect the scattered of Judah from the four corners of the earth" (Isaiah 11:12). He even names a far horizon: "Behold, they will come from far away, from the north and from the west, and from the land of Aswan" (Isaiah 49:12). The traditional Hebrew text, as the translators note, says "the land of Sinim." I will not pretend that the old debate is closed. I will only say that Scripture itself keeps looking far away, and east, for a people who were scattered.
 
 Ezekiel was told to take two sticks, one for Judah and one for Joseph, and join them: "I will take the Israelites out of the nations to which they have gone, and I will gather them from all around and bring them into their own land. I will make them one nation in the land, on the mountains of Israel, and one king will rule over all of them" (Ezekiel 37:21–22).
 
@@ -158,7 +156,7 @@ What remains, even after those caveats, is a people called sons of sheep, living
 
 I welcome the discussion.
 
-*See the Qiang entry on the [map](/map) and the series that begins with "[China's Own Witnesses](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim)."*
+*See the Qiang entry on the [map](/map). This is Part 2 of 4 in our series on Israel in China; Part 1 is "[China's Own Witnesses](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim)."*
 
 ## Sources
 

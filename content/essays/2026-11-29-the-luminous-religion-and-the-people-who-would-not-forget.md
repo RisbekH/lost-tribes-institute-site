@@ -1,14 +1,14 @@
 ---
 title: "The Luminous Religion and the People Who Would Not Forget"
-date: 2026-11-29
+date: 2026-12-02
 author: Richard Hewitt (Risbek)
-summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 3 of 3 checks Japhet Nip's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them, finds it reliable, and adds a fourth: the Qiang."
+summary: "A stone in Xi'an, a synagogue in Kaifeng and a bent cross in Kerala. Part 4 of 4 checks Japhet Nip's research into three Asian communities that kept the name of Israel's God, or of Israel's Messiah, long after the rest of the world forgot them, finds it reliable, and adds a fourth: the Qiang."
 draft: true
 ---
 
 Zechariah promised, "Though I sow them among the nations, they will remember Me in distant lands" (Zechariah 10:9). Moses promised, "Even if you have been banished to the farthest horizon, He will gather you and return you from there" (Deuteronomy 30:4).
 
-In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet Nip ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him and Ryan Steed Parks into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in distant lands. Each was cut off and nearly erased, and each kept its name. On all three, his work sits alongside research by others and by the Institute: Asahel Grant on the Church of the East, our own essay on Kaifeng, and the long Kerala tradition of Thomas. We checked him against the sources and found his accounts reliable, with a few slips in dates that we note along the way.
+In [the first essay](/essays/2026-11-29-chinas-own-witnesses-shangdi-the-lamb-and-the-land-of-sinim) of this series we followed the Cantonese creator Japhet Nip ([@japhetsworld](https://www.youtube.com/@japhetsworld)) into the God, the lamb and the Passover remembered in China's oldest records. In [the second](/essays/2026-11-30-the-lost-sheep-of-the-house-of-israel-found-in-china) we looked at Esther Chen's case for the Qiang, and in [the third](/essays/2026-11-29-looking-for-each-other-asia-in-the-apostles-generation) we followed him and Ryan Steed Parks into the first century, when the apostles went east and the emperor of China looked west. Here we follow three of his videos to three communities in Asia that remembered in distant lands. Each was cut off and nearly erased, and each kept its name. On all three, his work sits alongside research by others and by the Institute: Asahel Grant on the Church of the East, our own essay on Kaifeng, and the long Kerala tradition of Thomas. We checked him against the sources and found his accounts reliable, with a few slips in dates that we note along the way.
 
 ## The stone in Xi'an
 
