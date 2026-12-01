@@ -641,7 +641,8 @@
   "author": "Elias Boudinot",
   "availability": "online",
   "entries": [
-   "native"
+   "native",
+   "lenape"
   ],
   "kind": "book",
   "linkLabel": "Read at Internet Archive",
@@ -652,6 +653,53 @@
   "year": 1816,
   "id": "book-elias-boudinot-a-star-in-the-west",
   "lang": "en"
+ },
+ {
+  "availability": "online",
+  "publicDomain": true,
+  "lang": "en",
+  "note": "Indian Notes and Monographs, Museum of the American Indian. The fullest description of the twelve-night Big House ceremony, the twelve heavens and the carved faces.",
+  "author": "M. R. Harrington",
+  "entries": [
+   "lenape"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Project Gutenberg",
+  "title": "Religion and Ceremonies of the Lenape",
+  "url": "https://gutenberg.org/ebooks/72988",
+  "year": 1921,
+  "id": "book-harrington-religion-ceremonies-lenape"
+ },
+ {
+  "availability": "online",
+  "publicDomain": true,
+  "lang": "en",
+  "note": "Moravian missionary's account; Chapter I gives the Lenape migration tradition from the west and the war with the Talligewi.",
+  "author": "John Heckewelder",
+  "entries": [
+   "lenape"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Project Gutenberg",
+  "title": "History, Manners, and Customs of the Indian Nations Who Once Inhabited Pennsylvania and the Neighbouring States",
+  "url": "https://www.gutenberg.org/ebooks/50350",
+  "year": 1819,
+  "id": "book-heckewelder-history-manners-customs"
+ },
+ {
+  "availability": "online",
+  "publicDomain": false,
+  "lang": "en",
+  "note": "Archaeology magazine on how the Walam Olum, published by Rafinesque in 1836, was shown to be a fabrication.",
+  "author": "",
+  "entries": [
+   "lenape"
+  ],
+  "kind": "article",
+  "title": "The Walam Olum hoax",
+  "url": "https://archive.archaeology.org/online/features/hoaxes/walam_olum.html",
+  "year": null,
+  "id": "article-archaeology-walam-olum-hoax"
  },
  {
   "author": "Erich Brauer",
@@ -1524,6 +1572,22 @@
   "year": 2016,
   "id": "book-navras-aafreedi-jews-judaizing-movements-and-the-tradition-of-israelite-descent-",
   "lang": "en"
+ },
+ {
+  "availability": "online",
+  "publicDomain": false,
+  "lang": "en",
+  "note": "Encyclopedia of Indian Religions (Springer). The Pashtun tradition of Israelite descent, recorded from the tenth century on, and how the tribes respond to research on it.",
+  "author": "Navras Jaat Aafreedi",
+  "entries": [
+   "maliha",
+   "pashtun"
+  ],
+  "kind": "article",
+  "title": "Israelite Origins of Pathan/Pashtun Tribes",
+  "url": "https://link.springer.com/referenceworkentry/10.1007/978-94-024-1267-3_913",
+  "year": 2018,
+  "id": "article-aafreedi-israelite-origins-pathan-pashtun"
  },
  {
   "author": "E. A. Mann",
@@ -2903,6 +2967,38 @@
   "year": null,
   "id": "video-james-adair-the-trader-who-claimed-native-americans-were-the-lost-tribes",
   "lang": "en"
+ },
+ {
+  "availability": "online",
+  "publicDomain": true,
+  "lang": "en",
+  "note": "Chekilli's 1735 migration legend of the Creek, with Gatschet's study of the Muscogee peoples.",
+  "author": "Albert S. Gatschet",
+  "entries": [
+   "creek"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Project Gutenberg",
+  "title": "A Migration Legend of the Creek Indians",
+  "url": "https://gutenberg.org/files/49031/old/49031-h/49031-h.htm",
+  "year": 1884,
+  "id": "book-gatschet-migration-legend-creek"
+ },
+ {
+  "availability": "online",
+  "publicDomain": true,
+  "lang": "en",
+  "note": "The naturalist's eyewitness account of Creek towns and the Busk.",
+  "author": "William Bartram",
+  "entries": [
+   "creek"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Documenting the American South",
+  "title": "Travels through North and South Carolina, Georgia, East and West Florida",
+  "url": "https://docsouth.unc.edu/nc/bartram/menu.html",
+  "year": 1791,
+  "id": "book-bartram-travels"
  },
  {
   "author": "",
@@ -4580,6 +4676,51 @@
   "year": null,
   "id": "video-uzbekistan-s-remaining-bukharan-jews-hold-to-their-traditions",
   "lang": "en"
+ },
+ {
+  "availability": "online",
+  "publicDomain": false,
+  "lang": "en",
+  "note": "Encyclopaedia Iranica: origins, the chala converts, Yosef Maimon's 1793 reforms, Russian and Soviet periods.",
+  "author": "",
+  "entries": [
+   "bukh"
+  ],
+  "kind": "article",
+  "title": "Bukhara vii. Bukharan Jews",
+  "url": "https://www.iranicaonline.org/?p=9693",
+  "year": null,
+  "id": "article-iranica-bukharan-jews"
+ },
+ {
+  "availability": "online",
+  "publicDomain": false,
+  "lang": "en",
+  "note": "Tablet. A Bar-Ilan historian's survey, including an 1802 letter asking the Jews of Shklov which of the Ten Tribes they came from.",
+  "author": "Dan Shapira",
+  "entries": [
+   "bukh"
+  ],
+  "kind": "article",
+  "title": "A history of the Jews of Bukhara and Central Asia",
+  "url": "https://tabletmag.com/sections/history/articles/history-jews-bukhara-central-asia",
+  "year": null,
+  "id": "article-shapira-jews-of-bukhara"
+ },
+ {
+  "availability": "online",
+  "publicDomain": false,
+  "lang": "en",
+  "note": "Nature 466. Traces most Jewish diaspora communities to the Levant.",
+  "author": "Doron M. Behar, Bayazit Yunusbayev, Mait Metspalu et al.",
+  "entries": [
+   "bukh"
+  ],
+  "kind": "paper",
+  "title": "The genome-wide structure of the Jewish people",
+  "url": "https://www.nature.com/articles/nature09103",
+  "year": 2010,
+  "id": "paper-behar-genome-wide-structure-jewish-people"
  },
  {
   "author": "",
