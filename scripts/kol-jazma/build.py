@@ -27,12 +27,20 @@ OT_COUNT = 39
 ALT_KY = ['Ыйык Китеп', 'Библия', 'Ыйык Жазма', 'Ыйык Жазуу', 'Бичик жазмалар', 'Кудайдын Сөзү',
           'Тоорат', 'Забур', 'Инжил', 'Пайгамбарлардын китептери', 'Байыркы Келишим', 'Эски Келишим',
           'Эски Осуят', 'Жаңы Келишим', 'Жаңы Осуят', 'Чаар китеп', 'Чаар китеб',
-          'Аллахтын байыркы китептери', 'Алланын байыркы китептери', 'Кыргызча Библия', 'Кыргызча Инжил']
+          'Аллахтын байыркы китептери', 'Алланын байыркы китептери', 'Кыргызча Библия', 'Кыргызча Инжил',
+          'Танах', 'Библия кыргызча', 'Библия кыргыз тилинде', 'Ыйык Китеп кыргызча', 'Ыйык Китеп онлайн',
+          'Тоорат кыргызча', 'Забур кыргызча', 'Жакшы кабар', 'Ыйык Китеп жүктөп алуу']
 ALT_RU = ['Библия на кыргызском языке', 'Библия на киргизском языке', 'Ветхий Завет на кыргызском',
-          'Новый Завет на кыргызском', 'Священное Писание на кыргызском', 'Инжил на кыргызском']
+          'Новый Завет на кыргызском', 'Священное Писание на кыргызском', 'Инжил на кыргызском',
+          'Кыргызская Библия', 'Киргизская Библия', 'Танах на кыргызском', 'Тора на кыргызском',
+          'Псалтирь на кыргызском', 'Евангелие на кыргызском', 'Библия на кыргызском онлайн',
+          'Библия на кыргызском скачать', 'Ветхий Завет на киргизском', 'Новый Завет на киргизском']
 ALT_EN = ['Kyrgyz Bible', 'Kirghiz Bible', 'Holy Bible in Kyrgyz', 'Kyrgyz Old Testament', 'Kyrgyz OT',
           'Kyrgyz New Testament', 'Kyrgyz NT', 'Kyrgyz Scriptures', 'Kyrgyz Injil', 'Kyrgyz Torah',
-          'Iyik Kitep', 'Kyrgyzcha Bibliya']
+          'Iyik Kitep', 'Kyrgyzcha Bibliya',
+          'Kyrgyz Tanakh', 'Tanakh in Kyrgyz', 'Hebrew Bible in Kyrgyz', 'Bible in Kyrgyz', 'Kyrgyz language Bible',
+          'Kyrgyz Bible online', 'Kyrgyz Bible PDF', 'Kyrgyz Bible download', 'Kyrgyz Psalms', 'Kyrgyz Scripture',
+          'Old Testament in Kyrgyz', 'New Testament in Kyrgyz', 'Kirghiz Scriptures']
 ALT_ALL = ALT_KY + ALT_RU + ALT_EN
 
 esc = lambda s: html.escape(s, quote=True)
@@ -137,7 +145,7 @@ FOOTER = '''<footer class="foot"><div class="in">
   <div><p><b style="font-family:var(--display);font-weight:400;font-size:1.1rem;color:var(--ink)">Lost Tribes Institute</b></p>
   <p>A network of scholars connecting indigenous nations and others who say they descend from Israel's northern tribes. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>
   <p><a href="mailto:Richard@LostTribesInstitute.com">Richard@LostTribesInstitute.com</a></p></div>
-  <div><h4>Explore</h4><ul><li><a href="/map.html">World map</a></li><li><a href="/library.html">Library</a></li><li><a href="/library.html?lang=ky">Kyrgyz works</a></li><li><a href="/essays.html">Essays</a></li><li><a href="/symposiums.html">Symposiums</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="/map.html">World map</a></li><li><a href="/library.html">Library</a></li><li><a href="/kol-jazma/">Kyrgyz Bible · Ыйык Китеп</a></li><li><a href="/library.html?lang=ky">Kyrgyz works</a></li><li><a href="/essays.html">Essays</a></li><li><a href="/symposiums.html">Symposiums</a></li></ul></div>
   <div><h4>Elsewhere</h4><ul><li><a href="https://www.youtube.com/@LostTribesInstitute" rel="noopener">YouTube</a></li><li><a href="https://www.amazon.com/author/richardhewitt" rel="noopener">Books on Amazon</a></li></ul></div>
 </div></footer>'''
 
@@ -177,6 +185,7 @@ CSS = '''<style>
 .intro h2{font-size:1.25rem;color:var(--ink);margin-top:1.6em}
 h2.sect{margin-top:2.2em}
 h2.sect .aka{display:block;font:400 13px var(--body);color:var(--ink-3);margin-top:4px}
+.aka-line{margin:-.2em 0 .6em;font-size:.9rem;color:var(--ink-3)}
 .aka-box{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--rule);font-size:.88rem;color:var(--ink-3)}
 .aka-box h2{font-size:1rem;color:var(--ink-2)}
 .kj-go{margin:4px 0 14px}
@@ -251,6 +260,19 @@ def _en_names():
 
 EN_NAMES = _en_names()
 
+# Russian names of the books, same order as books.tsv, so Russian searches ("Бытие на кыргызском") find each book.
+RU_NAMES = dict(enumerate([
+    'Бытие', 'Исход', 'Левит', 'Числа', 'Второзаконие', 'Иисус Навин', 'Судьи', 'Руфь',
+    '1 Царств (1 Самуила)', '2 Царств (2 Самуила)', '3 Царств (1 Царей)', '4 Царств (2 Царей)',
+    '1 Паралипоменон', '2 Паралипоменон', 'Ездра', 'Неемия', 'Есфирь', 'Иов', 'Псалтирь', 'Притчи',
+    'Екклесиаст', 'Песнь песней', 'Исаия', 'Иеремия', 'Плач Иеремии', 'Иезекииль', 'Даниил', 'Осия',
+    'Иоиль', 'Амос', 'Авдий', 'Иона', 'Михей', 'Наум', 'Аввакум', 'Софония', 'Аггей', 'Захария', 'Малахия',
+    'Евангелие от Матфея', 'Евангелие от Марка', 'Евангелие от Луки', 'Евангелие от Иоанна', 'Деяния апостолов',
+    'Послание Иакова', '1 Петра', '2 Петра', '1 Иоанна', '2 Иоанна', '3 Иоанна', 'Послание Иуды',
+    'Римлянам', '1 Коринфянам', '2 Коринфянам', 'Галатам', 'Ефесянам', 'Филиппийцам', 'Колоссянам',
+    '1 Фессалоникийцам', '2 Фессалоникийцам', '1 Тимофею', '2 Тимофею', 'Титу', 'Филимону', 'Евреям',
+    'Откровение (Апокалипсис)'], 1))
+
 
 def build_reader(front, books, glossary, defs):
     os.makedirs(OUT, exist_ok=True)
@@ -276,17 +298,31 @@ def build_reader(front, books, glossary, defs):
         pn += '</nav>'
         testament = 'Байыркы Келишим' if num <= OT_COUNT else 'Жаңы Келишим'
         en = EN_NAMES.get(num, '')
+        ru = RU_NAMES.get(num, '')
+        ru_short = re.sub(r' \(.*\)$', '', ru)
         if num <= OT_COUNT:
-            t_long, t_en, kw_t = 'Байыркы (Эски) Келишим', 'Kyrgyz Old Testament', ['Байыркы Келишим', 'Эски Келишим', 'Тоорат', 'Ветхий Завет', 'Kyrgyz Old Testament', 'Kyrgyz OT']
+            t_long, t_en, t_ru, kw_t = ('Байыркы (Эски) Келишим', 'Kyrgyz Old Testament (Tanakh)', 'Ветхий Завет (Танах)',
+                                        ['Байыркы Келишим', 'Эски Келишим', 'Тоорат', 'Танах', 'Ветхий Завет', 'Kyrgyz Old Testament', 'Kyrgyz Tanakh', 'Kyrgyz OT'])
         else:
-            t_long, t_en, kw_t = 'Жаңы Келишим (Инжил)', 'Kyrgyz New Testament', ['Жаңы Келишим', 'Инжил', 'Новый Завет', 'Kyrgyz New Testament', 'Kyrgyz NT']
-        b_title = f'{nice(title)} — {t_long} кыргызча | {TITLE}'
+            t_long, t_en, t_ru, kw_t = ('Жаңы Келишим (Инжил)', 'Kyrgyz New Testament (Injil)', 'Новый Завет (Инжил)',
+                                        ['Жаңы Келишим', 'Инжил', 'Новый Завет', 'Kyrgyz New Testament', 'Kyrgyz Injil', 'Kyrgyz NT'])
+        b_title = f'{nice(title)} кыргызча — {t_long} | {en} in Kyrgyz · {ru_short} на кыргызском'
         b_desc = (f'{nice(title)}: {t_long}, Ыйык Китеп (Библия) кыргыз тилинде — {TITLE}. '
-                  f'{en} in Kyrgyz: {t_en}, Kyrgyz Bible. Онлайн окуу, бөлүм жана аят боюнча издөө.')
-        b_kw = [nice(title), f'{nice(title)} кыргызча', f'{en} in Kyrgyz'] + kw_t + ['Ыйык Китеп', 'Библия', 'Kyrgyz Bible', TITLE]
-        body = (size_bar(f'{home} · {testament}') + f'<h1 id="top">{esc(nice(title))}</h1>' + chaps
+                  f'{en} in Kyrgyz: {t_en}, Kyrgyz Bible. {ru} на кыргызском языке: {t_ru}, Библия на кыргызском. '
+                  'Онлайн окуу, бөлүм жана аят боюнча издөө.')
+        b_kw = ([nice(title), f'{nice(title)} кыргызча', f'{en} in Kyrgyz', f'Kyrgyz {en}', f'{ru_short} на кыргызском']
+                + kw_t + ['Ыйык Китеп', 'Библия', 'Kyrgyz Bible', 'Библия на кыргызском', TITLE])
+        b_ld = {'@context': 'https://schema.org', '@type': 'Book', 'name': nice(title),
+                'alternateName': [f'{en} in Kyrgyz', f'{ru_short} на кыргызском', en, ru],
+                'inLanguage': 'ky', 'genre': 'Scripture', 'isAccessibleForFree': True,
+                'isPartOf': {'@type': 'Book', 'name': TITLE, 'alternateName': ['Kyrgyz Bible', 'Библия на кыргызском языке'],
+                             'url': f'{SITE}/kol-jazma/'},
+                'publisher': {'@type': 'Organization', 'name': 'Lost Tribes Institute', 'url': SITE}}
+        aka = (f'<p class="aka-line"><span lang="en">{esc(en)} in Kyrgyz · {esc(t_en)}</span> · '
+               f'<span lang="ru">{esc(ru)} на кыргызском языке</span></p>')
+        body = (size_bar(f'{home} · {testament}') + f'<h1 id="top">{esc(nice(title))}</h1>' + aka + chaps
                 + f'<div class="txt">{body_html}</div>' + pn)
-        write(f'book-{num:02d}.html', page(b_title, b_desc, f'book-{num:02d}.html', body, True, keywords=b_kw))
+        write(f'book-{num:02d}.html', page(b_title, b_desc, f'book-{num:02d}.html', body, True, keywords=b_kw, ld=b_ld))
     # glossary
     g = re.sub(r'^# .+$', '', glossary, count=1, flags=re.M)
     body = size_bar(home) + '<h1 id="top">Сөздүк / Негизги терминдер</h1>' + f'<div class="txt">{pandoc_html(g)}</div>'
@@ -307,6 +343,10 @@ def build_reader(front, books, glossary, defs):
     dl.append('</div>')
     body = (f'<p class="eyebrow">Library · Кыргызча</p><h1 id="top">{TITLE}</h1>'
             '<p class="lead">Ыйык Китеп (Библия) кыргыз тилинде — Ыйык Жазуунун кыргызча котормосу: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп.</p>'
+            + '<p class="aka-line" lang="en">The Kyrgyz Bible online: all 66 books of the Old Testament (the Hebrew Bible or Tanakh: Torah, Psalms and Prophets) '
+              'and the New Testament (Injil) in the Kyrgyz language. Read by book, chapter and verse, or download free as EPUB, PDF or Word.</p>'
+            + '<p class="aka-line" lang="ru">Библия на кыргызском языке онлайн: все 66 книг Ветхого Завета (Танах: Тора, Псалтирь, Пророки) '
+              'и Нового Завета (Инжил). Читайте по книгам, главам и стихам или скачайте бесплатно в форматах EPUB, PDF и Word.</p>'
             + ''.join(dl)
             + f'<h2 class="sect">Байыркы Келишим <small class="aka">Эски Келишим · Тоорат, Забур, пайгамбарлар · Old Testament</small></h2>{lst([x for x in info if x[0] <= OT_COUNT])}'
             + f'<h2 class="sect">Жаңы Келишим <small class="aka">Инжил · Жаңы Осуят · New Testament</small></h2>{lst([x for x in info if x[0] > OT_COUNT])}'
@@ -318,15 +358,15 @@ def build_reader(front, books, glossary, defs):
             + f'<p lang="en">{esc(", ".join(ALT_EN))}.</p></section>')
     ld = {'@context': 'https://schema.org', '@type': 'Book', 'name': TITLE, 'alternateName': ALT_ALL,
           'inLanguage': 'ky', 'bookFormat': 'https://schema.org/EBook', 'genre': 'Scripture',
-          'about': ['Old Testament', 'New Testament', 'Torah', 'Psalms', 'Injil'],
-          'description': 'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп. The Kyrgyz Bible: Old and New Testaments.',
+          'about': ['Bible', 'Old Testament', 'Hebrew Bible', 'Tanakh', 'Torah', 'Psalms', 'Prophets', 'New Testament', 'Injil'],
+          'description': 'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп. The Kyrgyz Bible: Old Testament (Tanakh) and New Testament. Библия на кыргызском языке: Ветхий и Новый Завет.',
           'publisher': {'@type': 'Organization', 'name': 'Lost Tribes Institute', 'url': SITE},
           'isAccessibleForFree': True,
           'encoding': [{'@type': 'MediaObject', 'contentUrl': f'{SITE}/kol-jazma/files/{BASENAME}.{e}', 'encodingFormat': m}
                        for e, m in [('epub', 'application/epub+zip'), ('pdf', 'application/pdf'),
                                     ('docx', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document')]]}
-    write('index.html', page(f'{TITLE} — Ыйык Китеп (Библия) кыргызча: Эски жана Жаңы Келишим, Инжил | Kyrgyz Bible',
-                             'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим, Тоорат, Забур, Жаңы Келишим (Инжил) — 66 китеп. Онлайн окуу жана жүктөп алуу (EPUB, PDF, Word). Kyrgyz Bible: Old Testament and New Testament. Библия на кыргызском языке.',
+    write('index.html', page(f'Ыйык Китеп (Библия) кыргызча — Эски жана Жаңы Келишим, Инжил | Kyrgyz Bible · Библия на кыргызском | {TITLE}',
+                             'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим, Тоорат, Забур, Жаңы Келишим (Инжил) — 66 китеп. Онлайн окуу жана жүктөп алуу (EPUB, PDF, Word). Kyrgyz Bible: Old Testament (Tanakh) and New Testament, free online. Библия на кыргызском языке: Ветхий и Новый Завет онлайн.',
                              'index.html', body, True, keywords=ALT_ALL, ld=ld))
     rows = [l.split('\t') for l in open(os.path.join(HERE, 'books.tsv'), encoding='utf-8').read().strip().split('\n')]
     data = []
