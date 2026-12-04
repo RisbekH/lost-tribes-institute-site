@@ -3046,6 +3046,84 @@
   "lang": "en"
  },
  {
+  "author": "Mélanie Capredon et al.",
+  "availability": "online",
+  "entries": [
+   "mada"
+  ],
+  "kind": "paper",
+  "linkLabel": "Read at PubMed Central",
+  "note": "PLoS ONE. Finds mostly African and Southeast Asian ancestry, with Middle Eastern male lineages (J1, T1) in some Antemoro sub-groups.",
+  "publicDomain": false,
+  "title": "Tracing Arab-Islamic Inheritance in Madagascar: Study of the Y-chromosome and Mitochondrial DNA in the Antemoro",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3838347",
+  "year": 2013,
+  "id": "paper-capredon-tracing-arab-islamic-inheritance-in-madagascar",
+  "lang": "en"
+ },
+ {
+  "author": "Denis Pierron et al.",
+  "availability": "online",
+  "entries": [
+   "mada"
+  ],
+  "kind": "paper",
+  "linkLabel": "Abstract",
+  "note": "PNAS. Samples 257 villages; finds a recent, sex-biased mixing of Bantu and Austronesian ancestors.",
+  "publicDomain": false,
+  "title": "Genomic landscape of human diversity across Madagascar",
+  "url": "https://ui.adsabs.harvard.edu/abs/2017PNAS..114E6498P",
+  "year": 2017,
+  "id": "paper-pierron-genomic-landscape-of-human-diversity-across-madagascar",
+  "lang": "en"
+ },
+ {
+  "author": "Knut Holter",
+  "availability": "online",
+  "entries": [
+   "mada"
+  ],
+  "kind": "paper",
+  "linkLabel": "NLA University College",
+  "note": "On the Ivolamena rock near Fianarantsoa and Malagasy traditions of Solomon's gold fleets.",
+  "publicDomain": false,
+  "title": "Gold and Precious Stones from Madagascar to Solomon's Temple in Jerusalem: An Aspect of the Concept of Ancient Israelite Migration to Africa",
+  "url": "https://www.nla.no/en/research%20and%20development/find-publications/gold-and-precious-stones-from-madagascar-to-solomons-temple-in-jerusalem-an-aspect-of-the-concept-of-ancient-israelite-migration-to-africa",
+  "year": 2024,
+  "id": "paper-holter-gold-and-precious-stones-from-madagascar-to-solomons-temple",
+  "lang": "en"
+ },
+ {
+  "author": "JTA / Times of Israel",
+  "availability": "online",
+  "entries": [
+   "mada"
+  ],
+  "kind": "article",
+  "note": "The May 2016 conversions, and the widespread Malagasy belief in Ten Tribes ancestors.",
+  "publicDomain": false,
+  "title": "In remote Madagascar, a new community chooses to be Jewish",
+  "url": "https://www.timesofisrael.com/in-remote-madagascar-a-new-community-chooses-to-be-jewish/",
+  "year": 2016,
+  "id": "article-times-of-israel-in-remote-madagascar-a-new-community-chooses-to-be-jewish",
+  "lang": "en"
+ },
+ {
+  "author": "William F. S. Miles",
+  "availability": "online",
+  "entries": [
+   "mada"
+  ],
+  "kind": "article",
+  "note": "Jerusalem Report. Asks whether most Malagasy descend from ancient Israelites, and who the island's few Jews are.",
+  "publicDomain": false,
+  "title": "The Malagasy secret",
+  "url": "https://www.jpost.com/Jerusalem-Report/The-Malagasy-secret-415164",
+  "year": 2015,
+  "id": "article-miles-the-malagasy-secret",
+  "lang": "en"
+ },
+ {
   "author": "",
   "availability": "online",
   "entries": [
@@ -4405,6 +4483,53 @@
   "lang": "en"
  },
  {
+  "author": "Gary N. Knoppers",
+  "availability": "online",
+  "entries": [
+   "samar"
+  ],
+  "kind": "book",
+  "linkLabel": "Oxford Academic",
+  "note": "Oxford University Press. Rereads 2 Kings 17 and argues for Samaritan roots in the northern Israelite population.",
+  "publicDomain": false,
+  "title": "Jews and Samaritans: The Origins and History of Their Early Relations",
+  "url": "https://academic.oup.com/book/10746",
+  "year": 2013,
+  "id": "book-knoppers-jews-and-samaritans",
+  "lang": "en"
+ },
+ {
+  "author": "Peidong Shen et al.",
+  "availability": "online",
+  "entries": [
+   "samar"
+  ],
+  "kind": "paper",
+  "linkLabel": "PubMed",
+  "note": "Human Mutation 24(3). Samaritan families in four Y-chromosome lineages; women mostly carry two mitochondrial types found nowhere else.",
+  "publicDomain": false,
+  "title": "Reconstruction of patrilineages and matrilineages of Samaritans and other Israeli populations from Y-chromosome and mitochondrial DNA sequence variation",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15300852/",
+  "year": 2004,
+  "id": "paper-shen-reconstruction-of-patrilineages-and-matrilineages-of-samaritans",
+  "lang": "en"
+ },
+ {
+  "author": "Reinhard Pummer",
+  "availability": "online",
+  "entries": [
+   "samar"
+  ],
+  "kind": "article",
+  "note": "Bible and Interpretation. A survey of archaeology on Mount Gerizim, the Samaritan Pentateuch and current views of Samaritan origins.",
+  "publicDomain": false,
+  "title": "The Samaritans in Recent Research",
+  "url": "https://bibleinterp.arizona.edu/articles/2015/12/pum398030",
+  "year": 2015,
+  "id": "article-pummer-the-samaritans-in-recent-research",
+  "lang": "en"
+ },
+ {
   "author": "",
   "availability": "online",
   "entries": [
@@ -4573,6 +4698,53 @@
   "lang": "en"
  },
  {
+  "author": "Almut Nebel et al.",
+  "availability": "online",
+  "entries": [
+   "pal"
+  ],
+  "kind": "paper",
+  "linkLabel": "Springer",
+  "note": "Human Genetics 107. Arab and Jewish men share a large common pool of Y-chromosome lineages.",
+  "publicDomain": false,
+  "title": "High-resolution Y chromosome haplotypes of Israeli and Palestinian Arabs reveal geographic substructure and substantial overlap with haplotypes of Jews",
+  "url": "https://link.springer.com/doi/10.1007/s004390000426",
+  "year": 2000,
+  "id": "paper-nebel-high-resolution-y-chromosome-haplotypes-of-israeli-and-palestinian-arabs",
+  "lang": "en"
+ },
+ {
+  "author": "Judea Pearl",
+  "availability": "online",
+  "entries": [
+   "pal"
+  ],
+  "kind": "article",
+  "note": "Middle East Quarterly. On Ben-Gurion's 1917 essay arguing the fellahin descend from Jewish farmers.",
+  "publicDomain": false,
+  "title": "Early Zionists and Arabs",
+  "url": "https://meforum.org/2001/early-zionists-and-arabs",
+  "year": 2008,
+  "id": "article-pearl-early-zionists-and-arabs",
+  "lang": "en"
+ },
+ {
+  "author": "David Ben-Gurion; trans. Nabih Bashir",
+  "availability": "online",
+  "entries": [
+   "pal"
+  ],
+  "kind": "paper",
+  "linkLabel": "PDF (Arabic)",
+  "note": "Journal of Palestine Studies. Ben-Gurion's 1917 Hebrew essay in Arabic, with an introduction tracing the idea's sources and fate.",
+  "publicDomain": false,
+  "title": "On the Origin of the Fellahin (Arabic translation with introduction)",
+  "url": "https://www.palestine-studies.org/sites/default/files/mdf-articles/161-180_0.pdf",
+  "year": 2024,
+  "id": "paper-ben-gurion-on-the-origin-of-the-fellahin-arabic-translation",
+  "lang": "en"
+ },
+ {
   "author": "",
   "availability": "online",
   "entries": [
@@ -4660,6 +4832,38 @@
   "url": "https://www.youtube.com/watch?v=3M-3iSx5nC4",
   "year": null,
   "id": "video-uncovering-the-secret-behind-twelve-tribes-of-israel-the-rasta-people-of-jamaica",
+  "lang": "en"
+ },
+ {
+  "author": "Barry Chevannes",
+  "availability": "online",
+  "entries": [
+   "rasta"
+  ],
+  "kind": "book",
+  "linkLabel": "Open Library",
+  "note": "Syracuse University Press. The Jamaican anthropologist's classic study of Rastafari and its roots in Jamaican religion.",
+  "publicDomain": false,
+  "title": "Rastafari: Roots and Ideology",
+  "url": "https://openlibrary.org/books/OL1094170M/Rastafari",
+  "year": 1994,
+  "id": "book-chevannes-rastafari-roots-and-ideology",
+  "lang": "en"
+ },
+ {
+  "author": "Monique Ann Bedasse",
+  "availability": "online",
+  "entries": [
+   "rasta"
+  ],
+  "kind": "paper",
+  "linkLabel": "Cornell Africana Library",
+  "note": "Cornell thesis on the Twelve Tribes mansion founded by Vernon Carrington in 1968.",
+  "publicDomain": false,
+  "title": "Rasta Evolution: The Twelve Tribes of Israel in Transition",
+  "url": "https://africana.library.cornell.edu/thesis/rasta-evolution-the-twelve-tribes-of-israel-in-transition/",
+  "year": 2002,
+  "id": "paper-bedasse-rasta-evolution-the-twelve-tribes-of-israel-in-transition",
   "lang": "en"
  },
  {
