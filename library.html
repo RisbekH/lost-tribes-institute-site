@@ -110,12 +110,12 @@ const lname=l=>(LN[l]||[l])[0], lnat=l=>(LN[l]||['',''])[1];
 let items=[], names={};
 try{ [items, names] = await Promise.all([fetch('assets/library.json').then(r=>r.json()), fetch('assets/entries.json').then(r=>r.json()).then(a=>Object.fromEntries(a.map(x=>[x.id,x.name])))]); }
 catch(err){ $('count').textContent='The library could not be loaded. Reload the page to try again.'; return; }
-const S={q:'',kind:'',entry:'',here:false,lang:'',shown:{}};
-const p=new URLSearchParams(location.search); if(p.get('q')){S.q=p.get('q');$('q').value=S.q;} if(p.get('entry')) S.entry=p.get('entry'); if(p.get('lang')) S.lang=p.get('lang');
+const S={q:'',kind:'',entry:'',here:false,lang:'',topic:'',shown:{}};
+const p=new URLSearchParams(location.search); if(p.get('q')){S.q=p.get('q');$('q').value=S.q;} if(p.get('entry')) S.entry=p.get('entry'); if(p.get('lang')) S.lang=p.get('lang'); if(p.get('topic')) S.topic=p.get('topic');
 $('kinds').innerHTML=[['','All'],['book','Books'],['paper','Papers'],['article','Articles'],['video','Videos']].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===''}">${n}</button>`).join('');
 $('entry').insertAdjacentHTML('beforeend',Object.entries(names).sort((a,b)=>a[1].localeCompare(b[1])).map(([id,n])=>`<option value="${esc(id)}">${esc(n)}</option>`).join(''));
 $('entry').value=S.entry;
-const filt=(ign)=>{const q=norm(S.q);return items.filter(r=>(ign||!S.lang||(r.lang||'en')===S.lang)&&(!S.kind||r.kind===S.kind)&&(!S.entry||(r.entries||[]).includes(S.entry))&&(!S.here||r.file)&&(!q||norm([r.title,r.author,r.note,r.year].join(' ')).includes(q)))
+const filt=(ign)=>{const q=norm(S.q);return items.filter(r=>(ign||!S.lang||(r.lang||'en')===S.lang)&&(!S.kind||r.kind===S.kind)&&(!S.entry||(r.entries||[]).includes(S.entry))&&(!S.topic||(r.topics||[]).includes(S.topic))&&(!S.here||r.file)&&(!q||norm([r.title,r.author,r.note,r.year].join(' ')).includes(q)))
  .sort((a,b)=>(KO[a.kind]??9)-(KO[b.kind]??9)||(a.year??9999)-(b.year??9999)||String(a.title).localeCompare(String(b.title),undefined,{numeric:true}));};
 const row=r=>{const href=r.file?r.file:(/^https?:/.test(r.url||'')?r.url:'');
  const t=href?`<a class="t" href="${esc(href)}" rel="noopener">${esc(r.title)}</a>`:`<span class="t">${esc(r.title)}</span>`;
@@ -123,12 +123,12 @@ const row=r=>{const href=r.file?r.file:(/^https?:/.test(r.url||'')?r.url:'');
  const host=h=>{try{const n=new URL(h).hostname.replace(/^www\./,'');return /amazon\./.test(n)?'Amazon':/archive\.org$/.test(n)?'Internet Archive':/academia\.edu$/.test(n)?'Academia.edu':/youtube\.com|youtu\.be/.test(n)?'YouTube':n;}catch(e){return '';}};
  const go=(href?`<a class="go${r.file?' here':''}" href="${esc(href)}" rel="noopener">${esc(r.file?(r.linkLabel||'Read here'):(r.linkLabel||('Open at '+host(href))))} →</a>`:'')+(r.downloads||[]).map(([n,f])=>`<a class="dlk" href="${esc(f)}" download>${esc(n)} ↓</a>`).join('');
  const b=[go,r.publicDomain?'<span class="badge pd">Public domain</span>':'',r.availability==='none'?'<span class="badge">No online copy</span>':'',r.availability==='unpublished'?'<span class="badge">Unpublished</span>':''].join('');
- const tags=(r.entries||[]).filter(x=>names[x]).map(x=>`<a href="map.html#e-${esc(x)}">${esc(names[x])}</a>`).join('');
+ const tags=(r.entries||[]).filter(x=>names[x]).map(x=>`<a href="map.html#e-${esc(x)}">${esc(names[x])}</a>`).join('')+((r.topics||[]).includes('ophir')?'<a href="library.html?topic=ophir">Related: Ophir</a>':'');
  return `<li class="it"><span class="k ${esc(r.kind)}">${esc(KL[r.kind]||r.kind)}</span><div style="min-width:0">${t}${meta?`<div class="meta">${meta}</div>`:''}${b?`<div class="meta">${b}</div>`:''}${r.note?`<div class="note">${esc(r.note)}</div>`:''}${tags?`<div class="tags">${tags}</div>`:''}</div></li>`;};
 const langs=()=>{const all=filt(true), c={}; all.forEach(r=>{const l=r.lang||'en'; c[l]=(c[l]||0)+1;});
  const ls=LO.filter(l=>c[l]).concat(Object.keys(c).filter(l=>!LO.includes(l)));
  $('langs').innerHTML=`<button type="button" data-l="" aria-pressed="${!S.lang}">All languages<small>${all.length}</small></button>`+ls.map(l=>`<button type="button" data-l="${esc(l)}" aria-pressed="${S.lang===l}">${esc(lname(l))}${lnat(l)?' · '+esc(lnat(l)):''}<small>${c[l]}</small></button>`).join('');};
-const render=()=>{langs(); const l=filt(); $('count').textContent=`${l.length} of ${items.length} works`;
+const render=()=>{langs(); const l=filt(); $('count').textContent=`${l.length} of ${items.length} works`+(S.topic==='ophir'?' · Related: Ophir':'');
  const g={}; l.forEach(r=>{const k=r.lang||'en'; (g[k]=g[k]||[]).push(r);});
  const order=LO.filter(k=>g[k]).concat(Object.keys(g).filter(k=>!LO.includes(k)));
  $('list').innerHTML=order.map(k=>{const rs=g[k], n=S.shown[k]||(k==='en'&&!S.lang?80:Infinity);

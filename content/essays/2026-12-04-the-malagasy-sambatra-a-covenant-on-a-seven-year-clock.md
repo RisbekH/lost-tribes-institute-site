@@ -22,7 +22,7 @@ So the Malagasy are already a people of two shores. The Institute asks whether a
 
 ## Their own story
 
-Many Malagasy say it does. A 2016 report by the Jewish Telegraphic Agency found that many on the island believe their founders were seafaring members of the Ten Tribes. Some local lore names Madagascar as Ophir, the land of gold in the Hebrew Bible, and some say the ark of the covenant lies hidden on the island.
+Many Malagasy say it does. A 2016 report by the Jewish Telegraphic Agency found that many on the island believe their founders were seafaring members of the Ten Tribes. Some local lore names [Madagascar](/map#e-mada) as [Ophir](/library?topic=ophir), the land of gold in the Hebrew Bible, and some say the ark of the covenant lies hidden on the island.
 
 The stories are old. In the 1640s and 1650s the French governor Étienne de Flacourt described a people on Île Sainte-Marie, off the east coast, called the Zafy Ibrahim, "the descendants of Abraham." Writers who followed him report that they rested on Saturday rather than Friday and used biblical names such as Moses, Isaac and Jacob. In 1646 the English writer Richard Boothby went further and traced the Malagasy to Abraham through Keturah, his last wife. In the highlands, Merina and Betsileo traditions speak of Solomon's ships coming for gold, and a rock called Ivolamena, "the rock of gold," near Fianarantsoa carries marks that local tradition reads as a Hebrew inscription.
 
@@ -44,7 +44,7 @@ What follows is the Institute's reading. It is a set of mirrors, not a proof.
 
 **6. Sons of Abraham, sent east.** The name Zafy Ibrahim, "descendants of Abraham," points to Genesis 25:1–6, where Abraham gives gifts to the sons of his concubines, including Keturah's sons, and sends them "to the land of the east." Boothby's 1646 guess drew on that very passage.
 
-**7. Gold from Ophir.** In 1 Kings 9:26–28 Solomon's fleet sails from the Red Sea to Ophir and brings back gold; 1 Kings 10:22 adds that ships came every three years with gold, silver, ivory, apes and peacocks. No one knows where Ophir was, and Madagascar is one of many candidates. The Ivolamena tradition puts the island in that story.
+**7. Gold from Ophir.** In 1 Kings 9:26–28 Solomon's fleet sails from the Red Sea to Ophir and brings back gold; 1 Kings 10:22 adds that ships came every three years with gold, silver, ivory, apes and peacocks. No one knows where Ophir was, and [Madagascar](/map#e-mada) is one of many candidates. The Ivolamena tradition puts the island in that story. Other writings in the library that discuss where [Ophir](/library?topic=ophir) was are gathered on one list.
 
 **Mirrors on the map.** Madagascar does not stand alone. The Lemba of southern Africa also say their ancestors came "from Sena" across the sea, and they also keep circumcision, food laws and a sacred object they compare to the ark. The Polynesians, the Malagasy's distant Austronesian cousins on the other side of the world, kept places of refuge and a coming-of-age cut, and the Institute has set those beside Numbers 35 and Genesis 17. Among the Zulu, no one ate the new harvest before the king's first-fruits rite, a royal rite of renewal like the Merina Fandroana. One pattern: peoples who remember arriving by water, and who mark the body and the year with blood.
 
