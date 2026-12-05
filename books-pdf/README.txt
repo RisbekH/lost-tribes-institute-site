@@ -1,1 +1,1 @@
-Public-domain book files hosted by the Institute go in this folder. Add each file to assets/library.json as "file": "books-pdf/NAME.pdf".
+Public-domain book files hosted by the Institute go in this folder. Add each file to assets/library.json as "file": "books-pdf/NAME.pdf". If the book also has a typed transcript on its own page, point "file" at that page (so “Read here” opens the text) and list the PDF under "downloads".

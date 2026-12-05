@@ -7613,5 +7613,29 @@
   "year": 2026,
   "id": "video-japhet-asia-was-nearly-christian-until-short",
   "lang": "en"
+ },
+ {
+  "author": "G. F. Goble",
+  "availability": "online",
+  "entries": [],
+  "kind": "book",
+  "note": "An 1853 London pamphlet by G. F. Goble, who had lived twenty-five years in the Australian colonies. Written during the gold rush, it argues that Australia was the Ophir of King Solomon's gold voyages (1 Kings 9:26–28), probably not far from the Gulf of Carpentaria. Later chapters cover the Victorian goldfields, Van Diemen's Land and Sydney. He called these pieces 'day-dreams.' Scan courtesy of the National Library of Australia.",
+  "publicDomain": true,
+  "title": "Australia the Ancient Ophir, or, The Gold Mines of King Solomon, with Other Australian Incidences",
+  "url": "https://nla.gov.au/nla.obj-52769994",
+  "year": 1853,
+  "file": "readings/goble-1853-australia-the-ancient-ophir.html",
+  "id": "book-goble-australia-the-ancient-ophir",
+  "lang": "en",
+  "downloads": [
+   [
+    "Scan (PDF)",
+    "books-pdf/Goble-1853-Australia-the-Ancient-Ophir.pdf"
+   ],
+   [
+    "Plain text",
+    "books-pdf/Goble-1853-Australia-the-Ancient-Ophir.txt"
+   ]
+  ]
  }
 ]
