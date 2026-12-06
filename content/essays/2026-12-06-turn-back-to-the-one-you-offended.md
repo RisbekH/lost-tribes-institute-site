@@ -12,7 +12,7 @@ When the prophet Ahijah announced the exile, he said the LORD "will scatter them
 
 The Messiah later said, "It is inevitable that stumbling blocks will come, but woe to the one through whom they come! It would be better for him to have a millstone hung around his neck and to be thrown into the sea than to cause one of these little ones to stumble" (Luke 17:1–2). I hear Jeroboam in that warning: one man’s unbelief tripped a whole nation.
 
-Right after that he said, "If your brother sins, rebuke him; and if he repents, forgive him. Even if he sins against you seven times in a day, and seven times returns to say, 'I repent,' you must forgive him" (Luke 17:3–4).
+Right after that Jesus said, "If your brother sins, rebuke him; and if he repents, forgive him. Even if he sins against you seven times in a day, and seven times returns to say, 'I repent,' you must forgive him" (Luke 17:3–4).
 
 "Repents" is the Greek [*metanoeō*](https://biblehub.com/greek/3340.htm), to change your mind, the kind of change that turns a person around. The brother also "returns" to the person he wronged, and the Greek adds "to you" ([Luke 17:4, interlinear](https://biblehub.com/interlinear/luke/17.htm)). He comes back to the one he offended.
 
