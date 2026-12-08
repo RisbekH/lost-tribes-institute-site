@@ -136,6 +136,36 @@
   "lang": "en"
  },
  {
+  "author": "Lynda Newland",
+  "availability": "online",
+  "entries": [
+   "fiji"
+  ],
+  "kind": "paper",
+  "note": "Oceania 85(3): 256–270. Traces when and how the Lost Tribes idea took hold in Fiji.",
+  "publicDomain": false,
+  "title": "The Lost Tribes of Israel and the Genesis of Christianity in Fiji: missionary notions of Fijian origin from 1835 to Cession and beyond",
+  "url": "https://research-portal.st-andrews.ac.uk/en/publications/the-lost-tribes-of-israel-and-the-genesis-of-christianity-in-fiji/",
+  "year": 2015,
+  "id": "paper-newland-lost-tribes-genesis-christianity-fiji",
+  "lang": "en"
+ },
+ {
+  "author": "Matthew Spriggs and David Reich",
+  "availability": "online",
+  "entries": [
+   "fiji"
+  ],
+  "kind": "paper",
+  "note": "World Archaeology 51(4). Lapita settlement of Remote Oceania, including Fiji, and later Papuan-related ancestry.",
+  "publicDomain": false,
+  "title": "An Ancient DNA Pacific Journey: A Case Study of Collaboration between Archaeologists and Geneticists",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11575939/",
+  "year": 2020,
+  "id": "paper-spriggs-reich-ancient-dna-pacific-journey",
+  "lang": "en"
+ },
+ {
   "author": "",
   "availability": "online",
   "entries": [
@@ -415,7 +445,7 @@
   "lang": "en"
  },
  {
-  "author": "Daniel Lis",
+  "author": "D. Lis",
   "availability": "online",
   "entries": [
    "igbo"
@@ -1751,6 +1781,52 @@
   "url": "https://archive.org/details/jewsinamericaorp00thor",
   "year": 1650,
   "id": "book-thomas-thorowgood-jews-in-america",
+  "lang": "en"
+ },
+ {
+  "author": "Hamon L’Estrange",
+  "availability": "online",
+  "entries": [
+   "massachusett"
+  ],
+  "kind": "book",
+  "linkLabel": "Folger catalog record",
+  "note": "The first English rebuttal of Thorowgood’s case that American Indians were Israelites (dated 1652, printed late 1651).",
+  "publicDomain": true,
+  "title": "Americans no Iewes, or Improbabilities that the Americans are of that Race",
+  "url": "https://catalog.folger.edu/record/508546",
+  "year": 1652,
+  "id": "book-lestrange-americans-no-iewes",
+  "lang": "en"
+ },
+ {
+  "author": "Eleanor Campbell",
+  "availability": "online",
+  "entries": [
+   "massachusett"
+  ],
+  "kind": "article",
+  "note": "Smith Historical Review essay on Eliot, Natick and the praying towns, which held about 1,100 people by 1674.",
+  "publicDomain": false,
+  "title": "“Suffer Not”: John Eliot’s Indian Dialogues",
+  "url": "https://sites.smith.edu/smithhistoricalreview/suffer-not/",
+  "year": null,
+  "id": "article-campbell-suffer-not",
+  "lang": "en"
+ },
+ {
+  "author": "Julianne Jennings",
+  "availability": "online",
+  "entries": [
+   "massachusett"
+  ],
+  "kind": "article",
+  "note": "Indian Country Today on the 1675–76 internment of Natick praying Indians in Boston Harbor.",
+  "publicDomain": false,
+  "title": "Deer Island: A history of human tragedy remembered",
+  "url": "https://ictnews.org/archive/deer-island-a-history-of-human-tragedy-remembered",
+  "year": 2013,
+  "id": "article-ict-deer-island",
   "lang": "en"
  },
  {
@@ -3842,6 +3918,51 @@
   "lang": "pt"
  },
  {
+  "author": "Ana Paula Schaan et al.",
+  "availability": "online",
+  "entries": [
+   "brazil"
+  ],
+  "kind": "paper",
+  "note": "BMC Evolutionary Biology 20:15. Mostly Iberian Y lineages; T-M70 lineages often linked to Sephardic populations.",
+  "publicDomain": false,
+  "title": "New insights on intercontinental origins of paternal lineages in Northeast Brazil",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990597",
+  "year": 2020,
+  "id": "paper-schaan-paternal-lineages-northeast-brazil",
+  "lang": "en"
+ },
+ {
+  "author": "Nelson Santana Santos",
+  "availability": "online",
+  "entries": [
+   "brazil"
+  ],
+  "kind": "paper",
+  "note": "PhD thesis in sociology, Federal University of Sergipe (Portuguese).",
+  "publicDomain": false,
+  "title": "Os bnei anussim brasileiros: religião, etnicidade e reivindicações identitárias",
+  "url": "https://bdtd.ibict.br/vufind/Record/UFS-2_3dfd9ceb65c6773343a8a9d251a76464",
+  "year": 2024,
+  "id": "paper-santos-bnei-anussim-brasileiros",
+  "lang": "pt"
+ },
+ {
+  "author": "Ana Paula Cavalcante Alencar da Silva and Maria Veirislene Lavor Sousa",
+  "availability": "online",
+  "entries": [
+   "brazil"
+  ],
+  "kind": "paper",
+  "note": "Revista Euroamericana de Antropología 13: 37–49 (Spanish). Fieldwork on Northeast Brazilians applying for Portuguese nationality.",
+  "publicDomain": false,
+  "title": "El caso de los b’nei anussim en el Noroeste brasileño, entre la nacionalidad y la identidad",
+  "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/article/download/28692/29346/117046",
+  "year": 2022,
+  "id": "paper-silva-sousa-bnei-anussim-noroeste-brasileno",
+  "lang": "es"
+ },
+ {
   "author": "",
   "availability": "online",
   "entries": [
@@ -4289,6 +4410,67 @@
   "url": "https://www.youtube.com/watch?v=oOkB4WaLibA",
   "year": null,
   "id": "video-the-history-of-gadangbe-the-biblical-israelites-in-twi",
+  "lang": "en"
+ },
+ {
+  "author": "D. Lis",
+  "availability": "online",
+  "entries": [
+   "ga"
+  ],
+  "kind": "paper",
+  "note": "Ghana Journal of Religion and Theology. The Nikolai stool-house mural of the ancestors’ migration from Israel.",
+  "publicDomain": false,
+  "title": "In my Father’s House: Two Tales of Jewish Origin among the Ga-Adangme of Accra in 2015",
+  "url": "https://ajol.info/index.php/gjrt/article/view/227726",
+  "year": 2016,
+  "id": "paper-lis-two-tales-jewish-origin-ga-adangme",
+  "lang": "en"
+ },
+ {
+  "author": "Justice Arthur",
+  "availability": "online",
+  "entries": [
+   "ga"
+  ],
+  "kind": "paper",
+  "note": "Journal for the Study of the Religions of Africa and its Diaspora 3(1). Homowo, the month-long ban on drumming, and Pentecostal resistance.",
+  "publicDomain": false,
+  "title": "The Drum Wars: The Clash of Religious Groups in a Cosmopolitan City",
+  "url": "https://journals.uj.ac.za/index.php/ujsrad/article/download/3486/1955/11226",
+  "year": 2017,
+  "id": "paper-arthur-drum-wars-accra",
+  "lang": "en"
+ },
+ {
+  "author": "M. J. Field",
+  "availability": "online",
+  "entries": [
+   "ga"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at UGSpace",
+  "note": "Classic colonial ethnography; companion to her Religion and Medicine of the Gã People.",
+  "publicDomain": false,
+  "title": "Social Organization of the Ga People",
+  "url": "https://ugspace.ug.edu.gh/items/7ee34440-fc0d-49a1-af69-82aa43667924/full",
+  "year": 1940,
+  "id": "book-field-social-organization-ga",
+  "lang": "en"
+ },
+ {
+  "author": "Marion Kilson",
+  "availability": "online",
+  "entries": [
+   "ga"
+  ],
+  "kind": "book",
+  "note": "Harvard University Press study of the songs and symbols of Ga traditional religion.",
+  "publicDomain": false,
+  "title": "Kpele Lala: Ga Religious Songs and Symbols",
+  "url": "https://www.degruyterbrill.com/document/doi/10.4159/harvard.9780674182097/html",
+  "year": 1971,
+  "id": "book-kilson-kpele-lala",
   "lang": "en"
  },
  {
