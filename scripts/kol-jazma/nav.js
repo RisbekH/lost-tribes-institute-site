@@ -96,6 +96,15 @@
   box.querySelector('.kj-x').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
 
+  // The finder stays at the top of the page while reading (position: sticky in the page CSS).
+  // Its height goes into --kj-h so chapter and verse links land just below it, not under it.
+  var setH = function () { document.documentElement.style.setProperty('--kj-h', box.offsetHeight + 'px'); };
+  setH();
+  if (window.ResizeObserver) new ResizeObserver(setH).observe(box); else addEventListener('resize', setH);
+  var stuck = function () { box.classList.toggle('kj-stuck', window.scrollY > 0 && box.getBoundingClientRect().top <= 0); };
+  addEventListener('scroll', stuck, { passive: true });
+  stuck();
+
   // open a reference passed in the address (?r=Жакан+3:16) from other pages
   var q = new URLSearchParams(location.search).get('r');
   if (q) { form.r.value = q; form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit')); }

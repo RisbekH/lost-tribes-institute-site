@@ -15,7 +15,7 @@
 .chaps a{display:block;text-align:center;padding:8px 0;border:1px solid var(--rule);border-radius:4px;background:var(--surface);text-decoration:none;color:var(--ink);font-family:var(--mono);font-size:13.5px}
 .chaps a:hover{border-color:var(--accent);color:var(--accent)}
 .txt{font-size:calc(1.12rem * var(--rs,1));line-height:1.75}
-.txt h2{font-size:1.25em;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--rule);scroll-margin-top:12px}
+.txt h2{font-size:1.25em;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--rule);scroll-margin-top:calc(var(--kj-h,72px) + 12px)}
 .txt h2 a.up{float:right;font:400 12px var(--mono);text-decoration:none;color:var(--ink-3);margin-top:.5em}
 .txt p{margin:.45em 0}
 .txt p strong:first-child{font-family:var(--mono);font-size:.72em;color:var(--accent);font-weight:500;vertical-align:.25em;margin-right:.15em}
@@ -42,11 +42,13 @@ h2.sect .aka{display:block;font:400 13px var(--body);color:var(--ink-3);margin-t
 .aka-line{margin:-.2em 0 .6em;font-size:.9rem;color:var(--ink-3)}
 .aka-box{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--rule);font-size:.88rem;color:var(--ink-3)}
 .aka-box h2{font-size:1rem;color:var(--ink-2)}
-.kj-go{margin:4px 0 14px}
-.kj-form{display:flex;gap:6px;flex-wrap:wrap}
-.kj-form input{flex:1 1 12rem;min-width:0;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:9px 11px}
+.kj-go{position:sticky;top:0;z-index:20;margin:0 0 14px;padding:8px 0;background:var(--bg);border-bottom:1px solid transparent}
+.kj-go.kj-stuck{border-bottom-color:var(--rule);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}
+.kj-form{display:flex;gap:6px}
+.kj-form input{flex:1 1 6rem;min-width:0;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:9px 11px}
 .kj-form button{font:600 14px var(--body);border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:4px;padding:9px 14px;cursor:pointer}
-.kj-form .kj-pick{background:var(--surface);color:var(--ink);border-color:var(--rule)}
+.kj-form .kj-pick{background:var(--surface);color:var(--ink);border-color:var(--rule);white-space:nowrap}
+@media (max-width:480px){.kj-form button{padding:9px 10px}}
 .kj-msg{font-size:14px;color:var(--accent);margin:6px 0 0}
 .kj-dlg{width:min(40rem,94vw);max-height:86vh;border:1px solid var(--rule);border-radius:8px;padding:0;background:var(--bg);color:var(--ink)}
 .kj-dlg::backdrop{background:rgba(0,0,0,.45)}
@@ -61,7 +63,8 @@ h2.sect .aka{display:block;font:400 13px var(--body);color:var(--ink-3);margin-t
 .kj-grid button:hover,.kj-grid a:hover{border-color:var(--accent);color:var(--accent)}
 .kj-back{border:0;background:none;color:var(--accent);font:500 14px var(--body);cursor:pointer;padding:8px 0}
 .txt :target{background:var(--accent-soft);border-radius:3px;box-shadow:0 0 0 4px var(--accent-soft)}
-.txt [id^="c"]{scroll-margin-top:16px}
+.txt [id^="c"]{scroll-margin-top:calc(var(--kj-h,72px) + 16px)}
+#top{scroll-margin-top:calc(var(--kj-h,72px) + 12px)}
 </style>
 <script>try{var r=localStorage.getItem('kj-size');if(r)document.documentElement.style.setProperty('--rs',r);}catch(e){}</script></head><body>
 <a class="skip" href="#main">Skip to content</a><div class="topbar"><div class="in"><a class="brand" href="/index.html"><img src="/images/brand/lti-mark-64.png" alt="" width="34" height="34"><b>Lost Tribes Institute</b><span>Est. 2024</span></a><nav class="nav" aria-label="Main"><a href="/index.html">Home</a><a href="/map.html">Map</a><a href="/library.html" aria-current="page">Library</a><a href="/essays.html">Essays</a><a href="/symposiums.html">Symposiums</a><a href="/books.html">Books</a><a href="/videos.html">Videos</a><a href="/contact.html">Contact</a></nav></div></div>
