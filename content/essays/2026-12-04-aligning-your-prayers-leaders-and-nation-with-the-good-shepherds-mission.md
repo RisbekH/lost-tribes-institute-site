@@ -1,7 +1,7 @@
 ---
 title: "Aligning your Prayers, Leaders, and Nation with the Good Shepherd’s Mission"
 date: 2026-12-04
-author: Julie Campbell - Lost Tribes Institute
+author: Julie Campbell (Fawkner) - Lost Tribes Institute
 summary: "Scripture pictures people with no direction as sheep without a shepherd. Read in order, these verses show what to ask for, what God promises, and where it ends."
 draft: false
 ---
