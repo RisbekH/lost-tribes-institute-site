@@ -1,9 +1,9 @@
 ---
 title: "Thomas Went Looking for Israel: From Edessa and Kerala to the Coast of Gaya"
 date: 2026-12-09
-author: Richard Hewitt (Risbek)
+author: Lost Tribes Institute
 summary: "Yeshua sent his disciples to the lost sheep of the house of Israel, and Thomas carried that order east. From Edessa and Parthia to the Jewish ports of Kerala, the Pashtun hills and the coast of Gaya in Korea, the places he and those after him reached keep turning up beside Israel's scattered tribes. With Japhet Nip, Jeon Jae-gyu and Hong Young-sub."
-draft: true
+draft: false
 ---
 
 Jeremiah saw a day when Israel would no longer swear by the God who brought them out of Egypt, but by the God "who brought the people of Israel up from the land of the north and from all the lands where he had driven them." Then he said how it would happen: "I am sending for many fishermen, declares the Eternal, and they will fish them out. After that I will send for many hunters, and they will hunt them on every mountain and every hill and in the clefts of the rocks" (Jeremiah 16:15â€“16).
@@ -78,7 +78,7 @@ Ezekiel heard God say, "I myself will search for my sheep and look after them â€
 
 He who does not gather scatters (Matthew 12:30).
 
-I welcome discussion.
+We welcome discussion.
 
 *Bible quotations are the author's own translations from the Hebrew and Greek.*
 
