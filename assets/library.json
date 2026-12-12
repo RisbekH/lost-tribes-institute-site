@@ -8466,7 +8466,7 @@
   ],
   "kind": "book",
   "linkLabel": "Read at Internet Archive",
-  "note": "Edited by H. H. Wilson. London: John Murray.",
+  "note": "Edited by H. H. Wilson. London: John Murray. The link opens volume 2, which covers Kashmir.",
   "publicDomain": true,
   "title": "Travels in the Himalayan Provinces of Hindustan and the Panjab",
   "url": "https://archive.org/details/travelsinhimala00trebgoog",
@@ -8476,16 +8476,15 @@
  },
  {
   "author": "J. C. Gawler",
-  "availability": "online",
+  "availability": "none",
   "entries": [
    "bi"
   ],
   "kind": "book",
-  "linkLabel": "Read at Internet Archive",
-  "note": "British Israel argument that the Scythians were the ten tribes.",
+  "note": "British Israel argument that the Scythians were the ten tribes. Not available online.",
   "publicDomain": true,
   "title": "Our Scythian Ancestors Identified with Israel",
-  "url": "https://archive.org/details/OurScythianAncestors",
+  "url": "",
   "year": 1875,
   "id": "book-j-c-gawler-our-scythian-ancestors-identified-with-israel",
   "lang": "en"
