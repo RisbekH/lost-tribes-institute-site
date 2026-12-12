@@ -210,7 +210,7 @@ Lhungdim, David. (2021). Menashe - Manmasi the Lost Tribe of Israel (Shivtei Men
 Li Q, Yang F, Liu R, Luo L, Yang Y, Zhang L, et al. (2015) Prevalence and Molecular Characterization of Glucose-6-Phosphate Dehydrogenase Deficiency at the China-Myanmar Border. *PLOS ONE* 10(7): e0134593. <br>
 doi:10.1371/journal.pone.0134593
 
-Lyall, Sir Charles; The Mikirs (Mittal Publications, Delhi, 1905)
+Lyall, Sir Charles, ed.; *The Mikirs*, from the papers of the late Edward Stack (London: David Nutt, 1908; reprinted by Mittal Publications, Delhi)
 
 Mangalwadi, Vishnu. (2011). *The Book That Made Your World: How the Bible Created the Soul of Western Civilization* (Thomas Nelson)
 
