@@ -8008,5 +8008,206 @@
     "books-pdf/Goble-1853-Australia-the-Ancient-Ophir.txt"
    ]
   ]
+ },
+ {
+  "author": "Magdel le Roux",
+  "availability": "online",
+  "entries": [
+   "lemba"
+  ],
+  "kind": "book",
+  "linkLabel": "Unisa repository record",
+  "note": "Unisa Press. Compares Lemba customs, rites, law and oral tradition with early Israel, from the author's field research.",
+  "publicDomain": false,
+  "title": "The Lemba: A Lost Tribe of Israel in Southern Africa?",
+  "url": "https://ir.unisa.ac.za/handle/10500/19450",
+  "year": 2003,
+  "id": "book-magdel-le-roux-the-lemba",
+  "lang": "en"
+ },
+ {
+  "author": "Tudor Parfitt",
+  "availability": "online",
+  "entries": [
+   "lemba"
+  ],
+  "kind": "book",
+  "linkLabel": "HarperCollins",
+  "note": "The Lemba drum ngoma lungundu, found in Harare and radiocarbon dated to about AD 1300–1350.",
+  "publicDomain": false,
+  "title": "The Lost Ark of the Covenant",
+  "url": "https://harpercollins.com.au/products/9780007283859",
+  "year": 2008,
+  "id": "book-tudor-parfitt-the-lost-ark-of-the-covenant",
+  "lang": "en"
+ },
+ {
+  "author": "Olaudah Equiano",
+  "availability": "online",
+  "entries": [
+   "igbo"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at University of Michigan",
+  "note": "Chapter 1 compares Igbo customs with those of the Jews: circumcision, purifications, sacrifices and first fruits.",
+  "publicDomain": true,
+  "title": "The Interesting Narrative of the Life of Olaudah Equiano",
+  "url": "https://quod.lib.umich.edu/e/ecco/004837188.0001.001",
+  "year": 1789,
+  "id": "book-olaudah-equiano-the-interesting-narrative",
+  "lang": "en"
+ },
+ {
+  "author": "M. Angulu Onwuejeogwu",
+  "availability": "online",
+  "entries": [
+   "igbo"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "The Eze Nri priest-kings and the Eri tradition.",
+  "publicDomain": false,
+  "title": "An Igbo Civilization: Nri Kingdom and Hegemony",
+  "url": "https://archive.org/details/an-igbo-civilization-nri-kingdom-and-hegemony",
+  "year": 1981,
+  "id": "book-m-angulu-onwuejeogwu-an-igbo-civilization",
+  "lang": "en"
+ },
+ {
+  "author": "Samuel Johnson",
+  "availability": "online",
+  "entries": [
+   "wafr"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Includes the tradition that Oduduwa and the Yoruba came from the east.",
+  "publicDomain": true,
+  "title": "The History of the Yorubas",
+  "url": "https://archive.org/details/historyofyorubas00john",
+  "year": 1921,
+  "id": "book-samuel-johnson-the-history-of-the-yorubas",
+  "lang": "en"
+ },
+ {
+  "author": "J. Olumide Lucas",
+  "availability": "online",
+  "entries": [
+   "wafr"
+  ],
+  "kind": "book",
+  "linkLabel": "Read the 1942 thesis version (Durham)",
+  "note": "Yoruba beliefs and practices set beside ancient Egypt and the Hebrews.",
+  "publicDomain": false,
+  "title": "The Religion of the Yorubas",
+  "url": "https://etheses.dur.ac.uk/9661/",
+  "year": 1948,
+  "id": "book-j-olumide-lucas-the-religion-of-the-yorubas",
+  "lang": "en"
+ },
+ {
+  "author": "J. Olumide Lucas",
+  "availability": "none",
+  "entries": [
+   "wafr"
+  ],
+  "kind": "book",
+  "note": "Lagos, 1970. Not available online.",
+  "publicDomain": false,
+  "title": "Religions in West Africa and Ancient Egypt",
+  "url": "",
+  "year": 1970,
+  "id": "book-j-olumide-lucas-religions-in-west-africa-and-ancient-egypt",
+  "lang": "en"
+ },
+ {
+  "author": "R. S. Rattray",
+  "availability": "none",
+  "entries": [
+   "wafr"
+  ],
+  "kind": "book",
+  "note": "Clarendon Press. Ashanti religion, including the Odwira festival. Not available online.",
+  "publicDomain": false,
+  "title": "Religion and Art in Ashanti",
+  "url": "",
+  "year": 1927,
+  "id": "book-r-s-rattray-religion-and-art-in-ashanti",
+  "lang": "en"
+ },
+ {
+  "author": "Sharon Shalom",
+  "availability": "online",
+  "entries": [
+   "beta"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Sefaria",
+  "note": "The customs and law of the Beta Israel, written down by an Ethiopian-born rabbi (Hebrew 2012; English, Gefen 2016).",
+  "publicDomain": false,
+  "title": "From Sinai to Ethiopia",
+  "url": "https://www.sefaria.org/From_Sinai_to_Ethiopia",
+  "year": 2016,
+  "id": "book-sharon-shalom-from-sinai-to-ethiopia",
+  "lang": "en"
+ },
+ {
+  "author": "James George Frazer",
+  "availability": "online",
+  "entries": [
+   "maasai"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Pages 330–331 give the Maasai flood story from Merker's Die Masai.",
+  "publicDomain": true,
+  "title": "Folk-Lore in the Old Testament, vol. 1",
+  "url": "https://archive.org/details/FolkLoreInTheTestamentVolI",
+  "year": 1918,
+  "id": "book-james-george-frazer-folk-lore-in-the-old-testament",
+  "lang": "en"
+ },
+ {
+  "author": "Mark G. Thomas, Tudor Parfitt et al.",
+  "availability": "online",
+  "entries": [
+   "lemba"
+  ],
+  "kind": "paper",
+  "note": "American Journal of Human Genetics 66. The Cohen modal haplotype in the Lemba Buba clan.",
+  "publicDomain": false,
+  "title": "Y Chromosomes Traveling South: The Cohen Modal Haplotype and the Origins of the Lemba",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1288118",
+  "year": 2000,
+  "id": "paper-thomas-et-al-y-chromosomes-traveling-south",
+  "lang": "en"
+ },
+ {
+  "author": "Himla Soodyall",
+  "availability": "online",
+  "entries": [
+   "lemba"
+  ],
+  "kind": "paper",
+  "note": "South African Medical Journal 103(12).",
+  "publicDomain": false,
+  "title": "Lemba Origins Revisited: Tracing the Ancestry of Y Chromosomes in South African and Zimbabwean Lemba",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24300649",
+  "year": 2013,
+  "id": "paper-soodyall-lemba-origins-revisited",
+  "lang": "en"
+ },
+ {
+  "author": "H. Z. Hirschberg",
+  "availability": "online",
+  "entries": [],
+  "kind": "paper",
+  "note": "Journal of African History 4(3). Ibn Khaldun's report of Berber tribes that held to Judaism.",
+  "publicDomain": false,
+  "title": "The Problem of the Judaized Berbers",
+  "url": "https://core-prod.cambridgecore.org/core/journals/journal-of-african-history/article/problem-of-the-judaized-berbers/BA4D7BF0EADFF4778193C3E1947291BC",
+  "year": 1963,
+  "id": "paper-hirschberg-the-problem-of-the-judaized-berbers",
+  "lang": "en"
  }
 ]
