@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build every published form of «Олуя-пайгамбарлардын кол жазмасы» from one master file.
+"""Build every published form of «Олуя-пайгамбарлардын бичик жазмасы» from one master file.
 
 Master:  content/kol-jazma/master.md   (edit only this file)
-Output:  kol-jazma/index.html, kol-jazma/book-NN.html, kol-jazma/glossary.html  (web reader)
-         kol-jazma/files/  .epub  .docx  .pdf  .md                               (downloads)
+Output:  бичик/index.html, бичик/book-NN.html, бичик/glossary.html  (web reader)
+         бичик/files/  .epub  .docx  .pdf  .md                               (downloads)
 
 Run from the repository root:
     python3 scripts/kol-jazma/build.py            # web reader + EPUB + Word + Markdown
@@ -11,14 +11,17 @@ Run from the repository root:
 Needs pandoc 3 on the PATH.
 """
 import html, json, os, re, shutil, subprocess, sys, tempfile
+import urllib.parse
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, 'content', 'kol-jazma', 'master.md')
-OUT = os.path.join(ROOT, 'kol-jazma')
+SLUG = 'бичик'  # web folder: losttribesinstitute.com/бичик/ (old /kol-jazma/ links redirect there)
+SLUG_URL = urllib.parse.quote(SLUG)
+OUT = os.path.join(ROOT, SLUG)
 FILES = os.path.join(OUT, 'files')
-BASENAME = 'Oluya-paigambarlardyn-kol-jazmasy'
-TITLE = 'Олуя-пайгамбарлардын кол жазмасы'
+BASENAME = 'Oluya-paigambarlardyn-bichik-jazmasy'
+TITLE = 'Олуя-пайгамбарлардын бичик жазмасы'
 SITE = 'https://losttribesinstitute.com'
 OT_COUNT = 39
 
@@ -145,7 +148,7 @@ FOOTER = '''<footer class="foot"><div class="in">
   <div><p><b style="font-family:var(--display);font-weight:400;font-size:1.1rem;color:var(--ink)">Lost Tribes Institute</b></p>
   <p>A network of scholars connecting indigenous nations and others who say they descend from Israel's northern tribes. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>
   <p><a href="mailto:Richard@LostTribesInstitute.com">Richard@LostTribesInstitute.com</a></p></div>
-  <div><h4>Explore</h4><ul><li><a href="/map.html">World map</a></li><li><a href="/library.html">Library</a></li><li><a href="/kol-jazma/">Kyrgyz Bible · Ыйык Китеп</a></li><li><a href="/library.html?lang=ky">Kyrgyz works</a></li><li><a href="/essays.html">Essays</a></li><li><a href="/symposiums.html">Symposiums</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="/map.html">World map</a></li><li><a href="/library.html">Library</a></li><li><a href="/бичик/">Kyrgyz Bible · Ыйык Китеп</a></li><li><a href="/library.html?lang=ky">Kyrgyz works</a></li><li><a href="/essays.html">Essays</a></li><li><a href="/symposiums.html">Symposiums</a></li></ul></div>
   <div><h4>Elsewhere</h4><ul><li><a href="https://www.youtube.com/@LostTribesInstitute" rel="noopener">YouTube</a></li><li><a href="https://www.amazon.com/author/richardhewitt" rel="noopener">Books on Amazon</a></li></ul></div>
 </div></footer>'''
 
@@ -218,7 +221,7 @@ SIZE_JS = '''<script>document.querySelectorAll('[data-rs]').forEach(function(b){
 
 
 def page(title, desc, path, body, size_controls=False, keywords=None, ld=None):
-    canon = SITE + '/kol-jazma/' + path.replace('.html', '').replace('index', '')
+    canon = SITE + '/' + SLUG_URL + '/' + path.replace('.html', '').replace('index', '')
     extra = f'<meta name="keywords" content="{esc(", ".join(keywords))}">' if keywords else ''
     if ld:
         ld = dict(ld, url=canon)
@@ -283,7 +286,7 @@ def build_reader(front, books, glossary, defs):
     for num, chunk in books:
         title, md, chapters = book_parts(num, chunk)
         info.append((num, title, md, chapters))
-    home = '<a href="index.html">Кол жазма</a>'
+    home = '<a href="index.html">Бичик жазма</a>'
     for i, (num, title, md, chapters) in enumerate(info):
         body_html = verse_ids(pandoc_html(with_defs(md, defs)))
         for cid, lbl, nums in chapters:
@@ -319,7 +322,7 @@ def build_reader(front, books, glossary, defs):
                 'alternateName': [f'{en} in Kyrgyz', f'{ru_short} на кыргызском', en, ru],
                 'inLanguage': 'ky', 'genre': 'Scripture', 'isAccessibleForFree': True,
                 'isPartOf': {'@type': 'Book', 'name': TITLE, 'alternateName': ['Kyrgyz Bible', 'Библия на кыргызском языке'],
-                             'url': f'{SITE}/kol-jazma/'},
+                             'url': f'{SITE}/{SLUG_URL}/'},
                 'publisher': {'@type': 'Organization', 'name': 'Lost Tribes Institute', 'url': SITE}}
         aka = (f'<p class="aka-line"><span lang="en">{esc(en)} in Kyrgyz · {esc(t_en)}</span> · '
                f'<span lang="ru">{esc(ru)} на кыргызском языке</span></p>')
@@ -365,7 +368,7 @@ def build_reader(front, books, glossary, defs):
           'description': 'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп. The Kyrgyz Bible: Old Testament (Tanakh) and New Testament. Библия на кыргызском языке: Ветхий и Новый Завет.',
           'publisher': {'@type': 'Organization', 'name': 'Lost Tribes Institute', 'url': SITE},
           'isAccessibleForFree': True,
-          'encoding': [{'@type': 'MediaObject', 'contentUrl': f'{SITE}/kol-jazma/files/{BASENAME}.{e}', 'encodingFormat': m}
+          'encoding': [{'@type': 'MediaObject', 'contentUrl': f'{SITE}/{SLUG_URL}/files/{BASENAME}.{e}', 'encodingFormat': m}
                        for e, m in [('epub', 'application/epub+zip'), ('pdf', 'application/pdf'),
                                     ('docx', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document')]]}
     write('index.html', page(f'Ыйык Китеп (Библия) кыргызча — Эски жана Жаңы Келишим, Инжил | Kyrgyz Bible · Библия на кыргызском | {TITLE}',
@@ -398,7 +401,7 @@ def build_files(text, pdf):
     shutil.copyfile(MASTER, os.path.join(FILES, BASENAME + '.md'))
     src = pandoc_ready(text)
     # The master's first line is the book title; EPUB/Word take the title from metadata instead.
-    src = re.sub(r'^# ОЛУЯ-ПАЙГАМБАРЛАРДЫН КОЛ ЖАЗМАСЫ\s*\n', '', src, count=1)
+    src = re.sub(r'^# ОЛУЯ-ПАЙГАМБАРЛАРДЫН БИЧИК ЖАЗМАСЫ\s*\n', '', src, count=1)
     with tempfile.TemporaryDirectory() as tmp:
         md = os.path.join(tmp, 'src.md')
         with open(md, 'w', encoding='utf-8') as f:
@@ -424,8 +427,8 @@ def update_sitemap(info):
     p = os.path.join(ROOT, 'sitemap.xml')
     with open(p, encoding='utf-8') as f:
         sm = f.read()
-    sm = re.sub(r'\n  <url><loc>[^<]*/kol-jazma/[^<]*</loc></url>', '', sm)
-    urls = [f'{SITE}/kol-jazma/', f'{SITE}/kol-jazma/glossary'] + [f'{SITE}/kol-jazma/book-{n:02d}' for n, _, _, _ in info]
+    sm = re.sub(r'\n  <url><loc>[^<]*/(?:kol-jazma|бичик|' + re.escape(SLUG_URL) + r')/[^<]*</loc></url>', '', sm)
+    urls = [f'{SITE}/{SLUG_URL}/', f'{SITE}/{SLUG_URL}/glossary'] + [f'{SITE}/{SLUG_URL}/book-{n:02d}' for n, _, _, _ in info]
     sm = sm.replace('</urlset>', ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>')
     with open(p, 'w', encoding='utf-8') as f:
         f.write(sm)
@@ -438,4 +441,4 @@ if __name__ == '__main__':
     build_files(text, '--pdf' in sys.argv)
     info = build_reader(front, books, glossary, defs)
     update_sitemap(info)
-    print(f'Built {len(info)} book pages, glossary, index and downloads in kol-jazma/')
+    print(f'Built {len(info)} book pages, glossary, index and downloads in {SLUG}/')
