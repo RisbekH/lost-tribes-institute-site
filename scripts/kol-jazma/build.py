@@ -32,19 +32,25 @@ ALT_KY = ['Ыйык Китеп', 'Библия', 'Ыйык Жазма', 'Ыйы�
           'Эски Осуят', 'Жаңы Келишим', 'Жаңы Осуят', 'Чаар китеп', 'Чаар китеб',
           'Аллахтын байыркы китептери', 'Алланын байыркы китептери', 'Кыргызча Библия', 'Кыргызча Инжил',
           'Танах', 'Библия кыргызча', 'Библия кыргыз тилинде', 'Ыйык Китеп кыргызча', 'Ыйык Китеп онлайн',
-          'Тоорат кыргызча', 'Забур кыргызча', 'Жакшы кабар', 'Ыйык Китеп жүктөп алуу']
+          'Тоорат кыргызча', 'Забур кыргызча', 'Жакшы кабар', 'Сүйүнчү', 'Инжил кыргызча', 'Ыйык Китеп жүктөп алуу',
+          'Бичик Жазмасы', 'Олуя-пайгамбарлардын Бичик Жазмасы']
 ALT_RU = ['Библия на кыргызском языке', 'Библия на киргизском языке', 'Ветхий Завет на кыргызском',
           'Новый Завет на кыргызском', 'Священное Писание на кыргызском', 'Инжил на кыргызском',
           'Кыргызская Библия', 'Киргизская Библия', 'Танах на кыргызском', 'Тора на кыргызском',
           'Псалтирь на кыргызском', 'Евангелие на кыргызском', 'Библия на кыргызском онлайн',
-          'Библия на кыргызском скачать', 'Ветхий Завет на киргизском', 'Новый Завет на киргизском']
+          'Библия на кыргызском скачать', 'Ветхий Завет на киргизском', 'Новый Завет на киргизском',
+          'Евангелие на киргизском', 'Евангелия на кыргызском языке', 'Священное Писание на киргизском']
 ALT_EN = ['Kyrgyz Bible', 'Kirghiz Bible', 'Holy Bible in Kyrgyz', 'Kyrgyz Old Testament', 'Kyrgyz OT',
           'Kyrgyz New Testament', 'Kyrgyz NT', 'Kyrgyz Scriptures', 'Kyrgyz Injil', 'Kyrgyz Torah',
           'Iyik Kitep', 'Kyrgyzcha Bibliya',
           'Kyrgyz Tanakh', 'Tanakh in Kyrgyz', 'Hebrew Bible in Kyrgyz', 'Bible in Kyrgyz', 'Kyrgyz language Bible',
           'Kyrgyz Bible online', 'Kyrgyz Bible PDF', 'Kyrgyz Bible download', 'Kyrgyz Psalms', 'Kyrgyz Scripture',
-          'Old Testament in Kyrgyz', 'New Testament in Kyrgyz', 'Kirghiz Scriptures']
-ALT_ALL = ALT_KY + ALT_RU + ALT_EN
+          'Old Testament in Kyrgyz', 'New Testament in Kyrgyz', 'Kirghiz Scriptures',
+          'Gospel in Kyrgyz', 'Gospels in Kyrgyz', 'Kyrgyz Gospel', 'Kyrgyz Gospels', 'Kyrgyz Holy Bible',
+          'Kirghiz New Testament', 'Kirghiz Old Testament']
+ALT_OTHER = ['Kırgızca İncil', 'Kırgızca Kutsal Kitap', 'Kırgızca Tevrat', 'Kirgisische Bibel', 'Bible en kirghiz',
+             'Biblia en kirguís', 'Bíblia em quirguiz', '柯尔克孜语圣经', '吉尔吉斯语圣经', '키르기스어 성경', 'キルギス語聖書']
+ALT_ALL = ALT_KY + ALT_RU + ALT_EN + ALT_OTHER
 
 esc = lambda s: html.escape(s, quote=True)
 
@@ -148,7 +154,7 @@ FOOTER = '''<footer class="foot"><div class="in">
   <div><p><b style="font-family:var(--display);font-weight:400;font-size:1.1rem;color:var(--ink)">Lost Tribes Institute</b></p>
   <p>A network of scholars connecting indigenous nations and others who say they descend from Israel's northern tribes. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>
   <p><a href="mailto:Richard@LostTribesInstitute.com">Richard@LostTribesInstitute.com</a></p></div>
-  <div><h4>Explore</h4><ul><li><a href="/map.html">World map</a></li><li><a href="/library.html">Library</a></li><li><a href="/бичик/">Kyrgyz Bible · Ыйык Китеп</a></li><li><a href="/library.html?lang=ky">Kyrgyz works</a></li><li><a href="/essays.html">Essays</a></li><li><a href="/symposiums.html">Symposiums</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="/map.html">World map</a></li><li><a href="/library.html">Library</a></li><li><a href="/бичик/">Бичик Жазмасы · Kyrgyz Bible</a></li><li><a href="/library.html?lang=ky">Kyrgyz works</a></li><li><a href="/essays.html">Essays</a></li><li><a href="/symposiums.html">Symposiums</a></li></ul></div>
   <div><h4>Elsewhere</h4><ul><li><a href="https://www.youtube.com/@LostTribesInstitute" rel="noopener">YouTube</a></li><li><a href="https://www.amazon.com/author/richardhewitt" rel="noopener">Books on Amazon</a></li></ul></div>
 </div></footer>'''
 
@@ -309,17 +315,18 @@ def build_reader(front, books, glossary, defs):
         ru = RU_NAMES.get(num, '')
         ru_short = re.sub(r' \(.*\)$', '', ru)
         if num <= OT_COUNT:
-            t_long, t_en, t_ru, kw_t = ('Байыркы (Эски) Келишим', 'Kyrgyz Old Testament (Tanakh)', 'Ветхий Завет (Танах)',
+            t_long, t_en, t_ru, kw_t = ('Байыркы Келишим', 'Kyrgyz Old Testament (Tanakh)', 'Ветхий Завет (Танах)',
                                         ['Байыркы Келишим', 'Эски Келишим', 'Тоорат', 'Танах', 'Ветхий Завет', 'Kyrgyz Old Testament', 'Kyrgyz Tanakh', 'Kyrgyz OT'])
         else:
             t_long, t_en, t_ru, kw_t = ('Жаңы Келишим (Инжил)', 'Kyrgyz New Testament (Injil)', 'Новый Завет (Инжил)',
                                         ['Жаңы Келишим', 'Инжил', 'Новый Завет', 'Kyrgyz New Testament', 'Kyrgyz Injil', 'Kyrgyz NT'])
-        b_title = f'{nice(title)} кыргызча — {t_long} | {en} in Kyrgyz · {ru_short} на кыргызском'
-        b_desc = (f'{nice(title)}: {t_long}, Ыйык Китеп (Библия) кыргыз тилинде — {TITLE}. '
+        b_title = f'{nice(title)} кыргызча — Бичик Жазмасы | {en} in Kyrgyz · {ru_short} на кыргызском'
+        b_desc = (f'{nice(title)}: {t_long}, {TITLE}, азыркы кыргыз тилинде (Ыйык Китеп, Библия деп да белгилүү). '
                   f'{en} in Kyrgyz: {t_en}, Kyrgyz Bible. {ru} на кыргызском языке: {t_ru}, Библия на кыргызском. '
                   'Онлайн окуу, бөлүм жана аят боюнча издөө.')
         b_kw = ([nice(title), f'{nice(title)} кыргызча', f'{en} in Kyrgyz', f'Kyrgyz {en}', f'{ru_short} на кыргызском']
-                + kw_t + ['Ыйык Китеп', 'Библия', 'Kyrgyz Bible', 'Библия на кыргызском', TITLE])
+                + kw_t + ['Ыйык Китеп', 'Библия', 'Kyrgyz Bible', 'Библия на кыргызском', TITLE]
+                + ([f'Gospel of {en} in Kyrgyz', 'Kyrgyz Gospel', 'Сүйүнчү', 'Евангелие на кыргызском'] if 40 <= num <= 43 else []))
         b_ld = {'@context': 'https://schema.org', '@type': 'Book', 'name': nice(title),
                 'alternateName': [f'{en} in Kyrgyz', f'{ru_short} на кыргызском', en, ru],
                 'inLanguage': 'ky', 'genre': 'Scripture', 'isAccessibleForFree': True,
@@ -366,18 +373,19 @@ def build_reader(front, books, glossary, defs):
             + '<section class="aka-box" aria-labelledby="aka-h"><h2 id="aka-h">Бул китептин башка аттары</h2>'
             + f'<p>{esc(", ".join(ALT_KY))}.</p>'
             + f'<p lang="ru">{esc(", ".join(ALT_RU))}.</p>'
-            + f'<p lang="en">{esc(", ".join(ALT_EN))}.</p></section>')
+            + f'<p lang="en">{esc(", ".join(ALT_EN))}.</p>'
+            + f'<p>{esc(", ".join(ALT_OTHER))}.</p></section>')
     ld = {'@context': 'https://schema.org', '@type': 'Book', 'name': TITLE, 'alternateName': ALT_ALL,
           'inLanguage': 'ky', 'bookFormat': 'https://schema.org/EBook', 'genre': 'Scripture',
           'about': ['Bible', 'Old Testament', 'Hebrew Bible', 'Tanakh', 'Torah', 'Psalms', 'Prophets', 'New Testament', 'Injil'],
-          'description': 'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп. The Kyrgyz Bible: Old Testament (Tanakh) and New Testament. Библия на кыргызском языке: Ветхий и Новый Завет.',
+          'description': 'Олуя-пайгамбарлардын Бичик Жазмасы: Тоорат, Забур, пайгамбарлар жана Инжил, 66 китеп азыркы кыргыз тилинде (Ыйык Китеп, Библия деп да белгилүү). The Kyrgyz Bible: Old Testament (Tanakh) and New Testament with the Gospels. Библия на кыргызском языке: Ветхий и Новый Завет, Евангелие.',
           'publisher': {'@type': 'Organization', 'name': 'Lost Tribes Institute', 'url': SITE},
           'isAccessibleForFree': True,
           'encoding': [{'@type': 'MediaObject', 'contentUrl': f'{SITE}/{SLUG_URL}/files/{BASENAME}.{e}', 'encodingFormat': m}
                        for e, m in [('epub', 'application/epub+zip'), ('pdf', 'application/pdf'),
                                     ('docx', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document')]]}
-    write('index.html', page(f'Ыйык Китеп (Библия) кыргызча — Эски жана Жаңы Келишим, Инжил | Kyrgyz Bible · Библия на кыргызском | {TITLE}',
-                             'Ыйык Китеп (Библия) кыргыз тилинде: Байыркы (Эски) Келишим, Тоорат, Забур, Жаңы Келишим (Инжил) — 66 китеп. Онлайн окуу жана жүктөп алуу (EPUB, PDF, Word). Kyrgyz Bible: Old Testament (Tanakh) and New Testament, free online. Библия на кыргызском языке: Ветхий и Новый Завет онлайн.',
+    write('index.html', page(f'{TITLE} — Тоорат, Забур, Инжил кыргызча | Kyrgyz Bible · Библия на кыргызском',
+                             'Олуя-пайгамбарлардын Бичик Жазмасы: Тоорат, Забур, пайгамбарлар жана Инжил, 66 китеп азыркы кыргыз тилинде (Ыйык Китеп, Библия деп да белгилүү). Онлайн окуу жана жүктөп алуу (EPUB, PDF, Word). Kyrgyz Bible: Old Testament and New Testament with the Gospels, free online. Библия на кыргызском языке: Ветхий и Новый Завет, Евангелие онлайн.',
                              'index.html', body, True, keywords=ALT_ALL, ld=ld))
     rows = [l.split('\t') for l in open(os.path.join(HERE, 'books.tsv'), encoding='utf-8').read().strip().split('\n')]
     data = []
@@ -412,9 +420,9 @@ def build_files(text, pdf):
         with open(md, 'w', encoding='utf-8') as f:
             f.write(src)
         meta = ['--metadata', f'title={TITLE}', '--metadata', 'lang=ky', '--metadata', 'author=Lost Tribes Institute',
-                '--metadata', 'subtitle=Ыйык Китеп (Библия) кыргыз тилинде — Kyrgyz Bible',
+                '--metadata', 'subtitle=Тоорат, Забур, пайгамбарлардын китептери жана Инжил',
                 '--metadata', 'subject=' + ', '.join(ALT_ALL),
-                '--metadata', 'description=Ыйык Китеп кыргыз тилинде: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил). Kyrgyz Bible: Old and New Testaments.']
+                '--metadata', 'description=Олуя-пайгамбарлардын Бичик Жазмасы: Тоорат, Забур, пайгамбарлар жана Инжил, азыркы кыргыз тилинде. Kyrgyz Bible: Old and New Testaments.']
         for k in ALT_ALL:
             meta += ['--metadata', f'keywords={k}']
         epub = os.path.join(FILES, BASENAME + '.epub')
