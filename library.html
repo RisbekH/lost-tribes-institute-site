@@ -36,7 +36,10 @@
 .contact-box .addr{font-family:var(--mono);font-size:15px;word-break:break-all;margin:6px 0 12px}
 .copy{font:500 13px var(--body);border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px;padding:6px 12px;cursor:pointer}
 </style><style>
-.lib-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:24px 0 8px}
+.lib-search{position:sticky;top:0;z-index:20;margin:24px 0 0;padding:8px 0;background:var(--bg);border-bottom:1px solid transparent}
+.lib-search.stuck{border-bottom-color:var(--rule);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}
+.lib-search input[type=search]{display:block;width:100%;box-sizing:border-box;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:10px 12px}
+.lib-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 8px}
 .lib-tools input[type=search],.lib-tools select{font:15px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:9px 11px;min-width:0}
 .lib-tools input[type=search]{flex:1 1 260px}
 .lib-tools select{flex:0 1 240px;max-width:100%}
@@ -69,7 +72,7 @@
 .langs button{font:500 13px var(--body);border:1px solid var(--rule);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:6px 12px;cursor:pointer}
 .langs button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 .langs button small{font-family:var(--mono);font-size:11px;opacity:.75;margin-left:4px}
-.lang-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:34px 0 10px;border-bottom:2px solid var(--ink);scroll-margin-top:80px}
+.lang-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:34px 0 10px;border-bottom:2px solid var(--ink);scroll-margin-top:70px}
 .lang-h:first-child{padding-top:8px}
 .lang-h h2{margin:0;font-size:1.5rem}
 .lang-h h2 span{font-family:var(--body);font-size:1rem;color:var(--ink-3);font-weight:400;margin-left:8px}
@@ -79,8 +82,8 @@
 <a class="skip" href="#main">Skip to content</a><div class="topbar"><div class="in"><a class="brand" href="index.html"><img src="images/brand/lti-mark-64.png" alt="" width="34" height="34"><b>Lost Tribes Institute</b><span>Est. 2024</span></a><nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="map.html">Map</a><a href="library.html" aria-current="page">Library</a><a href="essays.html">Essays</a><a href="symposiums.html">Symposiums</a><a href="books.html">Books</a><a href="videos.html">Videos</a><a href="contact.html">Contact</a></nav></div></div>
 <main id="main"><div class="wrap"><p class="eyebrow">Library</p><h1>Research library</h1>
 <p class="lead">Books, papers, articles and videos on every claim on the <a href="map.html">world map</a>: classic travel accounts and missionary reports, academic studies, community histories, and the Institute's own symposium papers. Works marked “Read here”, including the Institute’s own papers and public-domain books, are hosted by the Institute. Works with no online copy are listed so researchers know they exist.</p>
+<div class="lib-search" id="lib-search"><input type="search" id="q" placeholder="Search title, author or note" aria-label="Search the library"></div>
 <div class="lib-tools">
-  <input type="search" id="q" placeholder="Search title, author or note" aria-label="Search the library">
   <div class="kinds" id="kinds" role="group" aria-label="Type"></div>
   <select id="entry" aria-label="Filter by people or nation"><option value="">All peoples and nations</option></select>
   <label><input type="checkbox" id="here"> Hosted here</label>
@@ -138,11 +141,12 @@ const render=()=>{langs(); const l=filt(); $('count').textContent=`${l.length} o
 $('langs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;S.lang=b.dataset.l;S.shown={};render();const u=new URL(location);if(S.lang)u.searchParams.set('lang',S.lang);else u.searchParams.delete('lang');history.replaceState(null,'',u);});
 $('list').addEventListener('click',ev=>{const b=ev.target.closest('button[data-more]');if(!b)return;const k=b.dataset.more;S.shown[k]=(S.shown[k]||80)+80;render();});
 $('kinds').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;S.kind=b.dataset.k;S.shown={};$('kinds').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();});
-let tm;$('q').addEventListener('input',ev=>{clearTimeout(tm);tm=setTimeout(()=>{S.q=ev.target.value;S.shown={};render();},150);});
+let tm;$('q').addEventListener('input',ev=>{clearTimeout(tm);tm=setTimeout(()=>{S.q=ev.target.value;S.shown={};render();const bar=$('lib-search'),top=$('count').getBoundingClientRect().top;if(top<bar.offsetHeight)window.scrollBy(0,top-bar.offsetHeight-8);},150);});
 $('entry').addEventListener('change',ev=>{S.entry=ev.target.value;S.shown={};render();});
 $('here').addEventListener('change',ev=>{S.here=ev.target.checked;render();});
 $('authors').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;$('q').value=b.dataset.q;S.q=b.dataset.q;S.shown={};render();});
 render();
 if(location.hash.startsWith('#lang-')){const el=document.getElementById(location.hash.slice(1)); if(el) el.scrollIntoView();}
 })();
-</script></body></html>
+</script>
+<script>(function(){var b=document.getElementById('lib-search');if(!b)return;var f=function(){b.classList.toggle('stuck',b.getBoundingClientRect().top<=0&&window.scrollY>0);};addEventListener('scroll',f,{passive:true});f();})();</script></body></html>

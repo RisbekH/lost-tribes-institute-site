@@ -72,7 +72,12 @@ const shareRow = e => {
 const shareScript = `<script>document.querySelectorAll('.share-copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.url);b.textContent='Link copied';}catch(_){prompt('Copy this link:',b.dataset.url);}setTimeout(()=>b.textContent='Copy link',2500);}));</script>`;
 
 const page = ({ title, desc, url, body, type = 'website' }) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}"><meta property="og:type" content="${type}"><meta property="og:site_name" content="Lost Tribes Institute"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}/images/brand/lti-banner.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/images/brand/lti-mark-180.png"><link rel="alternate" type="application/rss+xml" title="Lost Tribes Institute essays" href="/essays.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"><style>
-.es-list{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--ink)}
+.es-search{position:sticky;top:0;z-index:20;margin:24px 0 0;padding:8px 0;background:var(--bg);border-bottom:1px solid transparent}
+.es-search.stuck{border-bottom-color:var(--rule);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}
+.es-search input[type=search]{display:block;width:100%;box-sizing:border-box;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:10px 12px}
+.es-item[hidden]{display:none}
+.es-count{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:8px 0 0}
+.es-list{list-style:none;margin:16px 0 0;padding:0;border-top:2px solid var(--ink)}
 .es-item{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:4px 28px;padding:24px 0;border-bottom:1px solid var(--rule)}
 .es-item time{font-family:var(--mono);font-size:12.5px;color:var(--accent);padding-top:6px}
 .es-item h2{font-size:1.45rem;margin:0 0 6px}
@@ -108,6 +113,9 @@ ${body.includes('share-copy') ? shareScript : ''}
 </body></html>
 `;
 
+// Search box on the essays list: filters by title, summary, author and date; stays at the top while scrolling
+const essaySearchScript = `<script>(function(){var bar=document.getElementById('es-search'),q=document.getElementById('es-q'),cnt=document.getElementById('es-count'),none=document.getElementById('es-none');if(!bar||!q)return;var items=[].slice.call(document.querySelectorAll('.es-item')),total=items.length;var norm=function(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9\\u0400-\\u04ff ]/g,' ').replace(/\\s+/g,' ').trim();};var txt=items.map(function(li){return norm(li.textContent);});var run=function(){var w=norm(q.value).split(' ').filter(Boolean),n=0;items.forEach(function(li,i){var ok=w.every(function(x){return txt[i].indexOf(x)>-1;});li.hidden=!ok;if(ok)n++;});cnt.textContent=w.length?n+' of '+total+' essays':total+' essays';none.hidden=n>0;var top=cnt.getBoundingClientRect().top;if(w.length&&top<bar.offsetHeight)window.scrollBy(0,top-bar.offsetHeight-8);};var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,120);});var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run();}var f=function(){bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=0&&window.scrollY>0);};addEventListener('scroll',f,{passive:true});f();})();</script>`;
+
 // 4. Essays list
 const list = essays.length
   ? `<ol class="es-list" reversed>${essays.map((e, i) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${fmt(e.date)}</time><div><h2><a href="/essays/${e.slug}.html">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}</div></div></li>`).join('')}</ol>`
@@ -116,7 +124,7 @@ fs.writeFileSync(path.join(OUT, 'essays.html'), page({
   title: 'Essays — Lost Tribes Institute',
   desc: 'Short essays from the Lost Tribes Institute on peoples who trace their descent to ancient Israel, newest first.',
   url: '/essays',
-  body: `<p class="eyebrow">Essays</p><h1>Essays</h1><p class="lead">Short pieces from the Institute's ongoing research, newest first. <a href="/essays.xml">Follow by RSS</a>.</p>${list}`,
+  body: `<p class="eyebrow">Essays</p><h1>Essays</h1><p class="lead">Short pieces from the Institute's ongoing research, newest first. <a href="/essays.xml">Follow by RSS</a>.</p>${essays.length ? `<div class="es-search" id="es-search"><input type="search" id="es-q" placeholder="Search essays by title, summary or author" aria-label="Search the essays"></div><p class="es-count" id="es-count" role="status">${essays.length} essays</p>` : ''}${list}${essays.length ? `<p class="empty" id="es-none" hidden>No essays match that search.</p>${essaySearchScript}` : ''}`,
 }));
 
 // 5. One page per essay
