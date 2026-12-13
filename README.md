@@ -18,7 +18,7 @@ To save an essay without showing it on the site, turn on **Draft**, then publish
 - `scripts/build.mjs` copies the site into `dist/` and builds the Essays page, one page per essay, an RSS feed (`/essays.xml`) and the sitemap.
 - All other pages (`index.html`, `library.html`, etc.) are edited by hand, as before.
 
-## Kyrgyz scripture («Олуя-пайгамбарлардын бичик жазмасы»)
+## Kyrgyz scripture («Олуя-пайгамбарлардын Бичик Жазмасы»)
 
 - The master text is `content/kol-jazma/master.md`. Edit only that file.
 - `python3 scripts/kol-jazma/build.py --pdf` rebuilds everything from it: the reading pages in `бичик/` (served at losttribesinstitute.com/бичик/; old /kol-jazma/ links redirect there) (one page per book, with the book/chapter/verse finder) and the EPUB, PDF, Word and Markdown downloads in `бичик/files/`. It needs pandoc 3 and, for the PDF, LibreOffice.

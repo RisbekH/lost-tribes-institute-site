@@ -21,7 +21,7 @@ SLUG_URL = urllib.parse.quote(SLUG)
 OUT = os.path.join(ROOT, SLUG)
 FILES = os.path.join(OUT, 'files')
 BASENAME = 'Oluya-paigambarlardyn-bichik-jazmasy'
-TITLE = 'Олуя-пайгамбарлардын бичик жазмасы'
+TITLE = 'Олуя-пайгамбарлардын Бичик Жазмасы'
 SITE = 'https://losttribesinstitute.com'
 OT_COUNT = 39
 
@@ -160,6 +160,8 @@ CSS = '''<style>
 .rd-size{display:flex;gap:6px}
 .rd-size button{font:600 14px var(--body);width:38px;height:34px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:4px;cursor:pointer}
 .rd h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.15;margin:.3em 0 .4em}
+.rd h1.kj-title .kj-pre{font-size:.8em}
+.rd h1.kj-title .kj-main{font-size:1.15em}
 .chaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(3rem,1fr));gap:6px;margin:10px 0 26px;padding:0;list-style:none}
 .chaps a{display:block;text-align:center;padding:8px 0;border:1px solid var(--rule);border-radius:4px;background:var(--surface);text-decoration:none;color:var(--ink);font-family:var(--mono);font-size:13.5px}
 .chaps a:hover{border-color:var(--accent);color:var(--accent)}
@@ -347,7 +349,7 @@ def build_reader(front, books, glossary, defs):
         if os.path.exists(p):
             dl.append(f'<a href="{f(ext)}" download>{label}<small>{note} · {fmt_size(p)}</small></a>')
     dl.append('</div>')
-    body = (f'<p class="eyebrow">Library · Кыргызча</p><h1 id="top">{TITLE}</h1>'
+    body = (f'<p class="eyebrow">Library · Кыргызча</p><h1 id="top" class="kj-title"><span class="kj-pre">Олуя-пайгамбарлардын</span> <span class="kj-main">Бичик Жазмасы</span></h1>'
             '<p class="lead">Ыйык Китеп (Библия) кыргыз тилинде — Ыйык Жазуунун кыргызча котормосу: Байыркы (Эски) Келишим жана Жаңы Келишим (Инжил), 66 китеп.</p>'
             + '<p class="aka-line" lang="en">The Kyrgyz Bible online: all 66 books of the Old Testament (the Hebrew Bible or Tanakh: Torah, Psalms and Prophets) '
               'and the New Testament (Injil) in the Kyrgyz language. Read by book, chapter and verse, or download free as EPUB, PDF or Word.</p>'

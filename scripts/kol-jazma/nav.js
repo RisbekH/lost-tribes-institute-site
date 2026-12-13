@@ -1,4 +1,4 @@
-/* Олуя-пайгамбарлардын бичик жазмасы — go to a book, chapter and verse ("Жакан 3:16", "1 Петир 2", "John 3:16"),
+/* Олуя-пайгамбарлардын Бичик Жазмасы — go to a book, chapter and verse ("Жакан 3:16", "1 Петир 2", "John 3:16"),
    plus a book/chapter picker. Book data comes from books.js (window.KJ), written by scripts/kol-jazma/build.py. */
 (function () {
   var B = window.KJ || [];
