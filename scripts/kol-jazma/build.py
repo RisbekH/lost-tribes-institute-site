@@ -358,10 +358,6 @@ def build_reader(front, books, glossary, defs):
             'Ал Теңирчилик, Кыргызчылык, Ислам, жапондордун Синто ишеними жана башка көптөгөн маданияттар менен ишенимдердин негизинде жатат. '
             'Бул китеп тууралуу айтылган жалган сөздөрдөн улам ал ааламдык согуштун так ортосунда тургандай сезилет. Ал согуш ушул китептин өзүндө да сүрөттөлгөн.</p>'
             '<p>Окуп жатканда Кудай сизге батасын берип, Кудайдын Руху сизди жетелеп турсун. Пикириңизди кубануу менен кабыл алам.</p>'
-            + '<p class="aka-line" lang="en">The Kyrgyz Bible online: all 66 books of the Old Testament (the Hebrew Bible or Tanakh: Torah, Psalms and Prophets) '
-              'and the New Testament (Injil) in the Kyrgyz language. Read by book, chapter and verse, or download free as EPUB, PDF or Word.</p>'
-            + '<p class="aka-line" lang="ru">Библия на кыргызском языке онлайн: все 66 книг Ветхого Завета (Танах: Тора, Псалтирь, Пророки) '
-              'и Нового Завета (Инжил). Читайте по книгам, главам и стихам или скачайте бесплатно в форматах EPUB, PDF и Word.</p>'
             + ''.join(dl)
             + f'<h2 class="sect">Байыркы Келишим <small class="aka">Эски Келишим · Тоорат, Забур, пайгамбарлар · Old Testament</small></h2>{lst([x for x in info if x[0] <= OT_COUNT])}'
             + f'<h2 class="sect">Жаңы Келишим <small class="aka">Инжил · Жаңы Осуят · New Testament</small></h2>{lst([x for x in info if x[0] > OT_COUNT])}'
