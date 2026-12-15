@@ -7,8 +7,6 @@ draft: false
 ---
 *Persistent Patterns of Immature Academic Skepticism Toward the Bible: Evidence from Archaeology, Genetics, Psychology, and the Modern Academy*
 
-*Also available as a [PDF](/papers/The%20Veracity%20of%20Scripture%20%28Expanded%20Edition%29.pdf).*
-
 Abstract
 
 For more than a century, certain academic traditions have treated the Bible as unreliable until forced by evidence to reconsider. This pattern shows up in archaeology, ancient history, genetics, psychology, and even institutional ethics. Over and over, confident scholarly dismissals of scripture collapse when new discoveries appear. This essay reviews some of the clearest examples and argues that a long-standing bias—not the data—has driven many of the academy’s mistakes. As evidence accumulates, the biblical record repeatedly proves more accurate than its critics expected. Meanwhile, modern academic institutions display the very moral and intellectual decay Scripture warns about when arrogance replaces faith.

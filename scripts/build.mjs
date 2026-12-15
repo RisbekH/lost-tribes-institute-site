@@ -154,7 +154,7 @@ if (fs.existsSync(worksPath)) {
   // essay pages that offer a given PDF, so a paper can link to its readable page
   const essayForFile = new Map();
   for (const e of myEssays) for (const m of e.html.matchAll(/href="(\/papers\/[^"]+)"/g)) essayForFile.set(norm(m[1]), e);
-  const host = u => /amazon\./.test(u) ? 'Amazon' : /academia\.edu/.test(u) ? 'Academia.edu' : /scribd\.com/.test(u) ? 'Scribd' : /youtu/.test(u) ? 'YouTube' : 'Link';
+  const host = u => /losttribesinstitute\.com/.test(u) ? 'Read here' : /amazon\./.test(u) ? 'Amazon' : /academia\.edu/.test(u) ? 'Academia.edu' : /scribd\.com/.test(u) ? 'Scribd' : /youtu/.test(u) ? 'YouTube' : 'Link';
   const used = new Set();
   const shownEssays = new Set();
   const row = it => {
