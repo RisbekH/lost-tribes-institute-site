@@ -8528,5 +8528,508 @@
   "year": 1963,
   "id": "paper-hirschberg-the-problem-of-the-judaized-berbers",
   "lang": "en"
+ },
+ {
+  "author": "Charles Lyall (ed.), from the papers of Edward Stack",
+  "availability": "online",
+  "entries": [
+   "karbi"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Project Gutenberg",
+  "note": "London: David Nutt. The standard colonial ethnography of the Karbi.",
+  "publicDomain": true,
+  "title": "The Mikirs",
+  "url": "https://www.gutenberg.org/ebooks/48706",
+  "year": 1908,
+  "id": "book-charles-lyall-ed-the-mikirs",
+  "lang": "en"
+ },
+ {
+  "author": "United Mikir Research Society",
+  "availability": "none",
+  "entries": [
+   "karbi"
+  ],
+  "kind": "book",
+  "note": "Nongpoh, Meghalaya. The Karbi community's own study of its Israelite tradition. Not available online.",
+  "publicDomain": false,
+  "title": "A Disquisition of Karbi (Mikirs): A Search for the Lost Tribe",
+  "url": "",
+  "year": 2024,
+  "id": "book-united-mikir-research-society-a-disquisition-of-karbi-mikirs-a-search-for-the-lo",
+  "lang": "en"
+ },
+ {
+  "author": "Zaithanchhungi",
+  "availability": "none",
+  "entries": [
+   "bnm"
+  ],
+  "kind": "book",
+  "note": "Aizawl: Hope Lodge. Not available online.",
+  "publicDomain": false,
+  "title": "Israel-Mizo Identity",
+  "url": "",
+  "year": 2008,
+  "id": "book-zaithanchhungi-israel-mizo-identity",
+  "lang": "en"
+ },
+ {
+  "author": "Khuplam Milui Lenthang",
+  "availability": "none",
+  "entries": [
+   "bnm"
+  ],
+  "kind": "book",
+  "note": "Kuki genealogies and the Manmasi (Manasseh) tradition, from a Kuki ethnographer. Not available online.",
+  "publicDomain": false,
+  "title": "The Wonderful Genealogical Tales of Manmasi",
+  "url": "",
+  "year": null,
+  "id": "book-khuplam-milui-lenthang-the-wonderful-genealogical-tales-of-manmasi",
+  "lang": "en"
+ },
+ {
+  "author": "Avigdor Shachan",
+  "availability": "none",
+  "entries": [],
+  "kind": "book",
+  "note": "Translated from the Hebrew Towards the Sambatyon River (2003). Not available online.",
+  "publicDomain": false,
+  "title": "In the Footsteps of the Ten Lost Tribes",
+  "url": "",
+  "year": 2007,
+  "id": "book-avigdor-shachan-in-the-footsteps-of-the-ten-lost-tribes",
+  "lang": "en"
+ },
+ {
+  "author": "David Crockett Graham",
+  "availability": "online",
+  "entries": [
+   "qiang"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Smithsonian Repository",
+  "note": "Smithsonian Miscellaneous Collections 135(1). Field study that disputes Torrance's Israelite reading.",
+  "publicDomain": false,
+  "title": "The Customs and Religion of the Ch'iang",
+  "url": "https://repository.si.edu/handle/10088/22946",
+  "year": 1958,
+  "id": "book-david-crockett-graham-the-customs-and-religion-of-the-ch-iang",
+  "lang": "en"
+ },
+ {
+  "author": "John Henry Gray",
+  "availability": "online",
+  "entries": [
+   "han"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Chinese New Year customs, including blood on the doorposts.",
+  "publicDomain": true,
+  "title": "China: A History of the Laws, Manners, and Customs of the People, vol. 2",
+  "url": "https://archive.org/details/chinahistoryofla02grayuoft",
+  "year": 1878,
+  "id": "book-john-henry-gray-china-a-history-of-the-laws-manners-and-customs-of-the-people-vo",
+  "lang": "en"
+ },
+ {
+  "author": "James Legge",
+  "availability": "online",
+  "entries": [
+   "han"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Legge's case that Shangdi is the God of the Bible.",
+  "publicDomain": true,
+  "title": "The Notions of the Chinese Concerning God and Spirits",
+  "url": "https://archive.org/details/notionsofchinese00legg",
+  "year": 1852,
+  "id": "book-james-legge-the-notions-of-the-chinese-concerning-god-and-spirits",
+  "lang": "en"
+ },
+ {
+  "author": "Matteo Nicolini-Zani",
+  "availability": "none",
+  "entries": [
+   "han"
+  ],
+  "kind": "book",
+  "note": "Oxford University Press. The Church of the East in Tang China, including the Luoyang pillar. Not available online.",
+  "publicDomain": false,
+  "title": "The Luminous Way to the East",
+  "url": "",
+  "year": 2022,
+  "id": "book-matteo-nicolini-zani-the-luminous-way-to-the-east",
+  "lang": "en"
+ },
+ {
+  "author": "Pierre Perrier",
+  "availability": "none",
+  "entries": [
+   "han"
+  ],
+  "kind": "book",
+  "note": "Argues that the Kong Wang Shan reliefs show the apostle Thomas's mission in 1st-century China. Not available online.",
+  "publicDomain": false,
+  "title": "Kong Wang Shan: L'apôtre Thomas et le prince Ying",
+  "url": "",
+  "year": 2012,
+  "id": "book-pierre-perrier-kong-wang-shan-l-ap-tre-thomas-et-le-prince-ying",
+  "lang": "fr"
+ },
+ {
+  "author": "Elizabeth A. Gordon",
+  "availability": "online",
+  "entries": [
+   "japan",
+   "korea"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Tokyo: Maruzen. Early Christian and Israelite symbols in Japanese and Korean Buddhism.",
+  "publicDomain": true,
+  "title": "Symbols of \"The Way\": Far East and West",
+  "url": "https://archive.org/details/cu31924022994150",
+  "year": 1916,
+  "id": "book-elizabeth-a-gordon-symbols-of-the-way-far-east-and-west",
+  "lang": "en"
+ },
+ {
+  "author": "Henry Walter Bellew",
+  "availability": "online",
+  "entries": [
+   "pashtun"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Pashtun tribal names and the Bani Israel tradition.",
+  "publicDomain": true,
+  "title": "The Races of Afghanistan",
+  "url": "https://archive.org/details/racesofafghanist00belluoft",
+  "year": 1880,
+  "id": "book-henry-walter-bellew-the-races-of-afghanistan",
+  "lang": "en"
+ },
+ {
+  "author": "Olaf Caroe",
+  "availability": "online",
+  "entries": [
+   "pashtun"
+  ],
+  "kind": "book",
+  "linkLabel": "Borrow at Internet Archive",
+  "note": "Weighs the Pashtun claim of descent from Israel.",
+  "publicDomain": false,
+  "title": "The Pathans: 550 B.C.–A.D. 1957",
+  "url": "https://archive.org/details/pathans550bcaad190000caro",
+  "year": 1958,
+  "id": "book-olaf-caroe-the-pathans-550-b-c-a-d-1957",
+  "lang": "en"
+ },
+ {
+  "author": "F. M. Hassnain",
+  "availability": "none",
+  "entries": [
+   "kashmir"
+  ],
+  "kind": "book",
+  "note": "Srinagar: Dastgir Publications. The Kashmir tradition of Yuz Asaf. Not available online.",
+  "publicDomain": false,
+  "title": "A Search for the Historical Jesus",
+  "url": "",
+  "year": 1988,
+  "id": "book-f-m-hassnain-a-search-for-the-historical-jesus",
+  "lang": "en"
+ },
+ {
+  "author": "Walter R. Lawrence",
+  "availability": "online",
+  "entries": [
+   "kashmir"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "London: Henry Frowde. Colonial survey of Kashmir and its people.",
+  "publicDomain": true,
+  "title": "The Valley of Kashmir",
+  "url": "https://archive.org/details/valleyofkashmir00lawruoft",
+  "year": 1895,
+  "id": "book-walter-r-lawrence-the-valley-of-kashmir",
+  "lang": "en"
+ },
+ {
+  "author": "Cowley Lambert",
+  "availability": "online",
+  "entries": [
+   "kashmir"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Travel account that remarks on the Jewish look of Kashmiris.",
+  "publicDomain": true,
+  "title": "A Trip to Cashmere and Ladak",
+  "url": "https://archive.org/details/triptocashmerela00lambrich",
+  "year": 1877,
+  "id": "book-cowley-lambert-a-trip-to-cashmere-and-ladak",
+  "lang": "en"
+ },
+ {
+  "author": "William Moorcroft and George Trebeck",
+  "availability": "online",
+  "entries": [
+   "kashmir"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Edited by H. H. Wilson. London: John Murray. The link opens volume 2, which covers Kashmir.",
+  "publicDomain": true,
+  "title": "Travels in the Himalayan Provinces of Hindustan and the Panjab",
+  "url": "https://archive.org/details/travelsinhimala00trebgoog",
+  "year": 1841,
+  "id": "book-william-moorcroft-travels-in-the-himalayan-provinces-of-hindustan-and-the-panjab",
+  "lang": "en"
+ },
+ {
+  "author": "J. C. Gawler",
+  "availability": "none",
+  "entries": [
+   "bi"
+  ],
+  "kind": "book",
+  "note": "British Israel argument that the Scythians were the ten tribes. Not available online.",
+  "publicDomain": true,
+  "title": "Our Scythian Ancestors Identified with Israel",
+  "url": "",
+  "year": 1875,
+  "id": "book-j-c-gawler-our-scythian-ancestors-identified-with-israel",
+  "lang": "en"
+ },
+ {
+  "author": "Cam Rea",
+  "availability": "none",
+  "entries": [],
+  "kind": "book",
+  "note": "Not available online.",
+  "publicDomain": false,
+  "title": "March of the Scythians: From Sargon II to the Fall of Nineveh",
+  "url": "",
+  "year": 2013,
+  "id": "book-cam-rea-march-of-the-scythians-from-sargon-ii-to-the-fall-of-nineveh",
+  "lang": "en"
+ },
+ {
+  "author": "Bustenay Oded",
+  "availability": "none",
+  "entries": [
+   "assyr"
+  ],
+  "kind": "book",
+  "note": "Wiesbaden: Reichert. The Assyrian deportation system. Not available online.",
+  "publicDomain": false,
+  "title": "Mass Deportations and Deportees in the Neo-Assyrian Empire",
+  "url": "",
+  "year": 1979,
+  "id": "book-bustenay-oded-mass-deportations-and-deportees-in-the-neo-assyrian-empire",
+  "lang": "en"
+ },
+ {
+  "author": "Bob Becking",
+  "availability": "none",
+  "entries": [],
+  "kind": "book",
+  "note": "Leiden: Brill. Where the deported Israelites were settled. Not available online.",
+  "publicDomain": false,
+  "title": "The Fall of Samaria: An Historical and Archaeological Study",
+  "url": "",
+  "year": 1992,
+  "id": "book-bob-becking-the-fall-of-samaria-an-historical-and-archaeological-study",
+  "lang": "en"
+ },
+ {
+  "author": "Laurie E. Pearce and Cornelia Wunsch",
+  "availability": "none",
+  "entries": [],
+  "kind": "book",
+  "note": "CDL Press. The Al-Yahudu tablets. Not available online.",
+  "publicDomain": false,
+  "title": "Documents of Judean Exiles and West Semites in Babylonia",
+  "url": "",
+  "year": 2014,
+  "id": "book-laurie-e-pearce-documents-of-judean-exiles-and-west-semites-in-babylonia",
+  "lang": "en"
+ },
+ {
+  "author": "Askold Ivantchik",
+  "availability": "none",
+  "entries": [],
+  "kind": "book",
+  "note": "Fribourg/Göttingen. The Cimmerians in Assyrian sources. Not available online.",
+  "publicDomain": false,
+  "title": "Les Cimmériens au Proche-Orient",
+  "url": "",
+  "year": 1993,
+  "id": "book-askold-ivantchik-les-cimm-riens-au-proche-orient",
+  "lang": "fr"
+ },
+ {
+  "author": "Magema M. Fuze",
+  "availability": "online",
+  "entries": [
+   "zulu"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "The Black People and Whence They Came: the first book written in isiZulu, on Zulu origins.",
+  "publicDomain": true,
+  "title": "Abantu Abamnyama",
+  "url": "https://archive.org/details/fuze-e-m-m-abantu-abamnyama-1922",
+  "year": 1922,
+  "id": "book-magema-m-fuze-abantu-abamnyama",
+  "lang": "zu"
+ },
+ {
+  "author": "Hagar Salamon",
+  "availability": "online",
+  "entries": [
+   "beta"
+  ],
+  "kind": "book",
+  "linkLabel": "Borrow at Internet Archive",
+  "note": "University of California Press. Beta Israel as artisans accused of turning into hyenas.",
+  "publicDomain": false,
+  "title": "The Hyena People: Ethiopian Jews in Christian Ethiopia",
+  "url": "https://archive.org/details/hyenapeopleethio0000sala",
+  "year": 1999,
+  "id": "book-hagar-salamon-the-hyena-people-ethiopian-jews-in-christian-ethiopia",
+  "lang": "en"
+ },
+ {
+  "author": "Martha Warren Beckwith",
+  "availability": "online",
+  "entries": [
+   "poly"
+  ],
+  "kind": "book",
+  "linkLabel": "Borrow at Internet Archive",
+  "note": "University of Chicago Press.",
+  "publicDomain": false,
+  "title": "The Kumulipo: A Hawaiian Creation Chant",
+  "url": "https://archive.org/details/kumulipo-beckwith",
+  "year": 1951,
+  "id": "book-martha-warren-beckwith-the-kumulipo-a-hawaiian-creation-chant",
+  "lang": "en"
+ },
+ {
+  "author": "David Malo",
+  "availability": "online",
+  "entries": [
+   "poly"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Translated by N. B. Emerson. Hawaiian customs, including the Makahiki.",
+  "publicDomain": true,
+  "title": "Hawaiian Antiquities (Moolelo Hawaii)",
+  "url": "https://archive.org/details/hawaiianantiquit00malouoft",
+  "year": 1903,
+  "id": "book-david-malo-hawaiian-antiquities-moolelo-hawaii",
+  "lang": "en"
+ },
+ {
+  "author": "Hamon L'Estrange",
+  "availability": "online",
+  "entries": [
+   "native"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Early English Books Online",
+  "note": "Answered Thorowgood point by point.",
+  "publicDomain": true,
+  "title": "Americans No Jews",
+  "url": "https://quod.lib.umich.edu/e/eebo/A87878.0001.001",
+  "year": 1652,
+  "id": "book-hamon-l-estrange-americans-no-jews",
+  "lang": "en"
+ },
+ {
+  "author": "William Apess",
+  "availability": "online",
+  "entries": [
+   "native"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Pequot author; the appendix argues that Native Americans descend from the ten tribes.",
+  "publicDomain": true,
+  "title": "A Son of the Forest",
+  "url": "https://archive.org/details/sonofforestexper00apes",
+  "year": 1829,
+  "id": "book-william-apess-a-son-of-the-forest",
+  "lang": "en"
+ },
+ {
+  "author": "J. J. Benjamin (Benjamin II)",
+  "availability": "online",
+  "entries": [
+   "persia",
+   "kurds"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Jewish communities from Kurdistan to India, searching for the tribes.",
+  "publicDomain": true,
+  "title": "Eight Years in Asia and Africa, from 1846 to 1855",
+  "url": "https://archive.org/details/eightyearsinasia00benj",
+  "year": 1859,
+  "id": "book-j-j-benjamin-benjamin-ii-eight-years-in-asia-and-africa-from-1846-to-1855",
+  "lang": "en"
+ },
+ {
+  "author": "Jacob Saphir",
+  "availability": "online",
+  "entries": [],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Jews of Yemen, India and elsewhere, with traditions of the tribes.",
+  "publicDomain": true,
+  "title": "Even Sapir",
+  "url": "https://archive.org/details/evensapir01saphuoft",
+  "year": 1866,
+  "id": "book-jacob-saphir-even-sapir",
+  "lang": "he"
+ },
+ {
+  "author": "Yitzhak Ben-Zvi",
+  "availability": "online",
+  "entries": [],
+  "kind": "book",
+  "linkLabel": "Borrow at Internet Archive",
+  "note": "Remote Jewish and Israelite-claiming communities across Asia and Africa.",
+  "publicDomain": false,
+  "title": "The Exiled and the Redeemed",
+  "url": "https://archive.org/details/exiledredeemed0000benz",
+  "year": 1957,
+  "id": "book-yitzhak-ben-zvi-the-exiled-and-the-redeemed",
+  "lang": "en"
+ },
+ {
+  "author": "J. H. Allen",
+  "availability": "online",
+  "entries": [
+   "bi"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Internet Archive",
+  "note": "Classic British Israel work.",
+  "publicDomain": true,
+  "title": "Judah's Sceptre and Joseph's Birthright",
+  "url": "https://archive.org/details/judahssceptrejos00alle",
+  "year": 1902,
+  "id": "book-j-h-allen-judah-s-sceptre-and-joseph-s-birthright",
+  "lang": "en"
  }
 ]
