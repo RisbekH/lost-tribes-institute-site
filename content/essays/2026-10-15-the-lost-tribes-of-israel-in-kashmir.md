@@ -31,7 +31,7 @@ Among the neighboring Pashtun tradition, we find *Pashtunwali*, a code of conduc
 
 Linguistic parallels between Kashmiri and Hebrew provide another layer of evidence. Names of Kashmiri places and tribes echo biblical locations and Israelite tribal names. For example, villages like Mamre (also Mamre in Hebrew), Naboo Hill (*Mount Nebo*), and Pisgah (*Mount Pisgah*) bear striking resemblances to places mentioned in the Hebrew Bible (Deuteronomy 3:27; Grierson, 1919, p. 23). Tribal names such as Asheriya (*Asher*), Dand (*Dan*), Gadha (*Gad*), and Lavi (*Levi*) further suggest a historical memory of Israelite origins (Sharma, 1983, p. 67).
 
-These toponymic similarities are not unique to Kashmir but extend to surrounding areas like Afghanistan. The Pashtuns, an ethnic group in Afghanistan and Pakistan, also claim descent from the Lost Tribes, with some of their tribal names mirroring those of the Israelite tribes (e.g., *Ruben* for Reuben) (Bellew, 1864, p. 95). More importantly, Kashmiris have clan names that the Lost Tribes Institute (LTI) finds throughout Asia: *Manasi* from biblical Manasseh and Efrani from Ephraim. In nearby Kyrgyzstan, the Kyrgyz hero is Manas, son of Jakyb, resembling biblical “Manasseh son of Jacob.”
+These toponymic similarities are not unique to Kashmir but extend to surrounding areas like Afghanistan. The Pashtuns, an ethnic group in Afghanistan and Pakistan, also claim descent from the Lost Tribes, with some of their tribal names mirroring those of the Israelite tribes (e.g., *Ruben* for Reuben) (Bellew, 1880, p. 95). More importantly, Kashmiris have clan names that the Lost Tribes Institute (LTI) finds throughout Asia: *Manasi* from biblical Manasseh and Efrani from Ephraim. In nearby Kyrgyzstan, the Kyrgyz hero is Manas, son of Jakyb, resembling biblical “Manasseh son of Jacob.”
 
 While linguistic evolution and cultural contact could explain some of these parallels, the consistency and specificity of these names suggest a deeper historical connection (Elphinstone, 1815, p. 123).
 
@@ -39,7 +39,7 @@ While linguistic evolution and cultural contact could explain some of these para
 
 Archaeological evidence, while not conclusive, provides intriguing hints of Israelite influence in Kashmir. Artifacts such as the Burzahom pottery (circa 3000–1500 BCE) and Kanispur seals (circa 1000 BCE) exhibit geometric patterns and star motifs that resemble Canaanite and Israelite artistic styles (Pande, 1971, p. 34). These similarities, while not definitive proof of Israelite presence, suggest cultural exchange along ancient trade routes (Dikshit, 1985, p. 56). The Burzahom site, located in the Kashmir Valley, also shows evidence of early agricultural practices, which align with the pastoral and agrarian lifestyle described in the Rigveda and attributed to the Indo-Aryans, who may have interacted with or spawned from migrating Israelite groups (Sharma, 2000, p. 78).
 
-Historical accounts from travelers and scholars further bolster this theory. The 11th-century Persian scholar Al-Biruni noted that Kashmiris were selective about allowing foreigners, particularly favoring Jews, into their land, hinting at a historical Jewish presence (Al-Biruni, 1030/1910, p. 206). In the 17th century, French physician François Bernier, who traveled to the Mughal Empire, observed that Kashmiri villagers near the Pir Panjal Mountains bore a striking resemblance to Jews in their "countenances and manners" (Bernier, 1671/1916, p. 431). Similarly, British explorer Sir Francis Younghusband, in the early 20th century, remarked on the "Jewish cast of face" among Kashmiris, as did Henry Wilson and Cowley Lambert in their respective travelogues (Younghusband, 1909, p. 145; Wilson, 1847, p. 89; Lambert, 1877, p. 67). These observations, while subjective, reflect a consistent perception of Semitic features among Kashmiris, supporting the idea of an ancient Israelite migration.
+Historical accounts from travelers and scholars further bolster this theory. The 11th-century Persian scholar Al-Biruni noted that Kashmiris were selective about allowing foreigners, particularly favoring Jews, into their land, hinting at a historical Jewish presence (Al-Biruni, 1030/1910, p. 206). In the 17th century, French physician François Bernier, who traveled to the Mughal Empire, observed that Kashmiri villagers near the Pir Panjal Mountains bore a striking resemblance to Jews in their "countenances and manners" (Bernier, 1671/1916, p. 431). Similarly, British explorer Sir Francis Younghusband, in the early 20th century, remarked on the "Jewish cast of face" among Kashmiris, as did William Moorcroft and Cowley Lambert in their respective travelogues (Younghusband, 1909, p. 145; Moorcroft and Trebeck, 1841, p. 89; Lambert, 1877, p. 67). These observations, while subjective, reflect a consistent perception of Semitic features among Kashmiris, supporting the idea of an ancient Israelite migration.
 
 ### Genetic Evidence and Its Limitations
 
@@ -69,7 +69,7 @@ Al-Biruni, Abu Rayhan. (1030/1910). *Alberuni’s India: An Account of the Relig
 
 Bamzai, P. N. K. (1962). *A History of Kashmir: Political, Social, Cultural*. New Delhi: Metropolitan Book Co.
 
-Bellew, Henry Walter. (1864). *The Races of Afghanistan*. Calcutta: Thacker, Spink & Co.
+Bellew, Henry Walter. (1880). *The Races of Afghanistan*. Calcutta: Thacker, Spink & Co. Link (Available on Internet Archive): <https://archive.org/details/racesofafghanist00belluoft>
 
 Benfey, Theodor. (1866). *A Sanskrit-English Dictionary*. London: Longmans, Green, and Co.
 
@@ -136,6 +136,6 @@ Vogelsang, Willem. (1992). *The Rise and Organisation of the Achaemenid Empire: 
 
 Wani, Muhammad Ashraf. (2004). *Islam in Kashmir: Fourteenth to Sixteenth Century*. Srinagar: Oriental Publishing House.
 
-Wilson, Henry. (1847). *Travels in the Himalayan Provinces of Hindustan and the Panjab*. London: W.H. Allen & Co. Link (Available on Internet Archive, as of May 11, 2025).
+Moorcroft, William, and George Trebeck. (1841). *Travels in the Himalayan Provinces of Hindustan and the Panjab*. Edited by Horace Hayman Wilson. London: John Murray. Link (Available on Internet Archive, as of May 11, 2025).
 
 Younghusband, Francis. (1909). *Kashmir*. London: Adam and Charles Black.
