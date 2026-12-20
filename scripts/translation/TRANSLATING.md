@@ -14,13 +14,14 @@ So the run must check its own work carefully before it publishes.
 ## Steps for each run
 
 1. `git pull` the repository. Read `queue.json`.
-2. For each language in `pending_publish`: set `draft: false` and today's date in that file (rename the file so its date prefix is today), update `done`, remove it from `pending_publish`.
-3. For each language (ky, ru, es) with no item published today: take the first source in `sources` not in that language's `done`. Translate it (rules below). File name: `YYYY-MM-DD-<short Latin transliteration of the translated title>.md`, today's date, `date:` today, `draft: false`, `lang:` set, `author:` as in the source (Kyrgyz/Russian render "Richard Hewitt (Risbek)" as «Ричард Хьюитт (Рисбек)»; Spanish keeps "Richard Hewitt (Risbek)").
-4. Check every translation (checklist below). Fix anything that fails.
-5. `npm ci` (first time) and `npm run build`. It must finish and print the essay counts for ky, ru and es.
-6. Update `queue.json`, commit with a clear message, `git pull --rebase`, then push to `main`. Netlify publishes from `main`.
-7. After about two minutes, fetch the new pages on https://losttribesinstitute.com/<lang>/essays/<slug> to confirm they are live.
-8. Report: titles and links of what went live, anything uncertain, and any rule you could not meet.
+2. Add any English essay in `content/essays` (no `lang`, or `lang: en`) that is missing from `sources` to the end of `sources`, newest first.
+3. For each language in `pending_publish`: set `draft: false` and today's date in that file (rename the file so its date prefix is today), update `done`, remove it from `pending_publish`.
+4. For each language (ky, ru, es) with no item published today: take the first source in `sources` not in that language's `done`. Translate it (rules below). File name: `YYYY-MM-DD-<short Latin transliteration of the translated title>.md`, today's date, `date:` today, `draft: false`, `lang:` set, `author:` as in the source (Kyrgyz/Russian render "Richard Hewitt (Risbek)" as «Ричард Хьюитт (Рисбек)»; Spanish keeps "Richard Hewitt (Risbek)").
+5. Check every translation (checklist below). Fix anything that fails.
+6. `npm ci` (first time) and `npm run build`. It must finish and print the essay counts for ky, ru and es.
+7. Update `queue.json`, commit with a clear message, `git pull --rebase`, then push to `main`. Netlify publishes from `main`.
+8. After about two minutes, fetch the new pages on https://losttribesinstitute.com/<lang>/essays/<slug> to confirm they are live.
+9. Report: titles and links of what went live, anything uncertain, and any rule you could not meet.
 
 ## Rules for all three languages
 
