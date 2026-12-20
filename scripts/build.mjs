@@ -42,9 +42,12 @@ for (const file of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
   const slug = fileSlug.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/['’‘`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   if (slug !== fileSlug) redirects.push(`/essays/${encodeURI(fileSlug)}  /essays/${slug}  301`, `/essays/${encodeURI(fileSlug)}.html  /essays/${slug}  301`);
-  essays.push({ slug, title: String(data.title), date, author: data.author || 'Richard Hewitt (Risbek)', summary: data.summary || '', layout: data.layout || '', html: marked.parse(body) });
+  essays.push({ slug, title: String(data.title), date, author: data.author || 'Richard Hewitt (Risbek)', summary: data.summary || '', layout: data.layout || '', lang: data.lang || 'en', html: marked.parse(body) });
 }
 essays.sort((a, b) => b.date - a.date || a.title.localeCompare(b.title));
+// Kyrgyz essays (lang: ky) get their own pages under /ky/essays/ and stay out of the English list, RSS and works page
+const kyEssays = essays.filter(e => e.lang === 'ky');
+for (let i = essays.length - 1; i >= 0; i--) if (essays[i].lang === 'ky') essays.splice(i, 1);
 
 // 3. Page shell taken from library.html so header and footer always match the rest of the site
 const lib = fs.readFileSync(path.join(ROOT, 'library.html'), 'utf8');
@@ -231,6 +234,54 @@ const smPath = path.join(OUT, 'sitemap.xml');
 const extra = [`  <url><loc>${SITE}/risbek</loc></url>`, `  <url><loc>${SITE}/subscribe</loc></url>`, `  <url><loc>${SITE}/essays</loc>${essays[0] ? `<lastmod>${iso(essays[0].date)}</lastmod>` : ''}</url>`,
   ...essays.map(e => `  <url><loc>${SITE}/essays/${e.slug}</loc><lastmod>${iso(e.date)}</lastmod></url>`)].join('\n');
 fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `${extra}\n</urlset>`));
+
+// 6b. Kyrgyz essays: /ky/essays list (Kyrgyz first, then the English essays) and one page per Kyrgyz essay
+{
+  const kySrc = fs.readFileSync(path.join(ROOT, 'ky', 'index.html'), 'utf8');
+  const kyAbs = s => s.replace(/(href|src)="\.\.\/([^"]*)"/g, '$1="/$2"')
+    .replace(/(href|src)="(?!https?:|mailto:|#|\/)([^"]+)"/g, '$1="/ky/$2"');
+  const kyTop = kyAbs(kySrc.match(/<div class="topbar">[\s\S]*?<\/nav><\/div><\/div>/)[0])
+    .replace(' aria-current="page"', '')
+    .replace('<a href="/ky/essays.html">', '<a href="/ky/essays.html" aria-current="page">');
+  const kyFoot = kyAbs(kySrc.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0]);
+  const MONTHS = ['январы', 'февралы', 'марты', 'апрели', 'майы', 'июну', 'июлу', 'августу', 'сентябры', 'октябры', 'ноябры', 'декабры'];
+  const kyFmt = d => `${d.getUTCFullYear()}-жылдын ${d.getUTCDate()}-${MONTHS[d.getUTCMonth()]}`;
+  const kyPage = o => page(o)
+    .replace('<html lang="en">', '<html lang="ky">')
+    .replace('<meta property="og:type"', '<meta property="og:locale" content="ky_KG"><meta property="og:type"')
+    .replace('>Skip to content</a>', '>Мазмунга өтүү</a>')
+    .replace(topbar, kyTop)
+    .replace(footer, kyFoot);
+  const kyShare = e => {
+    const url = `${SITE}/ky/essays/${e.slug}`, u = encodeURIComponent(url), t = encodeURIComponent(e.title);
+    const links = [['WhatsApp', `https://wa.me/?text=${t}%20${u}`], ['Telegram', `https://t.me/share/url?url=${u}&text=${t}`], ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', `https://x.com/intent/post?text=${t}&url=${u}`], ['Почта', `mailto:?subject=${t}&body=${u}`]];
+    return `<div class="share" aria-label="Бул макаланы бөлүшүү"><span class="share-h">Бөлүшүү</span>${links.map(([n, h]) => `<a href="${h}"${n === 'Почта' ? '' : ' target="_blank" rel="noopener"'}>${n}</a>`).join('')}<button type="button" class="share-copy" data-url="${url}">Шилтемени көчүрүү</button></div>`;
+  };
+  const item = (e, i, href, date, note) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${date}</time><div><h2><a href="${href}">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}${note}</div></div></li>`;
+  const kyList = kyEssays.length ? `<h2 class="es-group">Кыргыз тилиндеги макалалар</h2><ol class="es-list" reversed>${kyEssays.map((e, i) => item(e, i, `/ky/essays/${e.slug}.html`, kyFmt(e.date), '')).join('')}</ol>` : '';
+  const enList = `<h2 class="es-group">Англис тилиндеги макалалар</h2><ol class="es-list" reversed>${essays.map((e, i) => item(e, -1, `/essays/${e.slug}.html`, kyFmt(e.date), ' · англисче')).join('')}</ol>`;
+  fs.mkdirSync(path.join(OUT, 'ky', 'essays'), { recursive: true });
+  fs.writeFileSync(path.join(OUT, 'ky', 'essays.html'), kyPage({
+    title: 'Макалалар — Lost Tribes Institute (Жоголгон уруулар институту)',
+    desc: 'Lost Tribes Institute’тун кыргыз жана англис тилиндеги макалалары: Ысрайылдан тарагабыз деген элдер тууралуу изилдөөлөр.',
+    url: '/ky/essays',
+    body: `<p class="eyebrow">Макалалар</p><h1>Макалалар</h1><p class="lead">Институттун изилдөөлөрүнөн кыска макалалар. Адегенде кыргыз тилиндеги макалалар, андан кийин англис тилиндегилер берилет.</p>${kyList}${enList}`,
+  }).replace('</style>', '.es-group{font-size:1.25rem;margin:40px 0 0}</style>'));
+  kyEssays.forEach((e, i) => {
+    const newer = kyEssays[i - 1], older = kyEssays[i + 1];
+    const pager = `<nav class="pager" aria-label="Башка макалалар"><span>${older ? `← <a href="/ky/essays/${older.slug}.html">${esc(older.title)}</a>` : ''}</span><span>${newer ? `<a href="/ky/essays/${newer.slug}.html">${esc(newer.title)}</a> →` : '<a href="/ky/essays.html">Бардык макалалар</a>'}</span></nav>`;
+    fs.writeFileSync(path.join(OUT, 'ky', 'essays', `${e.slug}.html`), kyPage({
+      title: `${e.title} — Lost Tribes Institute (Жоголгон уруулар институту)`,
+      desc: e.summary || e.title,
+      url: `/ky/essays/${e.slug}`,
+      type: 'article',
+      body: `<article class="essay"><p class="eyebrow"><a href="/ky/essays.html" style="text-decoration:none">Макалалар</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${kyFmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${e.html}</div>${kyShare(e)}${pager}</article>`,
+    }).replace(/'Link copied'/g, "'Шилтеме көчүрүлдү'").replace(/'Copy link'/g, "'Шилтемени көчүрүү'").replace("'Copy this link:'", "'Бул шилтемени көчүрүңүз:'"));
+  });
+  const sm = path.join(OUT, 'sitemap.xml');
+  if (fs.existsSync(sm)) fs.writeFileSync(sm, fs.readFileSync(sm, 'utf8').replace('</urlset>', [`  <url><loc>${SITE}/ky/essays</loc></url>`, ...kyEssays.map(e => `  <url><loc>${SITE}/ky/essays/${e.slug}</loc><lastmod>${iso(e.date)}</lastmod></url>`)].join('\n') + '\n</urlset>'));
+  console.log(`Built ${kyEssays.length} Kyrgyz essay(s) into dist/ky/`);
+}
 
 // 7. Email sign-up band above the footer on every page (one Netlify form, "subscribe", shared with /subscribe).
 //    assets/subscribe.js also sends each sign-up to the Kit mailing list, tagged by topic.

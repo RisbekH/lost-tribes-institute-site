@@ -1,7 +1,7 @@
 import re, sys
 
 SITE = 'https://losttribesinstitute.com'
-KY_PAGES = {'index.html', 'contact.html', 'symposiums.html'}
+KY_PAGES = {'index.html', 'contact.html', 'symposiums.html', 'thanks.html', 'essays.html', 'books.html'}
 
 # Header and footer text, shared by every Kyrgyz page
 SHELL = [
