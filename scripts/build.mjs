@@ -243,6 +243,8 @@ const addBand = d => {
     if (!name.endsWith('.html') || (d === OUT && NO_BAND.has(name))) continue;
     const html = fs.readFileSync(f, 'utf8');
     if (!html.includes('<footer class="foot">') || html.includes('class="sub-band"')) continue;
+    // The email list is English-only for now, so the Kyrgyz pages carry no sign-up band.
+    if (path.relative(OUT, f).replace(/\\/g, '/').startsWith('ky/')) continue;
     const rel = '/' + path.relative(OUT, f).replace(/\\/g, '/').replace(/\.html$/, '').replace(/^index$/, '');
     fs.writeFileSync(f, html.replace('<footer class="foot">', band(rel) + '<footer class="foot">').replace('</body>', '<script src="/assets/subscribe.js" defer></script>\n</body>'));
   }
