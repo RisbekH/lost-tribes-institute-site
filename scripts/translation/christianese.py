@@ -21,6 +21,12 @@ WORDS = {
            'nacer de nuevo', 'nacido de nuevo', 'testific', 'testimonio', 'amén', 'aleluya', 'bautism', 'bautiz',
            'comunión', 'hermanos en', 'palabra de dios', 'cordero de dios', 'SEÑOR', 'convers', 'convertir'],
 }
+# Ordinary words that share a stem with a church word; removed before the scan
+ALLOW = {
+    'ky': [],
+    'ru': [r'библиотек\w*'],                       # library
+    'es': [r'Ministerio de Cultura', r'\b[Bb]iblical\b'],  # a government ministry; the English word in English book titles
+}
 CASE_SENSITIVE = {'ГОСПОДЬ', 'SEÑOR', 'Иисус', 'Господь'}
 
 
@@ -45,6 +51,8 @@ def check(path):
     if lang not in WORDS:
         return 0
     text = strip_markup(raw)
+    for a in ALLOW.get(lang, []):
+        text = re.sub(a, ' ', text, flags=re.I)
     hits = 0
     for w in WORDS[lang]:
         flags = 0 if w in CASE_SENSITIVE else re.I

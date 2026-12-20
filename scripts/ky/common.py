@@ -1,4 +1,6 @@
-import re, sys
+import re, sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'i18n'))
+import langmenu
 
 SITE = 'https://losttribesinstitute.com'
 KY_PAGES = {'index.html', 'contact.html', 'symposiums.html', 'thanks.html', 'essays.html', 'books.html'}
@@ -70,13 +72,9 @@ def head(html, path_en, path_ky, title, desc):
     html = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{desc}">', html, count=1)
     html = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE}{path_ky}">', html, count=1)
     html = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{SITE}{path_ky}">', html, count=1)
-    alt = (f'<link rel="alternate" hreflang="en" href="{SITE}{path_en}">'
-           f'<link rel="alternate" hreflang="ky" href="{SITE}{path_ky}">'
-           f'<link rel="alternate" hreflang="x-default" href="{SITE}{path_en}">')
-    html = html.replace(f'<link rel="canonical" href="{SITE}{path_ky}">', f'<link rel="canonical" href="{SITE}{path_ky}">' + alt, 1)
     html = html.replace('<meta property="og:type"', '<meta property="og:locale" content="ky_KG"><meta property="og:type"', 1)
-    # Language switch back to English
-    html = html.replace('</nav></div></div>', f'<a class="lang" href="{path_en}" lang="en" hreflang="en">English</a></nav></div></div>', 1)
+    key = {'/': 'index', '/contact': 'contact', '/symposiums': 'symposiums', '/thanks': 'thanks', '/books': 'books'}.get(path_en)
+    html = langmenu.apply(html, 'ky', key)
     return html
 
 
