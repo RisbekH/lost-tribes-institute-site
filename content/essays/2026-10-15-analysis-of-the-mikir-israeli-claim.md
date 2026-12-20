@@ -94,7 +94,7 @@ The Symposium’s most dynamic presentation was Jendro Klein’s well-documented
 
 ## Monoliths
 
-Mikir, like ancient Israelites and Kyrgyz, have monoliths throughout the land which can be as simple as an erected stone like the one Jacob erected when given a promise from God (Genesis 28) or with text like the Kurkh Monoliths in Northern Israel.
+Mikir, like ancient Israelites and Kyrgyz, have monoliths throughout the land which can be as simple as an erected stone like the one Jacob erected when given a promise from God (Genesis 28) or with text like the Kurkh Monoliths, Assyrian inscriptions found in what is now southeastern Turkey.
 
 ## Cultural Narratives
 
