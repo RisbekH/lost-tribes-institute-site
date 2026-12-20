@@ -12,7 +12,7 @@ Most readers see Israel's exile in 2 Kings 17 as a punishment and nothing more. 
 
 Think of yogurt. You do not need a gallon of culture to change a gallon of milk. A spoonful does the job. Leave it in the milk overnight, and by morning the whole batch has been changed from the inside. It is still the same gallon of milk, and yet it is totally different.
 
-That is how we at the Lost Tribes Institute read the scattering of Israel. We don't say every Kyrgyz, every Japanese, every Karbi is a descendant of Jacob, but that a seed of Israel, carried into a nation, shaped that nation from within. Its stories, its laws and traditions, its customs and the national memory of one God. Scripture emphasizes this.
+That is how we at the Lost Tribes Institute read the scattering of Israel. We don't say every Kyrgyz, every Japanese, every Karbi is a descendant of Jacob, though according to MIT modeling that is mathematically and genealogically possible, but we say that a seed of Israel, carried into a nation, shaped that nation from within. Its stories, its laws and traditions, its customs and the national memory of one God. Scripture emphasizes this.
 
 ## Sown on purpose
 
