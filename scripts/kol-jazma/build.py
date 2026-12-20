@@ -146,7 +146,7 @@ def nice(title):
 
 TOPBAR = ('<a class="skip" href="#main">Skip to content</a><div class="topbar"><div class="in"><a class="brand" href="/index.html">'
           '<img src="/images/brand/lti-mark-64.png" alt="" width="34" height="34"><b>Lost Tribes Institute</b><span>Est. 2024</span></a>'
-          '<nav class="nav" aria-label="Main"><a href="/index.html">Home</a><a href="/map.html">Map</a><a href="/library.html" aria-current="page">Library</a>'
+          '<nav class="nav" aria-label="Main"><a href="/index.html">Home</a><a href="/about.html">About</a><a href="/map.html">Map</a><a href="/library.html" aria-current="page">Library</a>'
           '<a href="/essays.html">Essays</a><a href="/symposiums.html">Symposiums</a><a href="/books.html">Books</a><a href="/videos.html">Videos</a>'
           '<a href="/contact.html">Contact</a></nav></div></div>')
 
