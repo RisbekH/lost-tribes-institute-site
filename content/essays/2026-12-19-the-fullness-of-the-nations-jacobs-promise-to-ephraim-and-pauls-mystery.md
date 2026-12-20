@@ -10,7 +10,7 @@ Jacob's eyes were dim with age, and he could not see (Genesis 48:10). Joseph sti
 
 "The fullness of the nations." In the Hebrew Masoretic Text it is *melo ha-goyim*, literally "the fullness of the nations," or what fills the nations up. The phrase appears only once - only here in the whole Hebrew Scripture.
 
-The Greek translators of the Septuagint smoothed the odd phrase out. They wrote *plēthos ethnōn*, "a multitude of nations": "and his seed will become a multitude of nations" ([Genesis 48:19, Septuagint](https://www.sefaria.org/Genesis.48.19)). That is the same wording they used for God's promise to Abraham, "a father of a multitude of nations" (Genesis 17:4). The Septuagint made Ephraim's unusual blessing sound like Abraham's familiar one.
+The Greek translators of the Septuagint smoothed the odd phrase out. They wrote *plēthos ethnōn*, "a multitude of nations": "and his seed will become a multitude of nations" ([Genesis 48:19, Septuagint](https://www.blueletterbible.org/lxx/gen/48/19/)). That is the same wording they used for God's promise to Abraham, "a father of a multitude of nations" (Genesis 17:4). The Septuagint made Ephraim's unusual blessing sound like Abraham's familiar one.
 
 Now listen to Paul: "A hardening in part has come upon Israel, until the fullness of the nations comes in, and in this way all Israel will be saved" (Romans 11:25–26). His Greek is *to plērōma tōn ethnōn*, "the fullness of the nations." Paul does not borrow the Septuagint's "multitude." He goes back to the Hebrew "fullness" and puts it into Greek as "fullness."
 
