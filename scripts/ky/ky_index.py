@@ -73,7 +73,7 @@ P = [
     ('<small>Parts 1 and 2 · 2024</small>', '<small>1- жана 2-бөлүк · 2024</small>'),
     # Map register
     ('<h2>Nations and peoples who say they come from ancient Israel</h2><a href="map.html">Open the map →</a>',
-     '<h2>Байыркы Ысрайылдан тарагабыз деген элдер жана улуттар</h2><a href="map.html">Картаны ачуу →</a>'),
+     '<h2>Дүйнөдөгү этностор жана жоголгон 10 уруунун тиешеси</h2><a href="map.html">Картаны ачуу →</a>'),
     ('Communities, synagogues, churches, researchers, writers, university departments and YouTube channels around the world argue that a particular people descends from the ancient tribes of Israel. The register collects those claims, from rabbinic recognitions and old travel accounts to self-published books and online video, and puts each one on the map with the reasons given and the people who give them.',
      'Дүйнө жүзүндөгү жамааттар, синагогалар, изилдөөчүлөр, жазуучулар, университеттердин кафедралары жана YouTube каналдары тигил же бул эл байыркы Ысрайыл урууларынан тараган деп далилдешет. Бул тизме ошол дооматтарды — раввиндердин тааныганынан жана эски саякатчылардын жазмаларынан тартып, авторлор өздөрү чыгарган китептерге жана интернеттеги видеолорго чейин — чогултуп, ар бирин келтирилген далилдери жана аны айткан адамдары менен кошо картага түшүрөт.'),
     ('#e-kyrgyz">Kyrgyz</a>', '#e-kyrgyz">Кыргыздар</a>'),

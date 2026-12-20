@@ -6,7 +6,7 @@ src = load('symposiums.html')
 
 P = [
     ('<p class="eyebrow">Symposiums</p><h1>Symposiums and round tables</h1>',
-     '<p class="eyebrow">Симпозиумдар</p><h1>Симпозиумдар жана тегерек столдор</h1>'),
+     '<p class="eyebrow">Симпозиумдар</p><h1>Симпозиумдар жана талкуулар</h1>'),
     ('<p class="lead">Since 2006 the Institute’s researchers and their partners have brought together scholars, community leaders and the peoples themselves to present their traditions and the evidence for an Israelite origin. Most are published as books.</p>',
      '<p class="lead">2006-жылдан бери Институттун изилдөөчүлөрү жана алардын өнөктөштөрү окумуштууларды, жамааттардын жетекчилерин жана элдердин өздөрүн чогултуп, алардын салттарын жана теги Ысрайылдан экенинин далилдерин сунуштап келишет. Баяндамалардын көбү китеп болуп басылып чыккан.</p>'),
     # Dates and places
