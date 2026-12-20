@@ -236,7 +236,7 @@ const extra = [`  <url><loc>${SITE}/risbek</loc></url>`, `  <url><loc>${SITE}/su
 fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `${extra}\n</urlset>`));
 
 // 6b. Translated essays: /<lang>/essays list (that language first, then the English essays) and one page per essay.
-//     Kyrgyz takes its menu and footer from ky/index.html; Russian and Spanish translate the English ones word by word.
+//     Each language takes its menu and footer from its own home page.
 {
   const L = {
     ky: {
@@ -281,19 +281,22 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
   const item = (e, i, href, date, note) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${date}</time><div><h2><a href="${href}">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}${note}</div></div></li>`;
   for (const [lang, t] of Object.entries(L)) {
     const list = transEssays.filter(e => e.lang === lang);
-    // Russian and Spanish appear only once they have an essay; Kyrgyz always has its list page
-    if (!list.length && lang !== 'ky') continue;
+    // Every language takes its menu and footer from its own home page (<lang>/index.html)
+    const home = path.join(ROOT, lang, 'index.html');
     let top, foot;
-    if (lang === 'ky') {
-      const src = fs.readFileSync(path.join(ROOT, 'ky', 'index.html'), 'utf8');
-      top = relAbs(src.match(/<div class="topbar">[\s\S]*?<\/nav><\/div><\/div>/)[0], 'ky');
-      foot = relAbs(src.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0], 'ky');
-    } else {
-      top = topbar.replace(/<a class="lang"[^>]*>[^<]*<\/a>/, '').replace(/ aria-current="page"/g, ''); foot = footer;
+    if (fs.existsSync(home)) {
+      const src = fs.readFileSync(home, 'utf8');
+      top = relAbs(src.match(/<div class="topbar">[\s\S]*?<\/nav><\/div><\/div>/)[0], lang);
+      foot = relAbs(src.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0], lang);
+      // Language links point to the essays list in each language
+      top = top.replace(/<a class="lang" href="(\/(?:ky\/|ru\/|es\/)?)"/g, '<a class="lang" href="$1essays.html"');
+    } else if (t.nav && list.length) {
+      // Fallback while a language has no home page yet: translate the English menu word by word
+      top = topbar.replace(/<a class="lang"[^>]*>[^<]*<\/a>/g, '').replace(/ aria-current="page"/g, ''); foot = footer;
       for (const [a, b] of t.nav) { top = top.split(a).join(b); foot = foot.split(a).join(b); }
       top = top.replace('<a href="/essays.html">', `<a href="/${lang}/essays.html">`).replace('</nav></div></div>', `<a class="lang" href="/essays.html" lang="en" hreflang="en">${t.english}</a></nav></div></div>`);
       foot = foot.replace('<a href="/essays.html">', `<a href="/${lang}/essays.html">`);
-    }
+    } else continue;
     top = top.replace(' aria-current="page"', '').replace(`<a href="/${lang}/essays.html">`, `<a href="/${lang}/essays.html" aria-current="page">`);
     const fmt = d => t.fmt(d, t.months);
     const lp = o => page(o)

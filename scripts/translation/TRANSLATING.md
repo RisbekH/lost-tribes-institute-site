@@ -87,3 +87,6 @@ So the run must check its own work carefully before it publishes.
 5. The closing no-conversion paragraph is present; any link to Jesus is natural and simply said, never forced; the link to the English original is present.
 6. Front matter valid (`title`, `date`, `author`, `lang`, `summary`, `draft: false`); the build passes.
 7. Render the page locally (or read the built HTML) and look at it once.
+
+## Main pages in other languages
+The home, contact, symposiums, thanks and books pages exist in Kyrgyz (`ky/`, made by `scripts/ky/*.py`) and in Russian and Spanish (`ru/`, `es/`, made by `python3 scripts/i18n/build_ru_es.py`, text in `scripts/i18n/ru_es_text.py`). The language menu on every page comes from `scripts/i18n/langmenu.py`. These daily runs do not rebuild those pages; they only add essays.
