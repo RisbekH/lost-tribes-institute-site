@@ -42,7 +42,7 @@ P = [
      '<b>Эки таяк бир болот</b><span>Жезекиел 37 жана Ысрайыл менен Жүйүттүн убада кылынган кайра биригиши.</span>'),
     ('<b>Scattered on Purpose</b><span>Why the Bible says Israel was sown among the nations, and what it says happens next.</span>',
      '<b>Атайын чачылган</b><span>Бичик Жазмасы эмне үчүн Ысрайыл элдердин арасына себилген дейт, андан кийин эмне болот дейт.</span>'),
-    ('<b>The Messiah of Many Names</b><span>Yeshua, Isa, Kydyr: how Jesus is honored across faiths and cultures.</span>',
+    ('<b>The Messiah of Many Names</b><span>Yeshua, Isa, and the figure Kydyr: how Jesus is honored across faiths and cultures.</span>',
      '<b>Көп ысымдуу Машайак</b><span>Йешуа, Иса, Кыдыр: Ыйса ар кандай ишенимдерде жана маданияттарда кантип урматталат.</span>'),
     ('<b>The Breath of God in Sufi Poetry</b><span>Rumi, Attar and centuries of Sufi devotion to Isa Masih.</span>',
      '<b>Суфий ырларындагы Кудайдын деми</b><span>Руми, Аттар жана суфийлердин кылымдар бою Иса Масихке болгон сүйүүсү.</span>'),

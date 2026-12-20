@@ -243,7 +243,7 @@ CONTACT = [
     ('<b>Scattered on Purpose</b><span>Why the Bible says Israel was sown among the nations, and what it says happens next.</span>',
      '<b>Рассеяны не случайно</b><span>Почему Писание говорит, что Израиль был посеян среди народов, и что, по его словам, будет дальше.</span>',
      '<b>Dispersados a propósito</b><span>Por qué las Escrituras dicen que Israel fue sembrado entre las naciones y qué dicen que viene después.</span>'),
-    ('<b>The Messiah of Many Names</b><span>Yeshua, Isa, Kydyr: how Jesus is honored across faiths and cultures.</span>',
+    ('<b>The Messiah of Many Names</b><span>Yeshua, Isa, and the figure Kydyr: how Jesus is honored across faiths and cultures.</span>',
      '<b>Мессия многих имён</b><span>Йешуа, Иса, Кыдыр: как Иисуса почитают в разных верах и культурах.</span>',
      '<b>El Mesías de muchos nombres</b><span>Yeshúa, Isa, Kydyr: cómo se honra a Jesús en distintas creencias y culturas.</span>'),
     ('<b>The Breath of God in Sufi Poetry</b><span>Rumi, Attar and centuries of Sufi devotion to Isa Masih.</span>',
