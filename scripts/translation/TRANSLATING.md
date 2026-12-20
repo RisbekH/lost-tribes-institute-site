@@ -26,9 +26,9 @@ So the run must check its own work carefully before it publishes.
 
 - Translate the whole essay faithfully: same sections, same claims, same sources and links. Do not add facts. Where the source quotes someone in English (Adair, scholars), translate the quotation and keep it in quotation marks.
 - Plain, modern, everyday language. No church vocabulary in the site's own voice, no archaic religious wording. Avoid the "AI" style: no staged one-line sentences, no "not X but Y" flourishes, no punchy mirrored closing lines.
-- The site is not a Christian site. It serves Jesus-centered communities of all faiths. Church words appear only inside quotations of other people.
+- The site is not a Christian site. It serves Jesus-centered communities of all faiths. **No Christianese in any form, in any language**: no church words, no church jargon (saved, born again, ministry, fellowship, witness, gospel, church, Christian, Christ, Bible study, pastor, amen, hallelujah, LORD in capitals, and their equivalents in Kyrgyz, Russian and Spanish), no pious tone. They appear only inside quotations of other people or in English titles. Run `python3 scripts/translation/christianese.py <new files>` and reword every hit in the site's own voice; the word lists in that script are a minimum, not the whole rule.
 - The Institute does not believe in conversion. Every translated essay ends with a short paragraph saying that although these customs point to Jesus, the Institute does not ask anyone to leave their faith and convert; God made each people with its own language, customs and character, and each people can live out the teachings of Jesus within its own culture. (If the essay already says this, do not repeat it.)
-- Signature link to Jesus: if the source essay has no New Testament verse tying its customs to Jesus, add one short paragraph that does, quoting one Hebrew Bible verse and one New Testament verse that support the link. Say in the run report that you added it.
+- Link to Jesus: keep it where the source essay has one. If it has none, add a short paragraph only when a clear connection between the customs discussed and Jesus can be found and said simply, quoting one Hebrew Bible verse and one New Testament verse that support it. **Never force a connection.** If none comes naturally, add nothing, and say so in the run report.
 - The Ten Tribes are not Jews, Judaism or the modern state of Israel. Use Jew/Jewish/Judah only for the southern kingdom and its descendants.
 - Seed language (Israel sown among the nations), never "mass descent".
 - Never name Wu Damin; write "our Chinese colleague" in the target language.
@@ -77,8 +77,8 @@ So the run must check its own work carefully before it publishes.
 
 1. Nothing left untranslated except names and English titles; no paragraph or section dropped (compare headings and paragraph count with the source).
 2. Every verse reference checked: Kyrgyz quotes match `verse.py` output exactly and every `/бичик/` link anchor exists; Russian and Spanish verses are fresh translations whose meaning matches the Hebrew/Greek.
-3. Scan for avoided words in that language's list; scan Kyrgyz for Kazakh letters.
+3. Run `python3 scripts/translation/christianese.py` on the new files and reword every hit that is in the site's own voice; read the text once more for church jargon the script cannot catch. Scan Kyrgyz for Kazakh letters.
 4. Dates, numbers, names and sources match the source essay.
-5. The closing no-conversion paragraph and the link to Jesus are present; the link to the English original is present.
+5. The closing no-conversion paragraph is present; any link to Jesus is natural and simply said, never forced; the link to the English original is present.
 6. Front matter valid (`title`, `date`, `author`, `lang`, `summary`, `draft: false`); the build passes.
 7. Render the page locally (or read the built HTML) and look at it once.
