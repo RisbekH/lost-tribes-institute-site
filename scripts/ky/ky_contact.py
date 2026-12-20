@@ -126,7 +126,7 @@ P = [
     ('<h3>Richard Hewitt (Risbek)</h3><p>Books, Kindle editions and audiobooks.</p>', '<h3>Ричард Хьюитт (Рисбек)</h3><p>Китептер, Kindle басылмалары жана аудиокитептер.</p>'),
     ('<h3>Margot Crossing</h3><p>Papers and transcriptions.</p>', '<h3>Марго Кроссинг</h3><p>Илимий макалалар жана көчүрмөлөр.</p>'),
     ('<h3>Richard Hewitt (Risbek)</h3><p>Papers and symposium presentations.</p>', '<h3>Ричард Хьюитт (Рисбек)</h3><p>Илимий макалалар жана симпозиумдагы баяндамалар.</p>'),
-    ('<h2>About the Institute</h2>', '<h2>Институт тууралуу</h2>'),
+    ('<h2>About the Institute</h2>', '<h2>Lost Tribes Institute (Жоголгон уруулар институту) тууралуу</h2>'),
     ('Lost Tribes Institute Corp. is a California nonprofit corporation founded on June 24, 2024.</p></section>',
      'Lost Tribes Institute Corp. — 2024-жылдын 24-июнунда негизделген Калифорниядагы коммерциялык эмес корпорация.</p></section>'),
 ]
@@ -135,7 +135,7 @@ html = apply(src, P, 'contact')
 html = apply(html, SHELL, 'contact shell')
 html = fix_links(html)
 html = head(html, '/contact', '/ky/contact',
-            'Байланыш жана баяндамага чакыруу — Lost Tribes Institute',
+            'Байланыш жана баяндамага чакыруу — Lost Tribes Institute (Жоголгон уруулар институту)',
             'Lost Tribes Institute’ка суроо бериңиз же Марго Кроссингди жана Ричард Хьюиттти (Рисбекти) конференцияга, шерене-чогулушка, университетке же достордун даврасына баяндамага чакырыңыз.')
 open('ky/contact.html', 'w', encoding='utf-8').write(html)
 print('ky/contact.html written')

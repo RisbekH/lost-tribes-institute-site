@@ -8,7 +8,7 @@ P = [
     ('<p class="eyebrow">Symposiums</p><h1>Symposiums and round tables</h1>',
      '<p class="eyebrow">Симпозиумдар</p><h1>Симпозиумдар жана талкуулар</h1>'),
     ('<p class="lead">Since 2006 the Institute’s researchers and their partners have brought together scholars, community leaders and the peoples themselves to present their traditions and the evidence for an Israelite origin. Most are published as books.</p>',
-     '<p class="lead">2006-жылдан бери Институттун изилдөөчүлөрү жана алардын өнөктөштөрү окумуштууларды, жамааттардын жетекчилерин жана элдердин өздөрүн чогултуп, алардын салттарын жана теги Ысрайылдан экенинин далилдерин сунуштап келишет. Баяндамалардын көбү китеп болуп басылып чыккан.</p>'),
+     '<p class="lead">2006-жылдан бери Lost Tribes Institute\'тун (Жоголгон уруулар институтунун) изилдөөчүлөрү жана алардын өнөктөштөрү окумуштууларды, жамааттардын жетекчилерин жана элдердин өздөрүн чогултуп, алардын салттарын жана теги Ысрайылдан экенинин далилдерин сунуштап келишет. Баяндамалардын көбү китеп болуп басылып чыккан.</p>'),
     # Dates and places
     ('<div class="place">Bishkek, Kyrgyzstan</div>', '<div class="place">Бишкек, Кыргызстан</div>'),
     ('<div class="when">November 23, 2023</div><div class="place">Aizawl, Mizoram, India</div>', '<div class="when">2023-жылдын 23-ноябры</div><div class="place">Айзол, Мизорам, Индия</div>'),
@@ -69,7 +69,7 @@ html = apply(src, P, 'symposiums')
 html = apply(html, SHELL, 'symposiums shell')
 html = fix_links(html)
 html = head(html, '/symposiums', '/ky/symposiums',
-            'Симпозиумдар — Lost Tribes Institute',
+            'Симпозиумдар — Lost Tribes Institute (Жоголгон уруулар институту)',
             'Lost Tribes Institute’тун Бишкекте, Айзолдо, Чиангмайда, Мегхалаяда, Токиодо жана Ассамда өткөн симпозиумдары: баяндамалар, жыйнактар жана видеолор.')
 open('ky/symposiums.html', 'w', encoding='utf-8').write(html)
 print('ky/symposiums.html written')
