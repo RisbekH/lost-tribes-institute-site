@@ -131,6 +131,7 @@ P = [
     ('<span>Ethnic Karen: a case study of the ancient Israelite migration to Southeast Asia</span>', '<span>Карен эли: байыркы ысрайылдыктардын Түштүк-Чыгыш Азияга көчүшүнүн бир мисалы</span>'),
     ('<span>Arimasa Kubo: Evidence of ancient Israelites in Japan</span>', '<span>Аримаса Кубо: Японияда байыркы ысрайылдыктар болгонунун далилдери</span>'),
     ('<span>Margot Crossing: the theological significance of the lost tribes</span>', '<span>Марго Кроссинг: жоголгон уруулардын диний мааниси</span>'),
+    ('<span>Torah&#x27;s Passover and the Kyrgyz Payment Feast</span>', '<span>Тоораттагы Пасах жана кыргыздардын Төлөө майрамы</span>'),
     # Books
     ('<h2>Recent books</h2><a href="books.html">All books →</a>', '<h2>Жаңы китептер (англисче)</h2><a href="books.html">Бардык китептер →</a>'),
     ('<span class="meta">International Symposium 2025 · 2025</span>', '<span class="meta">Эл аралык симпозиум, 2025</span>'),
