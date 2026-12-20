@@ -134,6 +134,10 @@ P = [
 html = apply(src, P, 'contact')
 html = apply(html, SHELL, 'contact shell')
 html = fix_links(html)
+
+# Damir asked to drop the "Where we speak" section from the Kyrgyz page
+html = re.sub(r'<section class="section"><div class="section-head"><h2>Кайда сүйлөйбүз</h2></div>.*?</ul></section>\s*', '', html, count=1, flags=re.S)
+assert 'Кайда сүйлөйбүз' not in html
 html = head(html, '/contact', '/ky/contact',
             'Байланыш жана баяндамага чакыруу — Lost Tribes Institute (Жоголгон уруулар институту)',
             'Lost Tribes Institute’ка суроо бериңиз же Марго Кроссингди жана Ричард Хьюиттти (Рисбекти) конференцияга, шерене-чогулушка, университетке же достордун даврасына баяндамага чакырыңыз.')
