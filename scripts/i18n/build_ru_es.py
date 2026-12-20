@@ -188,7 +188,7 @@ def books(lang):
     print(f'{lang}/books.html written')
 
 
-for lang in ('ru', 'es'):
+for lang in [l for l in ('ru', 'es') if l in langmenu.LIVE or l in sys.argv[1:]]:
     finish(load('index.html'), lang, 'index', INDEX)
     finish(load('contact.html'), lang, 'contact', CONTACT)
     finish(load('symposiums.html'), lang, 'symposiums', SYMPOSIUMS)

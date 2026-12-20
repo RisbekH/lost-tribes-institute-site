@@ -2,7 +2,11 @@
 import re
 
 SITE = 'https://losttribesinstitute.com'
-ORDER = ['ky', 'ru', 'es', 'en']
+ALL = ['ky', 'ru', 'es', 'en']
+# Languages whose main pages are live. Russian is built but held back until Risbek says to publish it:
+# add 'ru' here, run build_ru_es.py, scripts/i18n/en_menu.py and scripts/ky/*.py, and add /ru/ to the sitemap.
+LIVE = {'ky', 'es', 'en'}
+ORDER = [l for l in ALL if l in LIVE]
 LABEL = {'ky': 'Кыргызча', 'ru': 'Русский', 'es': 'Español', 'en': 'English'}
 # Pages that exist in every language, by key; None means the language's home page
 EN_PATH = {'index': '/', 'contact': '/contact', 'symposiums': '/symposiums', 'thanks': '/thanks', 'books': '/books', None: '/'}

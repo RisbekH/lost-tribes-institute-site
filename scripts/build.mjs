@@ -290,7 +290,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       foot = relAbs(src.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0], lang);
       // Language links point to the essays list in each language
       top = top.replace(/<a class="lang" href="(\/(?:ky\/|ru\/|es\/)?)"/g, '<a class="lang" href="$1essays.html"');
-    } else if (t.nav) {
+    } else if (t.nav && list.length) {
       // Fallback while a language has no home page yet: translate the English menu word by word
       top = topbar.replace(/<a class="lang"[^>]*>[^<]*<\/a>/g, '').replace(/ aria-current="page"/g, ''); foot = footer;
       for (const [a, b] of t.nav) { top = top.split(a).join(b); foot = foot.split(a).join(b); }
