@@ -29,7 +29,7 @@ OT_COUNT = 39
 # the structured data (JSON-LD) and the download files, so search engines match them.
 ALT_KY = ['Ыйык Китеп', 'Библия', 'Ыйык Жазма', 'Ыйык Жазуу', 'Бичик жазмалар', 'Кудайдын Сөзү',
           'Тоорат', 'Забур', 'Инжил', 'Пайгамбарлардын китептери', 'Байыркы Келишим', 'Эски Келишим',
-          'Эски Осуят', 'Жаңы Келишим', 'Жаңы Осуят', 'Чаар китеп', 'Чаар китеб',
+          'Эски Осуят', 'Жаңы Келишим', 'Жаңы Осуят', 'Чар китеп', 'Чар китеб',
           'Аллахтын байыркы китептери', 'Алланын байыркы китептери', 'Кыргызча Библия', 'Кыргызча Инжил',
           'Танах', 'Библия кыргызча', 'Библия кыргыз тилинде', 'Ыйык Китеп кыргызча', 'Ыйык Китеп онлайн',
           'Тоорат кыргызча', 'Забур кыргызча', 'Жакшы кабар', 'Сүйүнчү', 'Инжил кыргызча', 'Ыйык Китеп жүктөп алуу',
@@ -141,7 +141,8 @@ def nice(title):
     """Title-case book names written in capitals, keeping the rest as written."""
     def fix(w):
         return w[:1] + w[1:].lower() if len(w) > 1 and w.isupper() else w
-    return ' '.join(fix(w) for w in title.split(' '))
+    # Book titles keep «китеби» lowercase, matching «Мусанын биринчи китеби».
+    return ' '.join(fix(w) for w in title.split(' ')).replace(' Китеби', ' китеби')
 
 
 TOPBAR = ('<a class="skip" href="#main">Skip to content</a><div class="topbar"><div class="in"><a class="brand" href="/index.html">'
