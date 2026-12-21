@@ -15,7 +15,7 @@ SHELL = [
     ('>Books</a><a', '>Книги</a><a', '>Libros</a><a'),
     ('>Videos</a><a', '>Видео</a><a', '>Videos</a><a'),
     ('>Contact</a></nav>', '>Контакты</a></nav>', '>Contacto</a></nav>'),
-    ("<p>A network of scholars connecting indigenous nations and others who say they descend from Israel's northern tribes. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>",
+    ("<p>A network of scholars connecting indigenous nations and other peoples. By “lost tribe” we mean a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs, and memory (like the Kyrgyz hero Manas, son of Jakyb, being named in God's Script), whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>",
      '<p>Сеть исследователей, объединяющая коренные народы и других людей, которые говорят о своём происхождении от северных колен Израиля. Lost Tribes Institute Corp. — некоммерческая корпорация штата Калифорния, основанная 24 июня 2024 года.</p>',
      '<p>Una red de investigadores que conecta a pueblos indígenas y a otros que dicen descender de las tribus del norte de Israel. Lost Tribes Institute Corp. es una corporación sin fines de lucro de California fundada el 24 de junio de 2024.</p>'),
     ('<p>The Lost Tribes Institute does not necessarily endorse the statements or positions of those quoted or linked on this site.</p>',
