@@ -160,4 +160,5 @@ const M={'Speaking invitation':['Tell us about your event','Who will be there, w
 f.addEventListener('change',e=>{if(e.target.name==='request')set(e.target.value);});
 document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const v=a.dataset.pick==='invite'?'Speaking invitation':'Question';f.querySelector(`input[value="${v}"]`).checked=true;set(v);}));
 if(location.hash==='#invite'){f.querySelector('input[value="Speaking invitation"]').checked=true;set('Speaking invitation');document.getElementById('write').scrollIntoView();}
-set(f.querySelector('input[name=request]:checked').value);})();</script></body></html>
+set(f.querySelector('input[name=request]:checked').value);})();</script><script src="/assets/nav.js" defer></script>
+</body></html>

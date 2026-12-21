@@ -350,6 +350,19 @@ const addBand = d => {
 };
 addBand(OUT);
 
+// Compact mobile menu on every page that has the shared top bar, including generated essays.
+const addNav = d => {
+  for (const name of fs.readdirSync(d)) {
+    const f = path.join(d, name);
+    if (fs.statSync(f).isDirectory()) { if (name !== 'admin') addNav(f); continue; }
+    if (!name.endsWith('.html')) continue;
+    const html = fs.readFileSync(f, 'utf8');
+    if (!html.includes('class="topbar"') || html.includes('/assets/nav.js')) continue;
+    fs.writeFileSync(f, html.replace('</body>', '<script src="/assets/nav.js" defer></script>\n</body>'));
+  }
+};
+addNav(OUT);
+
 if (redirects.length) fs.appendFileSync(path.join(OUT, '_redirects'), redirects.join('\n') + '\n');
 
 console.log(`Built ${essays.length} essay(s) into dist/`);
