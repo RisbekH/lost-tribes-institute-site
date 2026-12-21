@@ -82,7 +82,7 @@ Let's recap:
 - God is restoring the earth through Abraham and his descendants: through Isaac, through Jacob, and through the twelve tribes of Israel, specifically Ephraim and the Ten Lost Tribes.
 - God split his family into two nations. The northern kingdom received the promise of becoming a multitude of nations, quite literally gentiles. The southern kingdom received the promise of the Messiah and his rule: Jews, and a Jewish Messiah.
 - The children of the northern kingdom were disowned, "not my people," and much later, after their dispersion to the ends of the earth, are adopted back into the family of God through the Messiah, becoming "sons of the living God."
-- Most Jews were cut out of the olive tree of Romans 11, with the same promise that they too can be grafted back in.
+- Some Jews were cut out of the olive tree of Romans 11, with the same promise that they too can be grafted back in.
 - In this way all Israel, both the northern and southern kingdoms, will be saved.
 - The dispersion of the northern ten tribes to the ends of the earth lays a legal claim to the whole world for God through Abraham's seed.
 
