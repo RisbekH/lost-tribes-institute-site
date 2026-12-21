@@ -18,7 +18,7 @@ That is how we at the Lost Tribes Institute read the scattering of Israel. We do
 
 Hosea named his son Jezreel, which means "God sows" (Hosea 1:4). The name sounds like a sentence of judgment. Israel's kingdom would fall. But God turns the same name into a promise: "I will sow her for Myself in the land" (Hosea 2:23). The scattering and the sowing are the same word. Judgment was laced with a promise.
 
-Jeremiah says, "I will sow the house of Israel and the house of Judah with the seed of man" (Jeremiah 31:27). And Amos adds that God shakes Israel among all the nations like grain in a sieve, "yet not the smallest kernel will fall to the ground" (Amos 9:9).
+Zechariah says, "I will sow them among the peoples" (Zechariah 10:9). And Amos adds that God shakes Israel among all the nations like grain in a sieve, "yet not the smallest kernel will fall to the ground" (Amos 9:9).
 
 God knows where every grain landed. Epigenetics tells us that environment can highlight certain genes and dim other genes. He knows how each Israelite was going to draw on aspects of his/her biblical heritage when cast into foreign lands.
 
