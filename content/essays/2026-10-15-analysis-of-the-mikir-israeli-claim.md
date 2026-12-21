@@ -70,7 +70,7 @@ East of Nowgong District, Mikir speak of a book that was written on buffalo-skin
 
 ## Blood Sacrifices
 
-Mikir, like many indigenous tribes, offer blood sacrifices to both their monotheistic God, Hempu, and also to lesser deities. Goat and fowl sacrifices are most common, but, contrary to the Script, pigs are also sacrificed. Animals are sacrificed to appease Hempu for blessings on the crops and for protection. Pig sacrifices are the antithesis of God’s commands, but such contrary data doesn’t exclude Mikir from being Israelite. Even the Script highlights Israel’s northern tribes eating pork 2800 years ago (Isaiah 65:2-4).
+Mikir, like many indigenous tribes, offer blood sacrifices to both their monotheistic God, Hempu, and also to lesser deities. Goat and fowl sacrifices are most common, but, contrary to the Script, pigs are also sacrificed. Animals are sacrificed to appease Hempu for blessings on the crops and for protection. Pig sacrifices are the antithesis of God’s commands, but such contrary data doesn’t exclude Mikir from being Israelite. From a Mikir perspective, Isaiah 65:2-4 is read as Israel’s northern tribes eating pork 2800 years ago, though the text itself speaks of “a rebellious people” without naming the northern tribes.
 
 Across the Mikir regions, different clans report applying sacrificial blood to doorposts, a practice that mirrors ancient Israel’s Passover (Exodus 12 & 13). This practice has also been noted among ethnic Karen in northern Myanmar and past generations of ethnic Kyrgyz.
 
