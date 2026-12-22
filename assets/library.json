@@ -1398,7 +1398,8 @@
   "availability": "online",
   "entries": [
    "native",
-   "nahua"
+   "nahua",
+   "maya"
   ],
   "kind": "book",
   "linkLabel": "Read at Internet Archive",
@@ -2957,6 +2958,54 @@
   "url": "https://www.youtube.com/watch?v=0DJ06aiNgJU",
   "year": null,
   "id": "video-history-of-the-north-american-indians-by-james-adair-part-1-reading",
+  "lang": "en"
+ },
+ {
+  "author": "James H. Merrell",
+  "availability": "online",
+  "entries": [
+   "catawba"
+  ],
+  "kind": "book",
+  "linkLabel": "View publisher page",
+  "note": "Standard history of the Catawba from first contact to removal; shows how the nation formed from many Piedmont peoples.",
+  "publicDomain": false,
+  "title": "The Indians' New World: Catawbas and Their Neighbors from European Contact through the Era of Removal",
+  "url": "https://uncpress.org/book/9780807871423/the-indians-new-world",
+  "year": 1989,
+  "id": "book-merrell-indians-new-world",
+  "lang": "en"
+ },
+ {
+  "author": "Thomas J. Blumer",
+  "availability": "online",
+  "entries": [
+   "catawba"
+  ],
+  "kind": "book",
+  "linkLabel": "View publisher page",
+  "note": "History of Catawba pottery from the late 18th century to the present.",
+  "publicDomain": false,
+  "title": "Catawba Indian Pottery: The Survival of a Folk Tradition",
+  "url": "https://www.uapress.ua.edu/9780817350611/catawba-indian-pottery/",
+  "year": 2004,
+  "id": "book-blumer-catawba-indian-pottery",
+  "lang": "en"
+ },
+ {
+  "author": "Frank G. Speck",
+  "availability": "online",
+  "entries": [
+   "catawba"
+  ],
+  "kind": "book",
+  "linkLabel": "View archive guide",
+  "note": "Stories, history, charms, omens and taboos taken down in Catawba with English translations.",
+  "publicDomain": false,
+  "title": "Catawba Texts",
+  "url": "https://indigenousguide.amphilsoc.org/entry/39792",
+  "year": 1934,
+  "id": "book-speck-catawba-texts",
   "lang": "en"
  },
  {
@@ -5096,6 +5145,22 @@
   "url": "http://www.jogg.info/72/files/Estes.pdf",
   "year": 2012,
   "id": "paper-roberta-estes-melungeons-a-multi-ethnic-population",
+  "lang": "en"
+ },
+ {
+  "author": "Susan E. Keefe",
+  "availability": "online",
+  "entries": [
+   "melungeon"
+  ],
+  "kind": "article",
+  "linkLabel": "Read review",
+  "note": "Review of Melissa Schrift's Becoming Melungeon (2013), which argues the identity was shaped largely by the press and outsiders.",
+  "publicDomain": false,
+  "title": "Review of Becoming Melungeon: Making an Ethnic Identity in the Appalachian South",
+  "url": "https://muse.jhu.edu/article/955323/summary",
+  "year": 2014,
+  "id": "article-keefe-review-becoming-melungeon",
   "lang": "en"
  },
  {
@@ -7449,6 +7514,22 @@
   "lang": "en"
  },
  {
+  "author": "Rodrigo Barquera et al.",
+  "availability": "online",
+  "entries": [
+   "maya"
+  ],
+  "kind": "paper",
+  "linkLabel": "Read paper",
+  "note": "Ancient genomes from Chichén Itzá show continuity with Maya people living in Yucatán today.",
+  "publicDomain": false,
+  "title": "Ancient genomes reveal insights into ritual life at Chichén Itzá",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208145",
+  "year": 2024,
+  "id": "paper-barquera-ancient-genomes-chichen-itza",
+  "lang": "en"
+ },
+ {
   "author": "Bradley T. Lepper",
   "availability": "online",
   "entries": [
@@ -7462,6 +7543,54 @@
   "url": "https://www.ohiohistory.org/?p=10257",
   "year": null,
   "id": "article-lepper-likely-source-newark-decalogue-stone",
+  "lang": "en"
+ },
+ {
+  "author": "E. G. Squier and E. H. Davis",
+  "availability": "online",
+  "entries": [
+   "mounds"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Project Gutenberg",
+  "note": "The Smithsonian's first publication: surveys of the Ohio earthworks, including Newark.",
+  "publicDomain": true,
+  "title": "Ancient Monuments of the Mississippi Valley",
+  "url": "https://gutenberg.org/ebooks/49668",
+  "year": 1848,
+  "id": "book-squier-davis-ancient-monuments-mississippi-valley",
+  "lang": "en"
+ },
+ {
+  "author": "Cyrus Thomas",
+  "availability": "online",
+  "entries": [
+   "mounds"
+  ],
+  "kind": "book",
+  "linkLabel": "Read at Smithsonian",
+  "note": "The Bureau of Ethnology survey that showed the mounds were built by ancestors of Native nations, not a lost race.",
+  "publicDomain": true,
+  "title": "Report on the Mound Explorations of the Bureau of Ethnology",
+  "url": "https://repository.si.edu/items/afbd009e-b39c-44c6-8a2a-58d111313d98",
+  "year": 1894,
+  "id": "book-thomas-report-mound-explorations",
+  "lang": "en"
+ },
+ {
+  "author": "Deborah A. Bolnick and David Glenn Smith",
+  "availability": "online",
+  "entries": [
+   "mounds"
+  ],
+  "kind": "paper",
+  "linkLabel": "View abstract",
+  "note": "Ancient DNA from Hopewell burials: residence patterns and gene flow between Ohio and Illinois.",
+  "publicDomain": false,
+  "title": "Migration and Social Structure among the Hopewell: Evidence from Ancient DNA",
+  "url": "https://cambridge.org/core/journals/american-antiquity/article/abs/migration-and-social-structure-among-the-hopewell-evidence-from-ancient-dna/2820612B209727F0D50D4D80AC75D3A7",
+  "year": 2007,
+  "id": "paper-bolnick-smith-hopewell-ancient-dna",
   "lang": "en"
  },
  {
