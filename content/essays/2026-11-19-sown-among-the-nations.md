@@ -12,13 +12,13 @@ Most readers see Israel's exile in 2 Kings 17 as a punishment and nothing more. 
 
 Think of yogurt. You do not need a gallon of culture to change a gallon of milk. A spoonful does the job. Leave it in the milk overnight, and by morning the whole batch has been changed from the inside. It is still the same gallon of milk, and yet it is totally different.
 
-That is how we at the Lost Tribes Institute read the scattering of Israel. We don't say every Kyrgyz, every Japanese, every Karbi is a descendant of Jacob, but that a seed of Israel, carried into a nation, shaped that nation from within. Its stories, its laws and traditions, its customs and the national memory of one God. Scripture emphasizes this.
+That is how we at the Lost Tribes Institute read the scattering of Israel. We don't say every Kyrgyz, every Japanese, every Karbi is a descendant of Jacob, though according to MIT modeling that is mathematically and genealogically possible, but we say that a seed of Israel, carried into a nation, shaped that nation from within. Its stories, its laws and traditions, its customs and the national memory of one God. Scripture emphasizes this.
 
 ## Sown on purpose
 
 Hosea named his son Jezreel, which means "God sows" (Hosea 1:4). The name sounds like a sentence of judgment. Israel's kingdom would fall. But God turns the same name into a promise: "I will sow her for Myself in the land" (Hosea 2:23). The scattering and the sowing are the same word. Judgment was laced with a promise.
 
-Jeremiah says, "I will sow the house of Israel and the house of Judah with the seed of man" (Jeremiah 31:27). And Amos adds that God shakes Israel among all the nations like grain in a sieve, "yet not the smallest kernel will fall to the ground" (Amos 9:9).
+Zechariah says, "I will sow them among the peoples" (Zechariah 10:9). And Amos adds that God shakes Israel among all the nations like grain in a sieve, "yet not the smallest kernel will fall to the ground" (Amos 9:9).
 
 God knows where every grain landed. Epigenetics tells us that environment can highlight certain genes and dim other genes. He knows how each Israelite was going to draw on aspects of his/her biblical heritage when cast into foreign lands.
 

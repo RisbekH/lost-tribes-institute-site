@@ -42,9 +42,12 @@ for (const file of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
   const slug = fileSlug.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/['’‘`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   if (slug !== fileSlug) redirects.push(`/essays/${encodeURI(fileSlug)}  /essays/${slug}  301`, `/essays/${encodeURI(fileSlug)}.html  /essays/${slug}  301`);
-  essays.push({ slug, title: String(data.title), date, author: data.author || 'Richard Hewitt (Risbek)', summary: data.summary || '', layout: data.layout || '', html: marked.parse(body) });
+  essays.push({ slug, title: String(data.title), date, author: data.author || 'Richard Hewitt (Risbek)', summary: data.summary || '', layout: data.layout || '', lang: data.lang || 'en', html: marked.parse(body) });
 }
 essays.sort((a, b) => b.date - a.date || a.title.localeCompare(b.title));
+// Translated essays (lang: ky, ru or es) get their own pages under /<lang>/essays/ and stay out of the English list, RSS and works page
+const transEssays = essays.filter(e => e.lang !== 'en');
+for (let i = essays.length - 1; i >= 0; i--) if (essays[i].lang !== 'en') essays.splice(i, 1);
 
 // 3. Page shell taken from library.html so header and footer always match the rest of the site
 const lib = fs.readFileSync(path.join(ROOT, 'library.html'), 'utf8');
@@ -232,6 +235,102 @@ const extra = [`  <url><loc>${SITE}/risbek</loc></url>`, `  <url><loc>${SITE}/su
   ...essays.map(e => `  <url><loc>${SITE}/essays/${e.slug}</loc><lastmod>${iso(e.date)}</lastmod></url>`)].join('\n');
 fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `${extra}\n</urlset>`));
 
+// 6b. Translated essays: /<lang>/essays list (that language first, then the English essays) and one page per essay.
+//     Each language takes its menu and footer from its own home page.
+{
+  const L = {
+    ky: {
+      locale: 'ky_KG', skip: 'Мазмунга өтүү', inst: 'Lost Tribes Institute (Жоголгон уруулар институту)',
+      months: ['январы', 'февралы', 'марты', 'апрели', 'майы', 'июну', 'июлу', 'августу', 'сентябры', 'октябры', 'ноябры', 'декабры'],
+      fmt: (d, M) => `${d.getUTCFullYear()}-жылдын ${d.getUTCDate()}-${M[d.getUTCMonth()]}`,
+      essays: 'Макалалар', own: 'Кыргыз тилиндеги макалалар', en: 'Англис тилиндеги макалалар', enNote: ' · англисче',
+      lead: 'Институттун изилдөөлөрүнөн кыска макалалар. Адегенде кыргыз тилиндеги макалалар, андан кийин англис тилиндегилер берилет.',
+      desc: 'Lost Tribes Institute’тун кыргыз жана англис тилиндеги макалалары: Ысрайылдан тарагабыз деген элдер тууралуу изилдөөлөр.',
+      share: 'Бөлүшүү', shareAria: 'Бул макаланы бөлүшүү', mail: 'Почта', copy: 'Шилтемени көчүрүү', copied: 'Шилтеме көчүрүлдү', copyPrompt: 'Бул шилтемени көчүрүңүз:',
+      pagerAria: 'Башка макалалар', all: 'Бардык макалалар', english: 'English',
+    },
+    ru: {
+      locale: 'ru_RU', skip: 'Перейти к содержанию', inst: 'Lost Tribes Institute (Институт потерянных колен)',
+      months: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
+      fmt: (d, M) => `${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()} г.`,
+      essays: 'Статьи', own: 'Статьи на русском языке', en: 'Статьи на английском языке', enNote: ' · на английском',
+      lead: 'Короткие статьи по исследованиям Института. Сначала статьи на русском языке, затем на английском.',
+      desc: 'Статьи Lost Tribes Institute на русском и английском языках: исследования народов, которые говорят о своём происхождении от Израиля.',
+      share: 'Поделиться', shareAria: 'Поделиться статьёй', mail: 'Почта', copy: 'Копировать ссылку', copied: 'Ссылка скопирована', copyPrompt: 'Скопируйте ссылку:',
+      pagerAria: 'Другие статьи', all: 'Все статьи', english: 'English',
+      nav: [['>Home</a>', '>Главная</a>'], ['>Map</a>', '>Карта</a>'], ['>Library</a>', '>Библиотека</a>'], ['>Essays</a>', '>Статьи</a>'], ['>Symposiums</a>', '>Симпозиумы</a>'], ['>Books</a>', '>Книги</a>'], ['>Videos</a>', '>Видео</a>'], ['>Contact</a>', '>Контакты</a>'],
+        ['>World map</a>', '>Карта мира</a>'], ['>The promised return</a>', '>Обещанное возвращение</a>'], ['>Email updates</a>', '>Новости по почте</a>'], ['>Photo credits</a>', '>Авторы фотографий</a>'], ['>Books on Amazon</a>', '>Книги на Amazon</a>'],
+        ['<h4>Explore</h4>', '<h4>Разделы</h4>'], ['<h4>Elsewhere</h4>', '<h4>В других местах</h4>'], ['<span>Est. 2024</span>', '<span>С 2024 года</span>'], ["<p>A network of scholars connecting indigenous nations and other peoples. By “lost tribe” we mean a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs, and memory (like the Kyrgyz hero Manas, son of Jakyb, being named in God's Script), whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>", "<p>Сеть исследователей, объединяющая коренные народы и других людей, которые говорят о своём происхождении от северных колен Израиля. Lost Tribes Institute Corp. — некоммерческая корпорация штата Калифорния, основанная 24 июня 2024 года.</p>"], ["<p>The Lost Tribes Institute does not necessarily endorse the statements or positions of those quoted or linked on this site.</p>", "<p>Lost Tribes Institute не обязательно разделяет высказывания и взгляды тех, кого цитирует или на кого ссылается этот сайт.</p>"]],
+    },
+    es: {
+      locale: 'es_ES', skip: 'Ir al contenido', inst: 'Lost Tribes Institute (Instituto de las Tribus Perdidas)',
+      months: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+      fmt: (d, M) => `${d.getUTCDate()} de ${M[d.getUTCMonth()]} de ${d.getUTCFullYear()}`,
+      essays: 'Artículos', own: 'Artículos en español', en: 'Artículos en inglés', enNote: ' · en inglés',
+      lead: 'Artículos breves sobre las investigaciones del Instituto. Primero los artículos en español y después los que están en inglés.',
+      desc: 'Artículos del Lost Tribes Institute en español e inglés: investigaciones sobre los pueblos que dicen descender de Israel.',
+      share: 'Compartir', shareAria: 'Compartir este artículo', mail: 'Correo', copy: 'Copiar enlace', copied: 'Enlace copiado', copyPrompt: 'Copie este enlace:',
+      pagerAria: 'Otros artículos', all: 'Todos los artículos', english: 'English',
+      nav: [['>Home</a>', '>Inicio</a>'], ['>Map</a>', '>Mapa</a>'], ['>Library</a>', '>Biblioteca</a>'], ['>Essays</a>', '>Artículos</a>'], ['>Symposiums</a>', '>Simposios</a>'], ['>Books</a>', '>Libros</a>'], ['>Videos</a>', '>Videos</a>'], ['>Contact</a>', '>Contacto</a>'],
+        ['>World map</a>', '>Mapa del mundo</a>'], ['>The promised return</a>', '>El regreso prometido</a>'], ['>Email updates</a>', '>Novedades por correo</a>'], ['>Photo credits</a>', '>Créditos de fotos</a>'], ['>Books on Amazon</a>', '>Libros en Amazon</a>'],
+        ['<h4>Explore</h4>', '<h4>Secciones</h4>'], ['<h4>Elsewhere</h4>', '<h4>En otros sitios</h4>'], ['<span>Est. 2024</span>', '<span>Desde 2024</span>'], ["<p>A network of scholars connecting indigenous nations and other peoples. By “lost tribe” we mean a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs, and memory (like the Kyrgyz hero Manas, son of Jakyb, being named in God's Script), whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>", "<p>Una red de investigadores que conecta a pueblos indígenas y a otros que dicen descender de las tribus del norte de Israel. Lost Tribes Institute Corp. es una corporación sin fines de lucro de California fundada el 24 de junio de 2024.</p>"], ["<p>The Lost Tribes Institute does not necessarily endorse the statements or positions of those quoted or linked on this site.</p>", "<p>El Lost Tribes Institute no respalda necesariamente las declaraciones o posiciones de quienes se citan o enlazan en este sitio.</p>"]],
+    },
+  };
+  const relAbs = (s, lang) => s.replace(/(href|src)="\.\.\/([^"]*)"/g, '$1="/$2"')
+    .replace(/(href|src)="(?!https?:|mailto:|#|\/)([^"]+)"/g, `$1="/${lang}/$2"`);
+  const item = (e, i, href, date, note) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${date}</time><div><h2><a href="${href}">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}${note}</div></div></li>`;
+  for (const [lang, t] of Object.entries(L)) {
+    const list = transEssays.filter(e => e.lang === lang);
+    // Every language takes its menu and footer from its own home page (<lang>/index.html)
+    const home = path.join(ROOT, lang, 'index.html');
+    let top, foot;
+    if (fs.existsSync(home)) {
+      const src = fs.readFileSync(home, 'utf8');
+      top = relAbs(src.match(/<div class="topbar">[\s\S]*?<\/nav><\/div><\/div>/)[0], lang);
+      foot = relAbs(src.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0], lang);
+      // Language links point to the essays list in each language
+      top = top.replace(/<a class="lang" href="(\/(?:ky\/|ru\/|es\/)?)"/g, '<a class="lang" href="$1essays.html"');
+    } else if (t.nav && list.length) {
+      // Fallback while a language has no home page yet: translate the English menu word by word
+      top = topbar.replace(/<a class="lang"[^>]*>[^<]*<\/a>/g, '').replace(/ aria-current="page"/g, ''); foot = footer;
+      for (const [a, b] of t.nav) { top = top.split(a).join(b); foot = foot.split(a).join(b); }
+      top = top.replace('<a href="/essays.html">', `<a href="/${lang}/essays.html">`).replace('</nav></div></div>', `<a class="lang" href="/essays.html" lang="en" hreflang="en">${t.english}</a></nav></div></div>`);
+      foot = foot.replace('<a href="/essays.html">', `<a href="/${lang}/essays.html">`);
+    } else continue;
+    top = top.replace(' aria-current="page"', '').replace(`<a href="/${lang}/essays.html">`, `<a href="/${lang}/essays.html" aria-current="page">`);
+    const fmt = d => t.fmt(d, t.months);
+    const lp = o => page(o)
+      .replace('<html lang="en">', `<html lang="${lang}">`)
+      .replace('<meta property="og:type"', `<meta property="og:locale" content="${t.locale}"><meta property="og:type"`)
+      .replace('>Skip to content</a>', `>${t.skip}</a>`)
+      .replace(topbar, top)
+      .replace(footer, foot);
+    const share = e => {
+      const url = `${SITE}/${lang}/essays/${e.slug}`, u = encodeURIComponent(url), ti = encodeURIComponent(e.title);
+      const links = [['WhatsApp', `https://wa.me/?text=${ti}%20${u}`], ['Telegram', `https://t.me/share/url?url=${u}&text=${ti}`], ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', `https://x.com/intent/post?text=${ti}&url=${u}`], [t.mail, `mailto:?subject=${ti}&body=${u}`]];
+      return `<div class="share" aria-label="${t.shareAria}"><span class="share-h">${t.share}</span>${links.map(([n, h]) => `<a href="${h}"${n === t.mail ? '' : ' target="_blank" rel="noopener"'}>${n}</a>`).join('')}<button type="button" class="share-copy" data-url="${url}">${t.copy}</button></div>`;
+    };
+    const ownList = list.length ? `<h2 class="es-group">${t.own}</h2><ol class="es-list" reversed>${list.map((e, i) => item(e, i, `/${lang}/essays/${e.slug}.html`, fmt(e.date), '')).join('')}</ol>` : '';
+    const enList = `<h2 class="es-group">${t.en}</h2><ol class="es-list" reversed>${essays.map(e => item(e, -1, `/essays/${e.slug}.html`, fmt(e.date), t.enNote)).join('')}</ol>`;
+    fs.mkdirSync(path.join(OUT, lang, 'essays'), { recursive: true });
+    fs.writeFileSync(path.join(OUT, lang, 'essays.html'), lp({
+      title: `${t.essays} — ${t.inst}`, desc: t.desc, url: `/${lang}/essays`,
+      body: `<p class="eyebrow">${t.essays}</p><h1>${t.essays}</h1><p class="lead">${t.lead}</p>${ownList}${enList}`,
+    }).replace('</style>', '.es-group{font-size:1.25rem;margin:40px 0 0}</style>'));
+    list.forEach((e, i) => {
+      const newer = list[i - 1], older = list[i + 1];
+      const pager = `<nav class="pager" aria-label="${t.pagerAria}"><span>${older ? `← <a href="/${lang}/essays/${older.slug}.html">${esc(older.title)}</a>` : ''}</span><span>${newer ? `<a href="/${lang}/essays/${newer.slug}.html">${esc(newer.title)}</a> →` : `<a href="/${lang}/essays.html">${t.all}</a>`}</span></nav>`;
+      fs.writeFileSync(path.join(OUT, lang, 'essays', `${e.slug}.html`), lp({
+        title: `${e.title} — ${t.inst}`, desc: e.summary || e.title, url: `/${lang}/essays/${e.slug}`, type: 'article',
+        body: `<article class="essay"><p class="eyebrow"><a href="/${lang}/essays.html" style="text-decoration:none">${t.essays}</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${e.html}</div>${share(e)}${pager}</article>`,
+      }).replace(/'Link copied'/g, `'${t.copied}'`).replace(/'Copy link'/g, `'${t.copy}'`).replace("'Copy this link:'", `'${t.copyPrompt}'`));
+    });
+    const sm = path.join(OUT, 'sitemap.xml');
+    if (fs.existsSync(sm)) fs.writeFileSync(sm, fs.readFileSync(sm, 'utf8').replace('</urlset>', [`  <url><loc>${SITE}/${lang}/essays</loc></url>`, ...list.map(e => `  <url><loc>${SITE}/${lang}/essays/${e.slug}</loc><lastmod>${iso(e.date)}</lastmod></url>`)].join('\n') + '\n</urlset>'));
+    console.log(`Built ${list.length} ${lang} essay(s) into dist/${lang}/`);
+  }
+}
+
 // 7. Email sign-up band above the footer on every page (one Netlify form, "subscribe", shared with /subscribe).
 //    assets/subscribe.js also sends each sign-up to the Kit mailing list, tagged by topic.
 const NO_BAND = new Set(['subscribe.html', 'subscribed.html', 'thanks.html', '404.html']);
@@ -243,11 +342,26 @@ const addBand = d => {
     if (!name.endsWith('.html') || (d === OUT && NO_BAND.has(name))) continue;
     const html = fs.readFileSync(f, 'utf8');
     if (!html.includes('<footer class="foot">') || html.includes('class="sub-band"')) continue;
+    // The email list is English-only for now, so the translated pages carry no sign-up band.
+    if (/^(ky|ru|es)\//.test(path.relative(OUT, f).replace(/\\/g, '/'))) continue;
     const rel = '/' + path.relative(OUT, f).replace(/\\/g, '/').replace(/\.html$/, '').replace(/^index$/, '');
     fs.writeFileSync(f, html.replace('<footer class="foot">', band(rel) + '<footer class="foot">').replace('</body>', '<script src="/assets/subscribe.js" defer></script>\n</body>'));
   }
 };
 addBand(OUT);
+
+// Compact mobile menu on every page that has the shared top bar, including generated essays.
+const addNav = d => {
+  for (const name of fs.readdirSync(d)) {
+    const f = path.join(d, name);
+    if (fs.statSync(f).isDirectory()) { if (name !== 'admin') addNav(f); continue; }
+    if (!name.endsWith('.html')) continue;
+    const html = fs.readFileSync(f, 'utf8');
+    if (!html.includes('class="topbar"') || html.includes('/assets/nav.js')) continue;
+    fs.writeFileSync(f, html.replace('</body>', '<script src="/assets/nav.js" defer></script>\n</body>'));
+  }
+};
+addNav(OUT);
 
 if (redirects.length) fs.appendFileSync(path.join(OUT, '_redirects'), redirects.join('\n') + '\n');
 
