@@ -248,6 +248,7 @@ def page(title, desc, path, body, size_controls=False, keywords=None, ld=None):
 {FOOTER}
 {SIZE_JS if size_controls else ''}
 <script src="books.js"></script><script src="nav.js" defer></script>
+<script src="/assets/nav.js" defer></script>
 </body></html>
 '''
 
