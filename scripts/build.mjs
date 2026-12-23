@@ -59,6 +59,37 @@ const footer = abs(lib.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0]);
 const fmt = d => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const iso = d => d.toISOString().slice(0, 10);
 
+// Search and AI-answer helpers: short meta descriptions, structured data (schema.org JSON-LD) and related-essay links
+const clip = (s, n = 160) => { s = String(s ?? '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; const c = s.slice(0, n - 1); const cut = c.lastIndexOf(' '); return (cut > n * 0.6 ? c.slice(0, cut) : c).replace(/[\s,;:.–—-]+$/, '') + '…'; };
+const ld = obj => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
+const ORG = { '@type': 'NGO', '@id': `${SITE}/#organization`, name: 'Lost Tribes Institute', legalName: 'Lost Tribes Institute Corp.', url: `${SITE}/`, logo: `${SITE}/images/brand/lti-mark-180.png`, foundingDate: '2024-06-24', sameAs: ['https://www.youtube.com/@LostTribesInstitute'] };
+const RISBEK = { '@type': 'Person', '@id': `${SITE}/risbek#person`, name: 'Richard Hewitt (Risbek)', alternateName: ['Richard Hewitt', 'Risbek', 'Irisbek', 'Ырысбек', 'Ричард Хьюитт'], url: `${SITE}/risbek`, affiliation: { '@id': `${SITE}/#organization` },
+  sameAs: ['https://www.amazon.com/author/richardhewitt', 'https://www.youtube.com/@LostTribesInstitute', 'https://www.linkedin.com/in/risbek', 'https://www.scribd.com/risbek', 'https://losttribesinstitute.academia.edu/RichardRisbekHewitt'] };
+const authorOf = a => { a = String(a || ''); if (/Hewitt|Risbek|Хьюитт|Рисбек/.test(a)) return RISBEK; if (/^Lost Tribes Institute$/.test(a.trim())) return { '@id': ORG['@id'] }; return { '@type': 'Person', name: a.split(/\s+[–—-]\s+|,\s*/)[0].trim() }; };
+const firstImg = html => { const m = html.match(/<img[^>]+src="([^"]+)"/); if (!m) return ''; const u = m[1].replace(/&amp;/g, '&'); return /^https?:/.test(u) ? u : u.startsWith('/') ? SITE + u : ''; };
+const plain = html => html.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+const articleLd = ({ e, url, lang, listUrl, listName, homeUrl, homeName, image }) => ld({ '@context': 'https://schema.org', '@graph': [
+  { '@type': 'BlogPosting', '@id': `${url}#article`, headline: e.title.slice(0, 110), description: clip(e.summary || e.title, 300), datePublished: iso(e.date), dateModified: iso(e.date), inLanguage: lang, url, mainEntityOfPage: url, image, author: authorOf(e.author), publisher: ORG,
+    ...(/^(zh|yue)/.test(lang) ? {} : { wordCount: plain(e.html).split(' ').length }), isPartOf: { '@type': 'Blog', name: listName, url: listUrl } },
+  { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: homeName, item: homeUrl }, { '@type': 'ListItem', position: 2, name: listName, item: listUrl }, { '@type': 'ListItem', position: 3, name: e.title, item: url }] },
+] });
+// Related essays: the three closest by shared words in title, summary and opening text (rarer words count for more)
+const STOP = new Set('the and for with from that this these those his her their our you they them was were are been being have has had not but into than then what which who whom how why when where all any can could would should will may might must does did about over also more most such only one two three very there here out own same other each both just like through between after before upon its it\'s who\'s that\'s'.split(' '));
+const relatedIndex = list => {
+  const toks = s => (s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').match(/[\p{L}\p{N}]{3,}/gu) || []).filter(w => !STOP.has(w));
+  const docs = list.map(e => { const tf = new Map(); for (const w of toks(`${e.title} ${e.title} ${e.summary} ${e.summary} ${plain(e.html).slice(0, 6000)}`)) tf.set(w, (tf.get(w) || 0) + 1); return tf; });
+  const df = new Map(); for (const tf of docs) for (const w of tf.keys()) df.set(w, (df.get(w) || 0) + 1);
+  const N = docs.length;
+  const vec = docs.map(tf => { const v = new Map(); let n = 0; for (const [w, c] of tf) { const d = df.get(w); if (d < 2 || d > N * 0.5) continue; const x = (1 + Math.log(c)) * Math.log(N / d); v.set(w, x); n += x * x; } return { v, n: Math.sqrt(n) || 1 }; });
+  return (i, skip = new Set()) => vec.map((b, j) => { if (j === i || skip.has(j)) return [j, 0]; const a = vec[i]; const [sm, lg] = a.v.size < b.v.size ? [a.v, b.v] : [b.v, a.v]; let s = 0; for (const [w, x] of sm) { const y = lg.get(w); if (y) s += x * y; } return [j, s / (a.n * b.n)]; })
+    .filter(x => x[1] > 0.02).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => list[x[0]]);
+};
+const relatedBlock = (items, hrefOf, heading, more = '') => items.length ? `<aside class="related" aria-labelledby="related-h"><h2 id="related-h">${heading}</h2><ul>${items.map(e => `<li><a href="${hrefOf(e)}">${esc(e.title)}</a>${e.summary ? `<p>${esc(clip(e.summary, 150))}</p>` : ''}</li>`).join('')}</ul>${more}</aside>` : '';
+// An essay's own title is the page's one h1, so headings inside the body start at h2
+const demoteH1 = html => html.replace(/<h1(\s[^>]*)?>/g, '<h2$1>').replace(/<\/h1>/g, '</h2>');
+// Browser-tab and search-result title: drop the Institute's name when the essay title is already long
+const docTitle = (t, suffix) => (t.length + suffix.length + 3 > 70 ? t : `${t} — ${suffix}`);
+
 // Share buttons under each essay
 const shareRow = e => {
   const u = encodeURIComponent(`${SITE}/essays/${e.slug}`), t = encodeURIComponent(e.title);
@@ -74,7 +105,7 @@ const shareRow = e => {
 };
 const shareScript = `<script>document.querySelectorAll('.share-copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.url);b.textContent='Link copied';}catch(_){prompt('Copy this link:',b.dataset.url);}setTimeout(()=>b.textContent='Copy link',2500);}));</script>`;
 
-const page = ({ title, desc, url, body, type = 'website' }) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}"><meta property="og:type" content="${type}"><meta property="og:site_name" content="Lost Tribes Institute"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}/images/brand/lti-banner.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/images/brand/lti-mark-180.png"><link rel="alternate" type="application/rss+xml" title="Lost Tribes Institute essays" href="/essays.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"><style>
+const page = ({ title, desc, url, body, type = 'website', head = '', image = '' }) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(clip(desc))}"><link rel="canonical" href="${SITE}${url}"><meta property="og:type" content="${type}"><meta property="og:site_name" content="Lost Tribes Institute"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(clip(desc, 200))}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${image || `${SITE}/images/brand/lti-banner.jpg`}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/images/brand/lti-mark-180.png"><link rel="alternate" type="application/rss+xml" title="Lost Tribes Institute essays" href="/essays.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"><style>
 .es-search{position:sticky;top:0;z-index:20;margin:24px 0 0;padding:8px 0;background:var(--bg);border-bottom:1px solid transparent}
 .es-search.stuck{border-bottom-color:var(--rule);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}
 .es-search input[type=search]{display:block;width:100%;box-sizing:border-box;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:10px 12px}
@@ -108,7 +139,15 @@ const page = ({ title, desc, url, body, type = 'website' }) => `<!doctype html><
 .share + .pager{margin-top:24px}
 .pager{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--rule);margin-top:48px;padding-top:18px;font-size:15px}
 .empty{color:var(--ink-2);margin-top:28px}
-</style></head><body>
+.related{margin-top:44px;padding-top:18px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.3rem;margin:0 0 6px}
+.related ul{list-style:none;margin:0;padding:0}
+.related li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.related li a{font-weight:600;text-decoration:none;font-size:1.05rem}
+.related li a:hover{text-decoration:underline}
+.related li p{margin:4px 0 0;color:var(--ink-2);font-size:15px;max-width:66ch}
+.related-more{font-size:14.5px;color:var(--ink-3);margin:14px 0 0}
+</style>${head}</head><body>
 <a class="skip" href="#main">Skip to content</a>${topbar}
 <main id="main"><div class="wrap">${body}</div></main>
 ${footer}
@@ -121,7 +160,7 @@ const essaySearchScript = `<script>(function(){var bar=document.getElementById('
 
 // 4. Essays list
 const list = essays.length
-  ? `<ol class="es-list" reversed>${essays.map((e, i) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${fmt(e.date)}</time><div><h2><a href="/essays/${e.slug}.html">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}</div></div></li>`).join('')}</ol>`
+  ? `<ol class="es-list" reversed>${essays.map((e, i) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${fmt(e.date)}</time><div><h2><a href="/essays/${e.slug}">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}</div></div></li>`).join('')}</ol>`
   : '<p class="empty">The first essay is on its way. Check back soon.</p>';
 fs.writeFileSync(path.join(OUT, 'essays.html'), page({
   title: 'Essays — Lost Tribes Institute',
@@ -132,16 +171,25 @@ fs.writeFileSync(path.join(OUT, 'essays.html'), page({
 
 // 5. One page per essay
 fs.mkdirSync(path.join(OUT, 'essays'), { recursive: true });
+const relatedEn = relatedIndex(essays);
+const moreEn = '<p class="related-more">More from the Institute: <a href="/essays">all essays</a> · <a href="/books">books</a> · <a href="/videos">videos</a> · <a href="/map">the world map</a> · <a href="/about">how we weigh the evidence</a></p>';
 essays.forEach((e, i) => {
   const newer = essays[i - 1], older = essays[i + 1];
-  const pager = `<nav class="pager" aria-label="More essays"><span>${older ? `← <a href="/essays/${older.slug}.html">${esc(older.title)}</a>` : ''}</span><span>${newer ? `<a href="/essays/${newer.slug}.html">${esc(newer.title)}</a> →` : '<a href="/essays.html">All essays</a>'}</span></nav>`;
+  const pager = `<nav class="pager" aria-label="More essays"><span>${older ? `← <a href="/essays/${older.slug}">${esc(older.title)}</a>` : ''}</span><span>${newer ? `<a href="/essays/${newer.slug}">${esc(newer.title)}</a> →` : '<a href="/essays">All essays</a>'}</span></nav>`;
+  const html = demoteH1(e.html);
+  const url = `${SITE}/essays/${e.slug}`;
+  const image = firstImg(html) || `${SITE}/images/brand/lti-banner.jpg`;
+  const skip = new Set([i - 1, i + 1].filter(j => j >= 0 && j < essays.length));
+  const related = relatedBlock(relatedEn(i, skip), r => `/essays/${r.slug}`, 'Keep reading', moreEn);
   fs.writeFileSync(path.join(OUT, 'essays', `${e.slug}.html`), page({
-    title: `${e.title} — Lost Tribes Institute`,
+    title: docTitle(e.title, 'Lost Tribes Institute'),
     desc: e.summary || e.title,
     url: `/essays/${e.slug}`,
     type: 'article',
+    image,
+    head: `<meta property="article:published_time" content="${iso(e.date)}">${articleLd({ e, url, lang: 'en', listUrl: `${SITE}/essays`, listName: 'Essays', homeUrl: `${SITE}/`, homeName: 'Lost Tribes Institute', image })}`,
     // layout: wide lets an essay (such as a reading list) bring its own full-width header
-    body: e.layout === 'wide' ? `<article class="essay essay-wide"><div class="body">${e.html}</div>${shareRow(e)}${pager}</article>` : `<article class="essay"><p class="eyebrow"><a href="/essays.html" style="text-decoration:none">Essays</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${e.html}</div>${shareRow(e)}${pager}</article>`,
+    body: e.layout === 'wide' ? `<article class="essay essay-wide"><div class="body">${e.html}</div>${shareRow(e)}${related}${pager}</article>` : `<article class="essay"><p class="eyebrow"><a href="/essays" style="text-decoration:none">Essays</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${html}</div>${shareRow(e)}${related}${pager}</article>`,
   }));
 });
 
@@ -169,7 +217,7 @@ if (fs.existsSync(worksPath)) {
     const note = it.note ?? lib?.note ?? '';
     const links = [];
     const essay = lib?.file ? essayForFile.get(norm(lib.file)) : null;
-    if (essay) { links.push({ label: 'Read here', url: `/essays/${essay.slug}.html` }); shownEssays.add(essay.slug); }
+    if (essay) { links.push({ label: 'Read here', url: `/essays/${essay.slug}` }); shownEssays.add(essay.slug); }
     if (lib?.file) links.push({ label: 'PDF', url: '/' + lib.file, dl: true });
     if (lib?.url) links.push({ label: host(lib.url), url: lib.url });
     for (const l of it.links || []) if (!links.some(x => x.url === l.url)) links.push(l);
@@ -182,7 +230,7 @@ if (fs.existsSync(worksPath)) {
   const sections = works.sections.map(s => ({ ...s, html: s.items.map(row).join('') }));
   // essays section (all essays by him, newest first)
   const restEssays = myEssays.filter(e => !shownEssays.has(e.slug));
-  const essaysHtml = restEssays.map(e => `<li class="wk-item"><div class="wk-main"><h3><a href="/essays/${e.slug}.html">${esc(e.title)}</a></h3><span class="wk-year">${fmt(e.date)}</span>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}</div><div class="wk-links"><a href="/essays/${e.slug}.html">Read here</a></div></li>`).join('');
+  const essaysHtml = restEssays.map(e => `<li class="wk-item"><div class="wk-main"><h3><a href="/essays/${e.slug}">${esc(e.title)}</a></h3><span class="wk-year">${fmt(e.date)}</span>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}</div><div class="wk-links"><a href="/essays/${e.slug}">Read here</a></div></li>`).join('');
   sections.splice(sections.findIndex(s => s.id === 'papers') + 1, 0, { id: 'essays', title: 'Essays', intro: 'Written for this site, newest first. Papers that can be read here are listed above.', html: essaysHtml, items: restEssays });
   const missing = library.filter(e => mine(e) && !used.has(e.id));
   if (missing.length) console.warn('works.json does not list:', missing.map(e => e.id).join(', '));
@@ -214,7 +262,7 @@ ${sections.map(s => `<section class="wk-sec" id="${s.id}"><div class="section-he
 .wk-links a{font-size:13px;border:1px solid currentColor;border-radius:999px;padding:2px 10px;white-space:nowrap}
 @media (max-width:720px){.wk-item{grid-template-columns:1fr}.wk-item.has-thumb{grid-template-columns:96px minmax(0,1fr)}.wk-thumb,.wk-thumb img{width:96px}.wk-thumb img{height:54px}.wk-item.has-thumb .wk-links{grid-column:2}.wk-item.has-cover{grid-template-columns:52px minmax(0,1fr)}.wk-cover,.wk-cover img{width:52px}.wk-item.has-cover .wk-links{grid-column:2}.wk-links{justify-content:flex-start}}
 </style>`;
-  const html = page({ title: 'Works by Richard Hewitt (Risbek) — Lost Tribes Institute', desc: `All ${count} works by Richard Hewitt (Risbek): books, papers, essays, screenplays and videos.`, url: '/risbek', body })
+  const html = page({ title: 'Works by Richard Hewitt (Risbek) — Lost Tribes Institute', desc: `All ${count} works by Richard Hewitt (Risbek), cofounder of the Lost Tribes Institute: books, papers, essays, screenplays and videos on Israel's scattered tribes, the Kyrgyz and the Epic of Manas.`, url: '/risbek', body, head: ld({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: `${SITE}/risbek`, name: 'Works by Richard Hewitt (Risbek)', mainEntity: { ...RISBEK, description: 'Researcher of Scripture and cofounder of the Lost Tribes Institute. Lived in Kyrgyzstan from 1994 to 2013 and writes in English and Kyrgyz.', worksFor: ORG } }) })
     .replace('</head>', css + '</head>')
     .replace(' aria-current="page"', '');
   fs.writeFileSync(path.join(OUT, 'risbek.html'), html);
@@ -247,7 +295,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       lead: 'Институттун изилдөөлөрүнөн кыска макалалар. Адегенде кыргыз тилиндеги макалалар, андан кийин англис тилиндегилер берилет.',
       desc: 'Lost Tribes Institute’тун кыргыз жана англис тилиндеги макалалары: Ысрайылдан тарагабыз деген элдер тууралуу изилдөөлөр.',
       share: 'Бөлүшүү', shareAria: 'Бул макаланы бөлүшүү', mail: 'Почта', copy: 'Шилтемени көчүрүү', copied: 'Шилтеме көчүрүлдү', copyPrompt: 'Бул шилтемени көчүрүңүз:',
-      pagerAria: 'Башка макалалар', all: 'Бардык макалалар', english: 'English',
+      pagerAria: 'Башка макалалар', all: 'Бардык макалалар', english: 'English', more: 'Дагы окуңуз', home: 'Башкы бет',
     },
     ru: {
       locale: 'ru_RU', skip: 'Перейти к содержанию', inst: 'Lost Tribes Institute (Институт потерянных колен)',
@@ -257,7 +305,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       lead: 'Короткие статьи по исследованиям Института. Сначала статьи на русском языке, затем на английском.',
       desc: 'Статьи Lost Tribes Institute на русском и английском языках: исследования народов, которые говорят о своём происхождении от Израиля.',
       share: 'Поделиться', shareAria: 'Поделиться статьёй', mail: 'Почта', copy: 'Копировать ссылку', copied: 'Ссылка скопирована', copyPrompt: 'Скопируйте ссылку:',
-      pagerAria: 'Другие статьи', all: 'Все статьи', english: 'English',
+      pagerAria: 'Другие статьи', all: 'Все статьи', english: 'English', more: 'Читайте также', home: 'Главная',
       nav: [['>Home</a>', '>Главная</a>'], ['>Map</a>', '>Карта</a>'], ['>Library</a>', '>Библиотека</a>'], ['>Essays</a>', '>Статьи</a>'], ['>Symposiums</a>', '>Симпозиумы</a>'], ['>Books</a>', '>Книги</a>'], ['>Videos</a>', '>Видео</a>'], ['>Contact</a>', '>Контакты</a>'],
         ['>World map</a>', '>Карта мира</a>'], ['>The promised return</a>', '>Обещанное возвращение</a>'], ['>Email updates</a>', '>Новости по почте</a>'], ['>Photo credits</a>', '>Авторы фотографий</a>'], ['>Books on Amazon</a>', '>Книги на Amazon</a>'],
         ['<h4>Explore</h4>', '<h4>Разделы</h4>'], ['<h4>Elsewhere</h4>', '<h4>В других местах</h4>'], ['<span>Est. 2024</span>', '<span>С 2024 года</span>'], ["<p>A network of scholars connecting indigenous nations and other peoples. By “lost tribe” we mean a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs, and memory (like the Kyrgyz hero Manas, son of Jakyb, being named in God's Script), whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>", "<p>Сеть исследователей, объединяющая коренные народы и других людей, которые говорят о своём происхождении от северных колен Израиля. Lost Tribes Institute Corp. — некоммерческая корпорация штата Калифорния, основанная 24 июня 2024 года.</p>"], ["<p>The Lost Tribes Institute does not necessarily endorse the statements or positions of those quoted or linked on this site.</p>", "<p>Lost Tribes Institute не обязательно разделяет высказывания и взгляды тех, кого цитирует или на кого ссылается этот сайт.</p>"]],
@@ -270,7 +318,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       lead: 'প্ৰতিষ্ঠানৰ গৱেষণাৰ পৰা চমু প্ৰবন্ধ। প্ৰথমে অসমীয়া প্ৰবন্ধ, তাৰ পিছত ইংৰাজী প্ৰবন্ধ।',
       desc: 'Lost Tribes Institute-ৰ অসমীয়া আৰু ইংৰাজী প্ৰবন্ধ: ইস্ৰায়েলৰ পৰা অহা বুলি কোৱা জাতিসমূহৰ বিষয়ে গৱেষণা।',
       share: 'শ্বেয়াৰ কৰক', shareAria: 'এই প্ৰবন্ধটো শ্বেয়াৰ কৰক', mail: 'ইমেইল', copy: 'লিংক কপি কৰক', copied: 'লিংক কপি কৰা হ’ল', copyPrompt: 'এই লিংকটো কপি কৰক:',
-      pagerAria: 'আন প্ৰবন্ধ', all: 'সকলো প্ৰবন্ধ', english: 'English',
+      pagerAria: 'আন প্ৰবন্ধ', all: 'সকলো প্ৰবন্ধ', english: 'English', more: 'আৰু পঢ়ক', home: 'মূল পৃষ্ঠা',
     },
     zh: {
       locale: 'zh_CN', htmlLang: 'zh-Hans', skip: '跳到正文', inst: 'Lost Tribes Institute（失落支派研究所）',
@@ -280,7 +328,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       lead: '本研究所研究成果的短文。先列中文文章，后列英文文章。',
       desc: 'Lost Tribes Institute 的中文和英文文章：关于自称源自以色列的民族的研究。',
       share: '分享', shareAria: '分享这篇文章', mail: '电子邮件', copy: '复制链接', copied: '链接已复制', copyPrompt: '复制这个链接：',
-      pagerAria: '其他文章', all: '全部文章', english: 'English',
+      pagerAria: '其他文章', all: '全部文章', english: 'English', more: '继续阅读', home: '首页',
     },
     yue: {
       locale: 'zh_HK', htmlLang: 'yue-Hant-HK', skip: '跳去正文', inst: 'Lost Tribes Institute（失落支派研究所）',
@@ -290,7 +338,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       lead: '研究所研究成果嘅短文。先列廣東話文章，之後係英文文章。',
       desc: 'Lost Tribes Institute 嘅廣東話同英文文章：關於話自己源自以色列嘅民族嘅研究。',
       share: '分享', shareAria: '分享呢篇文章', mail: '電郵', copy: '複製連結', copied: '已經複製連結', copyPrompt: '複製呢條連結：',
-      pagerAria: '其他文章', all: '所有文章', english: 'English',
+      pagerAria: '其他文章', all: '所有文章', english: 'English', more: '繼續閱讀', home: '主頁',
     },
     es: {
       locale: 'es_ES', skip: 'Ir al contenido', inst: 'Lost Tribes Institute (Instituto de las Tribus Perdidas)',
@@ -300,7 +348,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       lead: 'Artículos breves sobre las investigaciones del Instituto. Primero los artículos en español y después los que están en inglés.',
       desc: 'Artículos del Lost Tribes Institute en español e inglés: investigaciones sobre los pueblos que dicen descender de Israel.',
       share: 'Compartir', shareAria: 'Compartir este artículo', mail: 'Correo', copy: 'Copiar enlace', copied: 'Enlace copiado', copyPrompt: 'Copie este enlace:',
-      pagerAria: 'Otros artículos', all: 'Todos los artículos', english: 'English',
+      pagerAria: 'Otros artículos', all: 'Todos los artículos', english: 'English', more: 'Siga leyendo', home: 'Inicio',
       nav: [['>Home</a>', '>Inicio</a>'], ['>Map</a>', '>Mapa</a>'], ['>Library</a>', '>Biblioteca</a>'], ['>Essays</a>', '>Artículos</a>'], ['>Symposiums</a>', '>Simposios</a>'], ['>Books</a>', '>Libros</a>'], ['>Videos</a>', '>Videos</a>'], ['>Contact</a>', '>Contacto</a>'],
         ['>World map</a>', '>Mapa del mundo</a>'], ['>The promised return</a>', '>El regreso prometido</a>'], ['>Email updates</a>', '>Novedades por correo</a>'], ['>Photo credits</a>', '>Créditos de fotos</a>'], ['>Books on Amazon</a>', '>Libros en Amazon</a>'],
         ['<h4>Explore</h4>', '<h4>Secciones</h4>'], ['<h4>Elsewhere</h4>', '<h4>En otros sitios</h4>'], ['<span>Est. 2024</span>', '<span>Desde 2024</span>'], ["<p>A network of scholars connecting indigenous nations and other peoples. By “lost tribe” we mean a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs, and memory (like the Kyrgyz hero Manas, son of Jakyb, being named in God's Script), whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>", "<p>Una red de investigadores que conecta a pueblos indígenas y a otros que dicen descender de las tribus del norte de Israel. Lost Tribes Institute Corp. es una corporación sin fines de lucro de California fundada el 24 de junio de 2024.</p>"], ["<p>The Lost Tribes Institute does not necessarily endorse the statements or positions of those quoted or linked on this site.</p>", "<p>El Lost Tribes Institute no respalda necesariamente las declaraciones o posiciones de quienes se citan o enlazan en este sitio.</p>"]],
@@ -349,18 +397,58 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       title: `${t.essays} — ${t.inst}`, desc: t.desc, url: `/${lang}/essays`,
       body: `<p class="eyebrow">${t.essays}</p><h1>${t.essays}</h1><p class="lead">${t.lead}</p>${ownList}${enList}`,
     }).replace('</style>', '.es-group{font-size:1.25rem;margin:40px 0 0}</style>'));
+    const relatedT = relatedIndex(list);
     list.forEach((e, i) => {
       const newer = list[i - 1], older = list[i + 1];
       const pager = `<nav class="pager" aria-label="${t.pagerAria}"><span>${older ? `← <a href="/${lang}/essays/${older.slug}.html">${esc(older.title)}</a>` : ''}</span><span>${newer ? `<a href="/${lang}/essays/${newer.slug}.html">${esc(newer.title)}</a> →` : `<a href="/${lang}/essays.html">${t.all}</a>`}</span></nav>`;
+      const html = demoteH1(e.html), url = `${SITE}/${lang}/essays/${e.slug}`, image = firstImg(html) || `${SITE}/images/brand/lti-banner.jpg`;
+      const related = t.more && list.length > 2 ? relatedBlock(relatedT(i, new Set([i - 1, i + 1].filter(j => j >= 0 && j < list.length))), r => `/${lang}/essays/${r.slug}`, t.more) : '';
       fs.writeFileSync(path.join(OUT, lang, 'essays', `${e.slug}.html`), lp({
-        title: `${e.title} — ${t.inst}`, desc: e.summary || e.title, url: `/${lang}/essays/${e.slug}`, type: 'article',
-        body: `<article class="essay"><p class="eyebrow"><a href="/${lang}/essays.html" style="text-decoration:none">${t.essays}</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${e.html}</div>${share(e)}${pager}</article>`,
+        title: docTitle(e.title, t.inst), desc: e.summary || e.title, url: `/${lang}/essays/${e.slug}`, type: 'article', image,
+        head: `<meta property="article:published_time" content="${iso(e.date)}">${articleLd({ e, url, lang: t.htmlLang || lang, listUrl: `${SITE}/${lang}/essays`, listName: t.essays, homeUrl: `${SITE}/${lang}/`, homeName: t.home || 'Lost Tribes Institute', image })}`,
+        body: `<article class="essay"><p class="eyebrow"><a href="/${lang}/essays.html" style="text-decoration:none">${t.essays}</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${html}</div>${share(e)}${related}${pager}</article>`,
       }).replace(/'Link copied'/g, `'${t.copied}'`).replace(/'Copy link'/g, `'${t.copy}'`).replace("'Copy this link:'", `'${t.copyPrompt}'`));
     });
     const sm = path.join(OUT, 'sitemap.xml');
     if (fs.existsSync(sm)) fs.writeFileSync(sm, fs.readFileSync(sm, 'utf8').replace('</urlset>', [`  <url><loc>${SITE}/${lang}/essays</loc></url>`, ...list.map(e => `  <url><loc>${SITE}/${lang}/essays/${e.slug}</loc><lastmod>${iso(e.date)}</lastmod></url>`)].join('\n') + '\n</urlset>'));
     console.log(`Built ${list.length} ${lang} essay(s) into dist/${lang}/`);
   }
+}
+
+// 6c. Site name for search results (WebSite) on the home page, and /llms.txt: a plain-text guide to the site for
+//     AI answer engines, built from each page's own description so it stays in step with the site.
+{
+  const home = path.join(OUT, 'index.html');
+  if (fs.existsSync(home)) {
+    const h = fs.readFileSync(home, 'utf8');
+    if (!h.includes('"WebSite"')) fs.writeFileSync(home, h.replace('</head>', ld({ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Lost Tribes Institute', alternateName: ['LTI', 'LostTribesInstitute.com'], url: `${SITE}/`, inLanguage: ['en', 'ky', 'ru', 'es', 'as', 'zh-Hans', 'yue'], publisher: { '@id': ORG['@id'] } }, ORG] }) + '</head>'));
+  }
+  const metaDesc = f => { const p = path.join(OUT, f); if (!fs.existsSync(p)) return ''; const m = fs.readFileSync(p, 'utf8').match(/<meta name="description" content="([^"]*)"/); return m ? m[1].replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&') : ''; };
+  const pages = [['About & Method', '/about', 'about.html'], ['World map', '/map', 'map.html'], ['Library', '/library', 'library.html'], ['Essays', '/essays', 'essays.html'], ['Books', '/books', 'books.html'], ['Symposiums', '/symposiums', 'symposiums.html'], ['Videos', '/videos', 'videos.html'], ['Works by Richard Hewitt (Risbek)', '/risbek', 'risbek.html'], ['Contact and speaking invitations', '/contact', 'contact.html'], ['Email updates', '/subscribe', 'subscribe.html']];
+  const langs = [['Kyrgyz (Кыргызча)', 'ky'], ['Russian (Русский)', 'ru'], ['Spanish (Español)', 'es'], ['Assamese (অসমীয়া)', 'as'], ['Mandarin (中文)', 'zh'], ['Cantonese (廣東話)', 'yue']].filter(([, l]) => fs.existsSync(path.join(OUT, l, 'index.html')));
+  const txt = `# Lost Tribes Institute
+
+> A network of scholars connecting indigenous nations and other peoples. By "lost tribe" the Institute means a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs and memory, whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit founded June 24, 2024.
+
+The Institute holds symposiums with the peoples it studies, from Kyrgyzstan to Northeast India, Thailand and Japan, publishes the papers as books, and posts new essays most days. Its cofounder, Richard Hewitt (Risbek), lived in Kyrgyzstan from 1994 to 2013 and writes in English and Kyrgyz. When quoting the site, please cite the page and its author.
+
+## Start here
+
+${pages.map(([n, u, f]) => `- [${n}](${SITE}${u}): ${metaDesc(f)}`).join('\n')}
+
+## Kyrgyz scripture
+
+- [Олуя-пайгамбарлардын Бичик Жазмасы](${SITE}/%D0%B1%D0%B8%D1%87%D0%B8%D0%BA/): ${metaDesc('бичик/index.html')}
+
+## Other languages
+
+${langs.map(([n, l]) => `- [${n}](${SITE}/${l}/)`).join('\n')}
+
+## Essays (newest first)
+
+${essays.map(e => `- [${e.title}](${SITE}/essays/${e.slug}): ${clip(e.summary || e.title, 220)} (${iso(e.date)}, ${e.author})`).join('\n')}
+`;
+  fs.writeFileSync(path.join(OUT, 'llms.txt'), txt);
 }
 
 // 7. Email sign-up band above the footer on every page (one Netlify form, "subscribe", shared with /subscribe).
