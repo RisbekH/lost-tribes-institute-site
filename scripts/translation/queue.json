@@ -95,18 +95,31 @@
       "2026-12-20-kyrgyzdar-jana-amerikanyn-tupku-elderi": "2026-12-20-kyrgyzdar-jana-amerikanyn-tupku-elderi",
       "2026-11-07-james-adair-and-the-israelite-cherokee-comparison": "2026-12-20-jeyms-ader-jana-cheroki",
       "2026-11-24-the-dine-the-long-walk-home": "2026-12-21-dine-jana-uygo-kaytkan-uzak-jol",
-      "2026-12-16-like-the-israelites-waiting-black-elk-and-the-spirit-dance": "2026-12-22-ysrayyldyktarday-kutup-kara-bugu"
+      "2026-12-16-like-the-israelites-waiting-black-elk-and-the-spirit-dance": "2026-12-22-ysrayyldyktarday-kutup-kara-bugu",
+      "2026-12-17-naive-to-his-interviewers-how-academia-turned-against-scattered-israel-in-america": "2026-12-23-ilimiy-choyro-amerikany-ysrayyl-bayanyna-karshy-koydu"
     },
     "ru": {
       "2026-12-20-kyrgyzdar-jana-amerikanyn-tupku-elderi": "2026-12-20-kyrgyzy-i-korennye-narody-ameriki",
       "2026-11-07-james-adair-and-the-israelite-cherokee-comparison": "2026-12-21-dzheyms-ader-i-cheroki",
-      "2026-11-24-the-dine-the-long-walk-home": "2026-12-22-dine-i-dolgiy-put-domoy"
+      "2026-11-24-the-dine-the-long-walk-home": "2026-12-22-dine-i-dolgiy-put-domoy",
+      "2026-12-16-like-the-israelites-waiting-black-elk-and-the-spirit-dance": "2026-12-23-kak-izrailtyane-v-ozhidanii-chyornyy-los"
     },
     "es": {
       "2026-12-20-kyrgyzdar-jana-amerikanyn-tupku-elderi": "2026-12-20-los-kirguises-y-los-pueblos-indigenas-de-america",
       "2026-11-07-james-adair-and-the-israelite-cherokee-comparison": "2026-12-21-james-adair-y-los-cheroquis",
-      "2026-11-24-the-dine-the-long-walk-home": "2026-12-22-los-dine-y-la-larga-caminata-a-casa"
+      "2026-11-24-the-dine-the-long-walk-home": "2026-12-22-los-dine-y-la-larga-caminata-a-casa",
+      "2026-12-16-like-the-israelites-waiting-black-elk-and-the-spirit-dance": "2026-12-23-como-los-israelitas-esperando-alce-negro"
+    },
+    "as": {
+      "2026-10-15-analysis-of-the-mikir-israeli-claim": "2026-12-23-mikir-israeli-dabir-bisleshan"
+    },
+    "zh": {
+      "2026-11-20-kaifeng-the-people-who-kept-jacobs-limp": "2026-12-23-kaifeng-jizhu-yage-quetui-de-ren"
+    },
+    "yue": {
+      "2026-11-20-kaifeng-the-people-who-kept-jacobs-limp": "2026-12-23-hoifung-geizyu-ngaagok-baigeok-ge-jan"
     }
   },
-  "pending_publish": {}
+  "pending_publish": {},
+  "note_new_languages": "as, zh and yue are translated in separate daily batches (Dec 23 2026 to Jan 3 2027), not by the daily ky/ru/es run. Their 'done' lists are kept here so batches don't repeat an essay."
 }
