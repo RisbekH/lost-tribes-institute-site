@@ -4,8 +4,8 @@
   const nav = document.querySelector('.topbar .nav');
   if (!bar || !nav || bar.querySelector('.nav-toggle')) return;
 
-  const labels = { en: 'Menu', ky: 'Меню', ru: 'Меню', es: 'Menú' };
-  const lang = (document.documentElement.lang || 'en').slice(0, 2);
+  const labels = { en: 'Menu', ky: 'Меню', ru: 'Меню', es: 'Menú', as: 'মেনু', mjw: 'Menu', zh: '菜单', yue: '選單' };
+  const lang = (document.documentElement.lang || 'en').split('-')[0];
   const menuLabel = labels[lang] || labels.en;
 
   if (!nav.id) nav.id = 'site-nav';

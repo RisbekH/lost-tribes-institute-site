@@ -10,6 +10,7 @@ SHELL = [
     ('<a class="skip" href="#main">Skip to content</a>', '<a class="skip" href="#main">Мазмунга өтүү</a>'),
     ('<span>Est. 2024</span>', '<span>2024-жылдан бери</span>'),
     ('>Home</a>', '>Башкы бет</a>'),
+    ('>About</a><a', '>Биз жөнүндө</a><a'),
     ('>Map</a><a', '>Карта</a><a'),
     ('>Library</a><a', '>Китепкана</a><a'),
     ('>Essays</a><a', '>Макалалар</a><a'),
@@ -80,6 +81,4 @@ def head(html, path_en, path_ky, title, desc):
 
 def load(name):
     html = open(name, encoding='utf-8').read()
-    html = re.sub(r'<a class="lang"[^>]*>[^<]*</a>', '', html)
-    html = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', html)
-    return html
+    return langmenu.strip(html)
