@@ -262,6 +262,36 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
         ['>World map</a>', '>Карта мира</a>'], ['>The promised return</a>', '>Обещанное возвращение</a>'], ['>Email updates</a>', '>Новости по почте</a>'], ['>Photo credits</a>', '>Авторы фотографий</a>'], ['>Books on Amazon</a>', '>Книги на Amazon</a>'],
         ['<h4>Explore</h4>', '<h4>Разделы</h4>'], ['<h4>Elsewhere</h4>', '<h4>В других местах</h4>'], ['<span>Est. 2024</span>', '<span>С 2024 года</span>'], ["<p>A network of scholars connecting indigenous nations and other peoples. By “lost tribe” we mean a people whose national identity was shaped from within by a seed of scattered Israel, carried in its names, customs, and memory (like the Kyrgyz hero Manas, son of Jakyb, being named in God's Script), whether or not most of its ancestors came from Israel. Lost Tribes Institute Corp. is a California nonprofit corporation founded June 24, 2024.</p>", "<p>Сеть исследователей, объединяющая коренные народы и других людей, которые говорят о своём происхождении от северных колен Израиля. Lost Tribes Institute Corp. — некоммерческая корпорация штата Калифорния, основанная 24 июня 2024 года.</p>"], ["<p>The Lost Tribes Institute does not necessarily endorse the statements or positions of those quoted or linked on this site.</p>", "<p>Lost Tribes Institute не обязательно разделяет высказывания и взгляды тех, кого цитирует или на кого ссылается этот сайт.</p>"]],
     },
+    as: {
+      locale: 'as_IN', skip: 'মূল লেখালৈ যাওক', inst: 'Lost Tribes Institute (হেৰুৱা ফৈদসমূহৰ প্ৰতিষ্ঠান)',
+      months: ['জানুৱাৰী', 'ফেব্ৰুৱাৰী', 'মাৰ্চ', 'এপ্ৰিল', 'মে’', 'জুন', 'জুলাই', 'আগষ্ট', 'ছেপ্তেম্বৰ', 'অক্টোবৰ', 'নৱেম্বৰ', 'ডিচেম্বৰ'],
+      fmt: (d, M) => { const n = x => String(x).replace(/\d/g, c => '০১২৩৪৫৬৭৮৯'[c]); return `${n(d.getUTCDate())} ${M[d.getUTCMonth()]}, ${n(d.getUTCFullYear())}`; },
+      essays: 'প্ৰবন্ধ', own: 'অসমীয়া প্ৰবন্ধ', en: 'ইংৰাজী প্ৰবন্ধ', enNote: ' · ইংৰাজীত',
+      lead: 'প্ৰতিষ্ঠানৰ গৱেষণাৰ পৰা চমু প্ৰবন্ধ। প্ৰথমে অসমীয়া প্ৰবন্ধ, তাৰ পিছত ইংৰাজী প্ৰবন্ধ।',
+      desc: 'Lost Tribes Institute-ৰ অসমীয়া আৰু ইংৰাজী প্ৰবন্ধ: ইস্ৰায়েলৰ পৰা অহা বুলি কোৱা জাতিসমূহৰ বিষয়ে গৱেষণা।',
+      share: 'শ্বেয়াৰ কৰক', shareAria: 'এই প্ৰবন্ধটো শ্বেয়াৰ কৰক', mail: 'ইমেইল', copy: 'লিংক কপি কৰক', copied: 'লিংক কপি কৰা হ’ল', copyPrompt: 'এই লিংকটো কপি কৰক:',
+      pagerAria: 'আন প্ৰবন্ধ', all: 'সকলো প্ৰবন্ধ', english: 'English',
+    },
+    zh: {
+      locale: 'zh_CN', htmlLang: 'zh-Hans', skip: '跳到正文', inst: 'Lost Tribes Institute（失落支派研究所）',
+      months: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+      fmt: (d, M) => `${d.getUTCFullYear()}年${M[d.getUTCMonth()]}月${d.getUTCDate()}日`,
+      essays: '文章', own: '中文文章', en: '英文文章', enNote: ' · 英文',
+      lead: '本研究所研究成果的短文。先列中文文章，后列英文文章。',
+      desc: 'Lost Tribes Institute 的中文和英文文章：关于自称源自以色列的民族的研究。',
+      share: '分享', shareAria: '分享这篇文章', mail: '电子邮件', copy: '复制链接', copied: '链接已复制', copyPrompt: '复制这个链接：',
+      pagerAria: '其他文章', all: '全部文章', english: 'English',
+    },
+    yue: {
+      locale: 'zh_HK', htmlLang: 'yue-Hant-HK', skip: '跳去正文', inst: 'Lost Tribes Institute（失落支派研究所）',
+      months: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+      fmt: (d, M) => `${d.getUTCFullYear()}年${M[d.getUTCMonth()]}月${d.getUTCDate()}日`,
+      essays: '文章', own: '廣東話文章', en: '英文文章', enNote: ' · 英文',
+      lead: '研究所研究成果嘅短文。先列廣東話文章，之後係英文文章。',
+      desc: 'Lost Tribes Institute 嘅廣東話同英文文章：關於話自己源自以色列嘅民族嘅研究。',
+      share: '分享', shareAria: '分享呢篇文章', mail: '電郵', copy: '複製連結', copied: '已經複製連結', copyPrompt: '複製呢條連結：',
+      pagerAria: '其他文章', all: '所有文章', english: 'English',
+    },
     es: {
       locale: 'es_ES', skip: 'Ir al contenido', inst: 'Lost Tribes Institute (Instituto de las Tribus Perdidas)',
       months: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
@@ -289,7 +319,9 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       top = relAbs(src.match(/<div class="topbar">[\s\S]*?<\/nav><\/div><\/div>/)[0], lang);
       foot = relAbs(src.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0], lang);
       // Language links point to the essays list in each language
-      top = top.replace(/<a class="lang" href="(\/(?:ky\/|ru\/|es\/)?)"/g, '<a class="lang" href="$1essays.html"');
+      // (only for languages that have an essays list; others keep their home page link)
+      const withList = new RegExp(`<a class="lang" href="(\\/(?:(?:${Object.keys(L).join('|')})\\/)?)"`, 'g');
+      top = top.replace(withList, '<a class="lang" href="$1essays.html"');
     } else if (t.nav && list.length) {
       // Fallback while a language has no home page yet: translate the English menu word by word
       top = topbar.replace(/<a class="lang"[^>]*>[^<]*<\/a>/g, '').replace(/ aria-current="page"/g, ''); foot = footer;
@@ -300,7 +332,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
     top = top.replace(' aria-current="page"', '').replace(`<a href="/${lang}/essays.html">`, `<a href="/${lang}/essays.html" aria-current="page">`);
     const fmt = d => t.fmt(d, t.months);
     const lp = o => page(o)
-      .replace('<html lang="en">', `<html lang="${lang}">`)
+      .replace('<html lang="en">', `<html lang="${t.htmlLang || lang}">`)
       .replace('<meta property="og:type"', `<meta property="og:locale" content="${t.locale}"><meta property="og:type"`)
       .replace('>Skip to content</a>', `>${t.skip}</a>`)
       .replace(topbar, top)
@@ -343,7 +375,7 @@ const addBand = d => {
     const html = fs.readFileSync(f, 'utf8');
     if (!html.includes('<footer class="foot">') || html.includes('class="sub-band"')) continue;
     // The email list is English-only for now, so the translated pages carry no sign-up band.
-    if (/^(ky|ru|es)\//.test(path.relative(OUT, f).replace(/\\/g, '/'))) continue;
+    if (/^(ky|ru|es|as|mjw|zh|yue)\//.test(path.relative(OUT, f).replace(/\\/g, '/'))) continue;
     const rel = '/' + path.relative(OUT, f).replace(/\\/g, '/').replace(/\.html$/, '').replace(/^index$/, '');
     fs.writeFileSync(f, html.replace('<footer class="foot">', band(rel) + '<footer class="foot">').replace('</body>', '<script src="/assets/subscribe.js" defer></script>\n</body>'));
   }

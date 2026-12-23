@@ -90,3 +90,5 @@ So the run must check its own work carefully before it publishes.
 
 ## Main pages in other languages
 The home, contact, symposiums, thanks and books pages exist in Kyrgyz (`ky/`, made by `scripts/ky/*.py`) and in Russian and Spanish (`ru/`, `es/`, made by `python3 scripts/i18n/build_ru_es.py`, text in `scripts/i18n/ru_es_text.py`). The language menu on every page comes from `scripts/i18n/langmenu.py`. These daily runs do not rebuild those pages; they only add essays.
+
+Since Dec 22, 2026 the site also has home pages in Assamese (`as/`), Mandarin in Simplified characters (`zh/`) and Cantonese in Traditional characters with Hong Kong usage (`yue/`), made by `python3 scripts/i18n/build_more.py` from `scripts/i18n/more_text.py`. Karbi (`mjw/`) has a placeholder: the English home page with a note, kept out of search results until Karbi readers check a translation. The language menu is a drop-down; after changing `langmenu.py`, rerun `en_menu.py`, `build_ru_es.py`, `build_more.py` and `scripts/ky/*.py`. Essays in these four languages are added in separate batches, not by the daily run.
