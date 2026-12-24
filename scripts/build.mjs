@@ -402,7 +402,8 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
     list.forEach((e, i) => {
       const newer = list[i - 1], older = list[i + 1];
       const pager = `<nav class="pager" aria-label="${t.pagerAria}"><span>${older ? `← <a href="/${lang}/essays/${older.slug}.html">${esc(older.title)}</a>` : ''}</span><span>${newer ? `<a href="/${lang}/essays/${newer.slug}.html">${esc(newer.title)}</a> →` : `<a href="/${lang}/essays.html">${t.all}</a>`}</span></nav>`;
-      const html = demoteH1(e.html), url = `${SITE}/${lang}/essays/${e.slug}`, image = firstImg(html) || `${SITE}/images/brand/lti-banner.jpg`;
+      const NOTES = { ky: 'Эскертүүлөр', ru: 'Примечания', es: 'Notas', as: 'টোকা', zh: '注释', yue: '註釋' };
+      const html = demoteH1(e.html).replace(/(<h2 id="footnote-label"[^>]*>)Notes(<\/h2>)/, `$1${NOTES[lang] || 'Notes'}$2`), url = `${SITE}/${lang}/essays/${e.slug}`, image = firstImg(html) || `${SITE}/images/brand/lti-banner.jpg`;
       const related = t.more && list.length > 2 ? relatedBlock(relatedT(i, new Set([i - 1, i + 1].filter(j => j >= 0 && j < list.length))), r => `/${lang}/essays/${r.slug}`, t.more) : '';
       fs.writeFileSync(path.join(OUT, lang, 'essays', `${e.slug}.html`), lp({
         title: docTitle(e.title, t.inst), desc: e.summary || e.title, url: `/${lang}/essays/${e.slug}`, type: 'article', image,
