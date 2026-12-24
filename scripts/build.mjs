@@ -478,7 +478,7 @@ ${essays.map(e => `- [${e.title}](${SITE}/essays/${e.slug}): ${clip(e.summary ||
     if (terms.length) fs.writeFileSync(ap, h.replace('</head>', ld({ '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Key terms of the Lost Tribes Institute', url: `${SITE}/about#terms`, publisher: { '@id': ORG['@id'] }, hasDefinedTerm: terms }) + '</head>'));
   }
   const ep = path.join(ROOT, 'assets', 'entries.json'), hp = path.join(OUT, 'index.html');
-  if (fs.existsSync(ep) && fs.existsSync(hp)) { const n = JSON.parse(fs.readFileSync(ep, 'utf8')).length; fs.writeFileSync(hp, fs.readFileSync(hp, 'utf8').replace(/world map of \d+ claims/g, `world map of ${n} claims`)); }
+  if (fs.existsSync(ep) && fs.existsSync(hp)) { const n = JSON.parse(fs.readFileSync(ep, 'utf8')).length; fs.writeFileSync(hp, fs.readFileSync(hp, 'utf8').replace(/world map of \d+ claims/g, `world map of ${n} claims`).replace(/<b>\d+<\/b><span>ethnic claims mapped<\/span>/, `<b>${n}</b><span>ethnic claims mapped</span>`)); }
   let shallow = true;
   try { shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { cwd: ROOT }).toString().trim() !== 'false'; } catch { }
   const sm = path.join(OUT, 'sitemap.xml');
