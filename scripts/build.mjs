@@ -2,6 +2,7 @@
 // essay in content/essays/*.md into its own page plus the Essays list
 // (newest first). Netlify runs this on every change pushed to GitHub.
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { marked } from 'marked';
 import markedFootnote from 'marked-footnote';
@@ -449,6 +450,47 @@ ${langs.map(([n, l]) => `- [${n}](${SITE}/${l}/)`).join('\n')}
 ${essays.map(e => `- [${e.title}](${SITE}/essays/${e.slug}): ${clip(e.summary || e.title, 220)} (${iso(e.date)}, ${e.author})`).join('\n')}
 `;
   fs.writeFileSync(path.join(OUT, 'llms.txt'), txt);
+}
+
+// 6d. Books page: book data for search and AI answers, taken from the page's own cards.
+//     About page: its Key terms as a glossary (DefinedTermSet). Home page: the map's count of peoples kept in step.
+//     Sitemap: hand-made pages get the date they last changed in git.
+{
+  const dec = s => s.replace(/<[^>]+>/g, '').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const absU = u => (/^https?:/.test(u) ? u : SITE + (u.startsWith('/') ? '' : '/') + u);
+  const PEOPLE = ['Margot Crossing', 'Howard Ha-Sung Chung', 'Mikkel S. Kragh', 'Arimasa Kubo', 'Susanne Ratcliffe'];
+  const bp = path.join(OUT, 'books.html');
+  if (fs.existsSync(bp)) {
+    const h = fs.readFileSync(bp, 'utf8');
+    const books = [...h.matchAll(/<article class="card book[^"]*">([\s\S]*?)<\/article>/g)].map(([, c]) => {
+      const t = c.match(/<h3([^>]*)><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a><\/h3>/); if (!t) return null;
+      const img = c.match(/<img src="([^"]+)"/), kick = c.match(/<span class="kicker">([^<]+)<\/span>/), meta = c.match(/<span class="meta">([\s\S]*?)<\/span>/), desc = c.match(/<p>([\s\S]*?)<\/p>/), lang = t[1].match(/lang="([^"]+)"/);
+      const who = kick && PEOPLE.find(n => dec(kick[1]) === n);
+      return { '@type': 'Book', name: dec(t[3]), url: absU(t[2].replace(/&amp;/g, '&')), ...(img ? { image: absU(img[1]) } : {}), ...(meta ? { alternativeHeadline: dec(meta[1]) } : {}), ...(desc ? { description: clip(dec(desc[1]), 300) } : {}), ...(lang ? { inLanguage: lang[1] } : {}), ...(who ? { author: { '@type': 'Person', name: who } } : {}) };
+    }).filter(Boolean);
+    if (books.length) fs.writeFileSync(bp, h.replace('</head>', ld({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Books from the Lost Tribes Institute', url: `${SITE}/books`, numberOfItems: books.length, itemListElement: books.map((b, i) => ({ '@type': 'ListItem', position: i + 1, item: b })) }) + '</head>'));
+  }
+  const ap = path.join(OUT, 'about.html');
+  if (fs.existsSync(ap)) {
+    const h = fs.readFileSync(ap, 'utf8');
+    const dl = h.match(/<dl class="terms">([\s\S]*?)<\/dl>/);
+    const terms = dl ? [...dl[1].matchAll(/<dt id="([^"]+)">([\s\S]*?)<\/dt>\s*<dd>([\s\S]*?)<\/dd>/g)].map(([, id, n, d]) => ({ '@type': 'DefinedTerm', '@id': `${SITE}/about#${id}`, name: dec(n), description: dec(d), url: `${SITE}/about#${id}` })) : [];
+    if (terms.length) fs.writeFileSync(ap, h.replace('</head>', ld({ '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Key terms of the Lost Tribes Institute', url: `${SITE}/about#terms`, publisher: { '@id': ORG['@id'] }, hasDefinedTerm: terms }) + '</head>'));
+  }
+  const ep = path.join(ROOT, 'assets', 'entries.json'), hp = path.join(OUT, 'index.html');
+  if (fs.existsSync(ep) && fs.existsSync(hp)) { const n = JSON.parse(fs.readFileSync(ep, 'utf8')).length; fs.writeFileSync(hp, fs.readFileSync(hp, 'utf8').replace(/world map of \d+ claims/g, `world map of ${n} claims`)); }
+  let shallow = true;
+  try { shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { cwd: ROOT }).toString().trim() !== 'false'; } catch { }
+  const sm = path.join(OUT, 'sitemap.xml');
+  if (!shallow && fs.existsSync(sm)) {
+    const when = f => { try { return execFileSync('git', ['log', '-1', '--format=%cs', '--', f], { cwd: ROOT }).toString().trim(); } catch { return ''; } };
+    fs.writeFileSync(sm, fs.readFileSync(sm, 'utf8').replace(/<url><loc>([^<]+)<\/loc>(?:<lastmod>[^<]*<\/lastmod>)?<\/url>/g, (all, loc) => {
+      let rel; try { rel = decodeURIComponent(loc.replace(SITE, '')).replace(/^\//, ''); } catch { return all; }
+      const file = rel === '' ? 'index.html' : rel.endsWith('/') ? rel + 'index.html' : rel + '.html';
+      if (!fs.existsSync(path.join(ROOT, file))) return all;
+      const d = when(file); return d ? `<url><loc>${loc}</loc><lastmod>${d}</lastmod></url>` : all;
+    }));
+  }
 }
 
 // 7. Email sign-up band above the footer on every page (one Netlify form, "subscribe", shared with /subscribe).
