@@ -8,13 +8,13 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import langmenu
-from more_text import SHELL, INDEX, META
+from more_text import SHELL, INDEX, CONTACT, THANKS, META
 
 SITE = langmenu.SITE
 COL = {'as': 1, 'zh': 2, 'yue': 3}
 LOCALE = {'as': 'as_IN', 'zh': 'zh_CN', 'yue': 'zh_HK', 'mjw': 'en_US'}
 # Pages each language has in its own folder; any other relative link goes back to the English site
-OWN = {'index.html', 'essays.html'}
+OWN = {'index.html', 'essays.html', 'contact.html', 'thanks.html'}
 
 
 def load(name):
@@ -41,8 +41,8 @@ def fix_links(html, own):
     return re.sub(r'(href|src)="(?!https?:|mailto:|#|/|\.\./)([^"]+)"', rel, html)
 
 
-def head(html, lang, title, desc, robots=None):
-    path = langmenu.path(lang, None)
+def head(html, lang, title, desc, robots=None, key='index'):
+    path = langmenu.path(lang, key if lang != 'mjw' else None)
     html = html.replace('<html lang="en">', f'<html lang="{langmenu.html_lang(lang) if lang != "mjw" else "en"}">', 1)
     html = re.sub(r'<title>.*?</title>', f'<title>{title}</title>', html, count=1, flags=re.S)
     for pat, val in [(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{desc}">'),
@@ -54,21 +54,23 @@ def head(html, lang, title, desc, robots=None):
     html = html.replace('<meta property="og:type"', f'<meta property="og:locale" content="{LOCALE[lang]}"><meta property="og:type"', 1)
     if robots:
         html = html.replace('<link rel="canonical"', f'<meta name="robots" content="{robots}"><link rel="canonical"', 1)
-    return langmenu.apply(html, lang, 'index' if langmenu.has(lang, 'index') else None)
+    return langmenu.apply(html, lang, key if langmenu.has(lang, key) else None)
 
 
-def write(lang, html):
+def write(lang, html, key='index'):
     os.makedirs(lang, exist_ok=True)
-    open(f'{lang}/index.html', 'w', encoding='utf-8').write(html)
-    print(f'{lang}/index.html written')
+    open(f'{lang}/{key}.html', 'w', encoding='utf-8').write(html)
+    print(f'{lang}/{key}.html written')
 
 
+PAGE_ROWS = {'index': INDEX, 'contact': CONTACT, 'thanks': THANKS}
 for lang, i in COL.items():
-    html = apply(load('index.html'), INDEX, i, f'{lang}/index')
-    html = apply(html, SHELL, i, f'{lang}/index shell')
-    html = fix_links(html, OWN)
-    title, desc = META['index'][i]
-    write(lang, head(html, lang, title, desc))
+    for key, rows in PAGE_ROWS.items():
+        html = apply(load(f'{key}.html'), rows, i, f'{lang}/{key}')
+        html = apply(html, SHELL, i, f'{lang}/{key} shell')
+        html = fix_links(html, OWN)
+        title, desc = META[key][i]
+        write(lang, head(html, lang, title, desc, key=key), key)
 
 # Karbi: no translation yet. The page is the English home page with a note at the top, kept out of search
 # results (noindex) until Karbi readers have checked a translation.
