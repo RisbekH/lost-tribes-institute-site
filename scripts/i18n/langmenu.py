@@ -22,7 +22,7 @@ HTML = {'zh': 'zh-Hans', 'yue': 'yue-Hant-HK'}
 MAIN = {'index', 'contact', 'symposiums', 'thanks', 'books'}
 # Main pages that exist in each language. A link to a page a language does not have yet goes to that language's home page.
 PAGES = {'en': MAIN, 'ky': MAIN, 'ru': MAIN, 'es': MAIN,
-         'as': {'index', 'contact', 'thanks'}, 'zh': {'index', 'contact', 'thanks'}, 'yue': {'index', 'contact', 'thanks'},
+         'as': {'index', 'contact', 'thanks', 'symposiums', 'books'}, 'zh': {'index', 'contact', 'thanks', 'symposiums', 'books'}, 'yue': {'index', 'contact', 'thanks', 'symposiums', 'books'},
          'mjw': set()}  # Karbi: placeholder page only, no hreflang until a translation is checked
 # Pages that exist in every language, by key; None means the language's home page
 EN_PATH = {'index': '/', 'contact': '/contact', 'symposiums': '/symposiums', 'thanks': '/thanks', 'books': '/books', None: '/'}

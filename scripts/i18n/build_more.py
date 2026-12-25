@@ -8,13 +8,13 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import langmenu
-from more_text import SHELL, INDEX, CONTACT, THANKS, META
+from more_text import SHELL, INDEX, CONTACT, THANKS, SYMPOSIUMS, BOOKS, BOOKS_COMMON, META
 
 SITE = langmenu.SITE
 COL = {'as': 1, 'zh': 2, 'yue': 3}
 LOCALE = {'as': 'as_IN', 'zh': 'zh_CN', 'yue': 'zh_HK', 'mjw': 'en_US'}
 # Pages each language has in its own folder; any other relative link goes back to the English site
-OWN = {'index.html', 'essays.html', 'contact.html', 'thanks.html'}
+OWN = {'index.html', 'essays.html', 'contact.html', 'thanks.html', 'symposiums.html', 'books.html'}
 
 
 def load(name):
@@ -63,10 +63,13 @@ def write(lang, html, key='index'):
     print(f'{lang}/{key}.html written')
 
 
-PAGE_ROWS = {'index': INDEX, 'contact': CONTACT, 'thanks': THANKS}
+PAGE_ROWS = {'index': INDEX, 'contact': CONTACT, 'thanks': THANKS, 'symposiums': SYMPOSIUMS, 'books': BOOKS}
 for lang, i in COL.items():
     for key, rows in PAGE_ROWS.items():
         html = apply(load(f'{key}.html'), rows, i, f'{lang}/{key}')
+        if key == 'books':  # button labels and kickers on the book cards; not every card has every one
+            for r in BOOKS_COMMON:
+                html = html.replace(r[0], r[i])
         html = apply(html, SHELL, i, f'{lang}/{key} shell')
         html = fix_links(html, OWN)
         title, desc = META[key][i]
