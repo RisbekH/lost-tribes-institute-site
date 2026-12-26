@@ -60,6 +60,12 @@ const footer = abs(lib.match(/<footer class="foot">[\s\S]*?<\/footer>/)[0]);
 const fmt = d => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const iso = d => d.toISOString().slice(0, 10);
 
+// Language menu on every essays list: English plus each language that has translated essays, with the number in each
+const ESSAY_LANGS = [['en', 'English', 'en'], ['ky', 'Кыргызча', 'ky'], ['ru', 'Русский', 'ru'], ['es', 'Español', 'es'], ['as', 'অসমীয়া', 'as'], ['zh', '简体中文', 'zh-Hans'], ['yue', '廣東話', 'yue-Hant-HK']];
+const essayCount = l => l === 'en' ? essays.length : transEssays.filter(e => e.lang === l).length;
+const essayLangBar = (current, label) => `<nav class="es-langs" aria-label="${esc(label)}">${ESSAY_LANGS.filter(([l]) => essayCount(l) > 0)
+  .map(([l, name, hl]) => `<a href="${l === 'en' ? '/essays' : `/${l}/essays`}" lang="${hl}" hreflang="${hl === 'yue-Hant-HK' ? 'zh-HK' : hl}"${l === current ? ' aria-current="page"' : ''}>${name} <span>${essayCount(l)}</span></a>`).join('')}</nav>`;
+
 // Search and AI-answer helpers: short meta descriptions, structured data (schema.org JSON-LD) and related-essay links
 const clip = (s, n = 160) => { s = String(s ?? '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; const c = s.slice(0, n - 1); const cut = c.lastIndexOf(' '); return (cut > n * 0.6 ? c.slice(0, cut) : c).replace(/[\s,;:.–—-]+$/, '') + '…'; };
 const ld = obj => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
@@ -107,6 +113,12 @@ const shareRow = e => {
 const shareScript = `<script>document.querySelectorAll('.share-copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.url);b.textContent='Link copied';}catch(_){prompt('Copy this link:',b.dataset.url);}setTimeout(()=>b.textContent='Copy link',2500);}));</script>`;
 
 const page = ({ title, desc, url, body, type = 'website', head = '', image = '' }) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(clip(desc))}"><link rel="canonical" href="${SITE}${url}"><meta property="og:type" content="${type}"><meta property="og:site_name" content="Lost Tribes Institute"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(clip(desc, 200))}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${image || `${SITE}/images/brand/lti-banner.jpg`}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/images/brand/lti-mark-180.png"><link rel="alternate" type="application/rss+xml" title="Lost Tribes Institute essays" href="/essays.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"><style>
+.es-langs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.es-langs a{border:1px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:15px;text-decoration:none;color:var(--ink-2)}
+.es-langs a:hover{border-color:var(--accent);color:var(--accent)}
+.es-langs a[aria-current]{border-color:var(--ink);color:var(--ink);font-weight:600}
+.es-langs span{color:var(--ink-3);font-size:13px;margin-left:2px}
+.es-langs a[aria-current] span{color:var(--ink-2)}
 .es-search{position:sticky;top:0;z-index:20;margin:24px 0 0;padding:8px 0;background:var(--bg);border-bottom:1px solid transparent}
 .es-search.stuck{border-bottom-color:var(--rule);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}
 .es-search input[type=search]{display:block;width:100%;box-sizing:border-box;font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:10px 12px}
@@ -163,12 +175,14 @@ const essaySearchScript = `<script>(function(){var bar=document.getElementById('
 const list = essays.length
   ? `<ol class="es-list" reversed>${essays.map((e, i) => `<li class="es-item${i === 0 ? ' latest' : ''}"><time datetime="${iso(e.date)}">${fmt(e.date)}</time><div><h2><a href="/essays/${e.slug}">${esc(e.title)}</a></h2>${e.summary ? `<p>${esc(e.summary)}</p>` : ''}<div class="by">${esc(e.author)}</div></div></li>`).join('')}</ol>`
   : '<p class="empty">The first essay is on its way. Check back soon.</p>';
-fs.writeFileSync(path.join(OUT, 'essays.html'), page({
+const essaysListHtml = page({
   title: 'Essays — Lost Tribes Institute',
   desc: 'Short essays from the Lost Tribes Institute on peoples who trace their descent to ancient Israel, newest first.',
   url: '/essays',
-  body: `<p class="eyebrow">Essays</p><h1>Essays</h1><p class="lead">Short pieces from the Institute's ongoing research, newest first. <a href="/essays.xml">Follow by RSS</a>.</p>${essays.length ? `<div class="es-search" id="es-search"><input type="search" id="es-q" placeholder="Search essays by title, summary or author" aria-label="Search the essays"></div><p class="es-count" id="es-count" role="status">${essays.length} essays</p>` : ''}${list}${essays.length ? `<p class="empty" id="es-none" hidden>No essays match that search.</p>${essaySearchScript}` : ''}`,
-}));
+  body: `<p class="eyebrow">Essays</p><h1>Essays</h1><p class="lead">Short pieces from the Institute's ongoing research, newest first. <a href="/essays.xml">Follow by RSS</a>.</p>${essayLangBar('en', 'Essays in other languages')}${essays.length ? `<div class="es-search" id="es-search"><input type="search" id="es-q" placeholder="Search essays by title, summary or author" aria-label="Search the essays"></div><p class="es-count" id="es-count" role="status">${essays.length} essays</p>` : ''}${list}${essays.length ? `<p class="empty" id="es-none" hidden>No essays match that search.</p>${essaySearchScript}` : ''}`,
+});
+// The language drop-down on the English essays list points at each language's essays list, where there is one
+fs.writeFileSync(path.join(OUT, 'essays.html'), essaysListHtml.replace(/<a class="lang" href="\/(ky|ru|es|as|zh|yue)\/"/g, (m, l) => essayCount(l) ? `<a class="lang" href="/${l}/essays.html"` : m));
 
 // 5. One page per essay
 fs.mkdirSync(path.join(OUT, 'essays'), { recursive: true });
@@ -396,7 +410,7 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
     fs.mkdirSync(path.join(OUT, lang, 'essays'), { recursive: true });
     fs.writeFileSync(path.join(OUT, lang, 'essays.html'), lp({
       title: `${t.essays} — ${t.inst}`, desc: t.desc, url: `/${lang}/essays`,
-      body: `<p class="eyebrow">${t.essays}</p><h1>${t.essays}</h1><p class="lead">${t.lead}</p>${ownList}${enList}`,
+      body: `<p class="eyebrow">${t.essays}</p><h1>${t.essays}</h1><p class="lead">${t.lead}</p>${essayLangBar(lang, t.essays)}${ownList}${enList}`,
     }).replace('</style>', '.es-group{font-size:1.25rem;margin:40px 0 0}</style>'));
     const relatedT = relatedIndex(list);
     list.forEach((e, i) => {
