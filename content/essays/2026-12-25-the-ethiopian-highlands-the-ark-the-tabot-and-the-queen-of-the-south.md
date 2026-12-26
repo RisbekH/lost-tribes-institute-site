@@ -3,7 +3,7 @@ title: "The Ethiopian Highlands: The Ark, the Tabot and the Queen of the South"
 date: 2026-12-25
 author: Lost Tribes Institute
 summary: "In the highlands of Ethiopia and Eritrea, Orthodox believers circumcise on the eighth day, rest on Saturday and carry a covered copy of the tablets of the law through the streets each January. The Institute reads their Solomonic story beside the Hebrew Bible, and weighs what historians and geneticists say against it."
-draft: true
+draft: false
 ---
 
 It is January, the night before Timkat. In towns across the Ethiopian highlands, priests come out of the sanctuary carrying something on their heads. It is flat, wrapped in heavy cloth, hidden under a canopy of brocade and fringed umbrellas. No one in the crowd will see what is underneath. Drums thump. Horns blow. Men in white sway and sing. The procession walks down to the water, and the people walk with it, wrapped in white shawls, ready to keep watch through the night.
