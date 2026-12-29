@@ -43,9 +43,30 @@ for (const file of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
   const slug = fileSlug.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/['’‘`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   if (slug !== fileSlug) redirects.push(`/essays/${encodeURI(fileSlug)}  /essays/${slug}  301`, `/essays/${encodeURI(fileSlug)}.html  /essays/${slug}  301`);
-  essays.push({ slug, title: String(data.title), date, author: data.author || 'Richard Hewitt (Risbek)', summary: data.summary || '', layout: data.layout || '', lang: data.lang || 'en', html: marked.parse(body) });
+  essays.push({ file: fileSlug, slug, title: String(data.title), date, author: data.author || 'Richard Hewitt (Risbek)', summary: data.summary || '', layout: data.layout || '', lang: data.lang || 'en', html: marked.parse(body) });
 }
 essays.sort((a, b) => b.date - a.date || a.title.localeCompare(b.title));
+// Each essay and its translations, from the translation queue (source file → translated file per language),
+// so every version can point search engines and readers to the others.
+const HREFLANG = { en: 'en', ky: 'ky', ru: 'ru', es: 'es', as: 'as', zh: 'zh-Hans', yue: 'zh-HK' };
+const LANGNAME = { en: 'English', ky: 'Кыргызча', ru: 'Русский', es: 'Español', as: 'অসমীয়া', zh: '中文', yue: '廣東話' };
+const ALSO_IN = { en: 'Also in', ky: 'Башка тилдерде', ru: 'На других языках', es: 'En otros idiomas', as: 'আন ভাষাত', zh: '其他语言', yue: '其他語言' };
+const versions = new Map();
+{
+  const qp = path.join(ROOT, 'scripts', 'translation', 'queue.json');
+  const done = fs.existsSync(qp) ? (JSON.parse(fs.readFileSync(qp, 'utf8')).done || {}) : {};
+  const byFile = new Map(essays.map(e => [e.file, e]));
+  const groups = new Map();
+  for (const tr of Object.values(done)) for (const [src, file] of Object.entries(tr || {})) {
+    if (!byFile.has(src) || !byFile.has(file) || src === file) continue;
+    if (!groups.has(src)) groups.set(src, new Set([byFile.get(src)]));
+    groups.get(src).add(byFile.get(file));
+  }
+  for (const g of groups.values()) { const list = [...g]; if (new Set(list.map(e => e.lang)).size !== list.length) continue; for (const e of list) versions.set(e, list); }
+}
+const hrefOfEssay = e => (e.lang === 'en' ? `/essays/${e.slug}` : `/${e.lang}/essays/${e.slug}`);
+const altLinks = e => { const g = versions.get(e); if (!g) return ''; const en = g.find(x => x.lang === 'en') || g[0]; return g.map(x => `<link rel="alternate" hreflang="${HREFLANG[x.lang] || x.lang}" href="${SITE}${hrefOfEssay(x)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE}${hrefOfEssay(en)}">`; };
+const alsoIn = e => { const g = (versions.get(e) || []).filter(x => x !== e); return g.length ? `<p class="also-in">${ALSO_IN[e.lang] || ALSO_IN.en}: ${g.map(x => `<a href="${hrefOfEssay(x)}" lang="${x.lang}" hreflang="${HREFLANG[x.lang] || x.lang}">${LANGNAME[x.lang] || x.lang}</a>`).join(' · ')}</p>` : ''; };
 // Translated essays (lang: ky, ru or es) get their own pages under /<lang>/essays/ and stay out of the English list, RSS and works page
 const transEssays = essays.filter(e => e.lang !== 'en');
 for (let i = essays.length - 1; i >= 0; i--) if (essays[i].lang !== 'en') essays.splice(i, 1);
@@ -160,6 +181,8 @@ const page = ({ title, desc, url, body, type = 'website', head = '', image = '' 
 .related li a:hover{text-decoration:underline}
 .related li p{margin:4px 0 0;color:var(--ink-2);font-size:15px;max-width:66ch}
 .related-more{font-size:14.5px;color:var(--ink-3);margin:14px 0 0}
+.also-in{font-size:14.5px;color:var(--ink-3);margin:-18px 0 24px}
+.also-in a{margin:0 2px}
 </style>${head}</head><body>
 <a class="skip" href="#main">Skip to content</a>${topbar}
 <main id="main"><div class="wrap">${body}</div></main>
@@ -202,9 +225,9 @@ essays.forEach((e, i) => {
     url: `/essays/${e.slug}`,
     type: 'article',
     image,
-    head: `<meta property="article:published_time" content="${iso(e.date)}">${articleLd({ e, url, lang: 'en', listUrl: `${SITE}/essays`, listName: 'Essays', homeUrl: `${SITE}/`, homeName: 'Lost Tribes Institute', image })}`,
+    head: `<meta property="article:published_time" content="${iso(e.date)}">${altLinks(e)}${articleLd({ e, url, lang: 'en', listUrl: `${SITE}/essays`, listName: 'Essays', homeUrl: `${SITE}/`, homeName: 'Lost Tribes Institute', image })}`,
     // layout: wide lets an essay (such as a reading list) bring its own full-width header
-    body: e.layout === 'wide' ? `<article class="essay essay-wide"><div class="body">${e.html}</div>${shareRow(e)}${related}${pager}</article>` : `<article class="essay"><p class="eyebrow"><a href="/essays" style="text-decoration:none">Essays</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${html}</div>${shareRow(e)}${related}${pager}</article>`,
+    body: e.layout === 'wide' ? `<article class="essay essay-wide"><div class="body">${e.html}</div>${shareRow(e)}${related}${pager}</article>` : `<article class="essay"><p class="eyebrow"><a href="/essays" style="text-decoration:none">Essays</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p>${alsoIn(e)}<div class="body">${html}</div>${shareRow(e)}${related}${pager}</article>`,
   }));
 });
 
@@ -421,8 +444,8 @@ fs.writeFileSync(smPath, fs.readFileSync(smPath, 'utf8').replace('</urlset>', `$
       const related = t.more && list.length > 2 ? relatedBlock(relatedT(i, new Set([i - 1, i + 1].filter(j => j >= 0 && j < list.length))), r => `/${lang}/essays/${r.slug}`, t.more) : '';
       fs.writeFileSync(path.join(OUT, lang, 'essays', `${e.slug}.html`), lp({
         title: docTitle(e.title, t.inst), desc: e.summary || e.title, url: `/${lang}/essays/${e.slug}`, type: 'article', image,
-        head: `<meta property="article:published_time" content="${iso(e.date)}">${articleLd({ e, url, lang: t.htmlLang || lang, listUrl: `${SITE}/${lang}/essays`, listName: t.essays, homeUrl: `${SITE}/${lang}/`, homeName: t.home || 'Lost Tribes Institute', image })}`,
-        body: `<article class="essay"><p class="eyebrow"><a href="/${lang}/essays.html" style="text-decoration:none">${t.essays}</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p><div class="body">${html}</div>${share(e)}${related}${pager}</article>`,
+        head: `<meta property="article:published_time" content="${iso(e.date)}">${altLinks(e)}${articleLd({ e, url, lang: t.htmlLang || lang, listUrl: `${SITE}/${lang}/essays`, listName: t.essays, homeUrl: `${SITE}/${lang}/`, homeName: t.home || 'Lost Tribes Institute', image })}`,
+        body: `<article class="essay"><p class="eyebrow"><a href="/${lang}/essays.html" style="text-decoration:none">${t.essays}</a></p><h1>${esc(e.title)}</h1><p class="dateline"><time datetime="${iso(e.date)}">${fmt(e.date)}</time> · ${esc(e.author)}</p>${alsoIn(e)}<div class="body">${html}</div>${share(e)}${related}${pager}</article>`,
       }).replace(/'Link copied'/g, `'${t.copied}'`).replace(/'Copy link'/g, `'${t.copy}'`).replace("'Copy this link:'", `'${t.copyPrompt}'`));
     });
     const sm = path.join(OUT, 'sitemap.xml');
@@ -491,6 +514,14 @@ ${essays.map(e => `- [${e.title}](${SITE}/essays/${e.slug}): ${clip(e.summary ||
     const dl = h.match(/<dl class="terms">([\s\S]*?)<\/dl>/);
     const terms = dl ? [...dl[1].matchAll(/<dt id="([^"]+)">([\s\S]*?)<\/dt>\s*<dd>([\s\S]*?)<\/dd>/g)].map(([, id, n, d]) => ({ '@type': 'DefinedTerm', '@id': `${SITE}/about#${id}`, name: dec(n), description: dec(d), url: `${SITE}/about#${id}` })) : [];
     if (terms.length) fs.writeFileSync(ap, h.replace('</head>', ld({ '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Key terms of the Lost Tribes Institute', url: `${SITE}/about#terms`, publisher: { '@id': ORG['@id'] }, hasDefinedTerm: terms }) + '</head>'));
+  }
+  const vp = path.join(OUT, 'videos.html');
+  if (fs.existsSync(vp)) {
+    const h = fs.readFileSync(vp, 'utf8'), seen = new Set();
+    const vids = [...h.matchAll(/<a class="vid" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})[^"]*"[^>]*>[\s\S]*?<span>([\s\S]*?)<\/span><\/a>/g)]
+      .filter(([, id]) => !seen.has(id) && seen.add(id))
+      .map(([, id, name]) => ({ '@type': 'VideoObject', name: dec(name), url: `https://www.youtube.com/watch?v=${id}`, embedUrl: `https://www.youtube.com/embed/${id}`, thumbnailUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, publisher: { '@id': ORG['@id'] } }));
+    if (vids.length) fs.writeFileSync(vp, h.replace('</head>', ld({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Talks and films from the Lost Tribes Institute', url: `${SITE}/videos`, numberOfItems: vids.length, itemListElement: vids.map((v, i) => ({ '@type': 'ListItem', position: i + 1, item: v })) }) + '</head>'));
   }
   const ep = path.join(ROOT, 'assets', 'entries.json'), hp = path.join(OUT, 'index.html');
   if (fs.existsSync(ep) && fs.existsSync(hp)) { const n = JSON.parse(fs.readFileSync(ep, 'utf8')).length; fs.writeFileSync(hp, fs.readFileSync(hp, 'utf8').replace(/world map of \d+ claims/g, `world map of ${n} claims`).replace(/<b>\d+<\/b><span>ethnic claims mapped<\/span>/, `<b>${n}</b><span>ethnic claims mapped</span>`)); }
