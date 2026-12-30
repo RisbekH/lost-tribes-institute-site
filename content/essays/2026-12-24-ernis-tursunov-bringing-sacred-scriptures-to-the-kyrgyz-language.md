@@ -1,7 +1,7 @@
 ---
 title: "Ernis Tursunov: Bringing Sacred Scriptures to the Kyrgyz Language"
 date: 2026-12-24
-author: Lost Tribes Institute
+author: Richard Hewitt (Risbek)
 summary: "The Kyrgyz poet Ernis Tursunov put both the Quran and the Bible into his mother tongue in the 1990s, and Kyrgyz readers could compare the two for the first time."
 draft: false
 ---
