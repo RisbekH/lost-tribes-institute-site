@@ -22,6 +22,8 @@ Until the mid-1900s a whole village lived under one roof. The longhouses stood o
 
 Then came the mission. The Unevangelised Fields Mission opened a station in 1934. In 1936 converts and evangelists destroyed the carvings and ceremonial gear. Under mission pressure the longhouses were given up in the 1950s and 60s.[^hays] By 2003 more than nine in ten Gogodala called themselves Christian.[^wiki] In the 1970s a revival of the old arts built the Gogodala Cultural Centre at Balimo.[^hays]
 
+Our readers know that this is the epitome of why we discourage religious conversion. Foreign religions, both Christian and Jewish, come in and change the scriptural markers that remained in cultures for thousands of years. We believe in letting God speak through scripture to each nation.
+
 ## Their own story
 
 The old story, as ethnographers set it down, says the first ancestors came in a great canoe from the direction of the Fly River. They wandered for years before they found the Aramia, a land rich in sago, fish and game.[^hays] At LTI many of the ethnic groups we work with record similar wanderings.
