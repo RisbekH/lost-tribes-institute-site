@@ -230,6 +230,24 @@ fs.writeFileSync(path.join(OUT, 'essays.html'), essaysListHtml.replace(/<a class
 // 5. One page per essay
 fs.mkdirSync(path.join(OUT, 'essays'), { recursive: true });
 const relatedEn = relatedIndex(essays);
+// World map ↔ essays: each people on the map lists the essays whose title or summary names it,
+// and each of those essays links back to that people's entry on the map (/map#e-<id>).
+const MAP_TERMS = { native: ['Native Americans?', 'American Indians?'], chart: [], nweu: ['Northwest Europe'], bi: ['British Israel'], solomonic: ['Ethiopia', 'Ethiopian', 'Tabot'], bhi: ['Hebrew Israelites', 'Black Hebrews?'],
+  mounds: ['Mound Builders', 'Hopewell'], persia: ['Persian Jews', 'Iranians?', 'Persia'], wafr: ['Ashanti', 'Ewe', 'Yoruba'], timbuktu: ['Timbuktu'], falashmura: ['Falash Mura'], assyr: ['Assyrian Christians'], kurds: ['Kurds', 'Kurdish', 'Yarsan'],
+  bagrat: ['Bagratids?'], greeks: ['Danaans', 'Spartans'], cauc: ['Mountain Jews', 'Georgian Jews'], bukh: ['Bukharan'], karaim: ['Karaites?'], somali: ['Yibir'], han: ['Han Chinese'], japan: ['Japan', 'Japanese'], korea: ['Korea', 'Koreans?'],
+  andes: ['Andean', 'Bnei Moshe', 'Inca'], brazil: ['Bnei Anusim'], maya: ['Maya'], nahua: ['Nahua', 'Aztecs?'], rasta: ['Rastafari'], kaifeng: ['Kaifeng'] };
+const mapEntries = (() => { const p = path.join(ROOT, 'assets', 'entries.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : []; })();
+const entryEssays = new Map(), essayEntries = new Map();
+for (const m of mapEntries) {
+  const terms = MAP_TERMS[m.id] || String(m.name).split(/[():,&/]| and /).map(x => x.trim().replace(/\s+(Jews|Christians)$/, '')).filter(x => x.length > 2 && !/^(the general claim|jews|christians|tradition)$/i.test(x));
+  if (!terms.length) continue;
+  const rx = new RegExp(`(^|[^\\p{L}])(${terms.map(t => (t.endsWith('?') ? t : t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('|')})(?![\\p{L}])`, 'iu');
+  const hits = essays.filter(e => rx.test(`${e.title} ${e.summary}`)).sort((a, b) => Number(rx.test(b.title)) - Number(rx.test(a.title)) || b.date - a.date).slice(0, 5);
+  if (!hits.length) continue;
+  entryEssays.set(m.id, hits);
+  for (const e of hits) { if (!essayEntries.has(e)) essayEntries.set(e, []); essayEntries.get(e).push(m); }
+}
+const onMap = e => { const ms = (essayEntries.get(e) || []).slice(0, 4); return ms.length ? `<p class="related-more on-map">On the world map: ${ms.map(m => `<a href="/map#e-${m.id}">${esc(m.name)}</a>`).join(' · ')}</p>` : ''; };
 const moreEn = '<p class="related-more">More from the Institute: <a href="/essays">all essays</a> · <a href="/books">books</a> · <a href="/videos">videos</a> · <a href="/map">the world map</a> · <a href="/about">how we weigh the evidence</a></p>';
 essays.forEach((e, i) => {
   const newer = essays[i - 1], older = essays[i + 1];
@@ -238,7 +256,7 @@ essays.forEach((e, i) => {
   const url = `${SITE}/essays/${e.slug}`;
   const image = firstImg(html) || `${SITE}/images/brand/lti-banner.jpg`;
   const skip = new Set([i - 1, i + 1].filter(j => j >= 0 && j < essays.length));
-  const related = relatedBlock(relatedEn(i, skip), r => `/essays/${r.slug}`, 'Keep reading', moreEn);
+  const related = relatedBlock(relatedEn(i, skip), r => `/essays/${r.slug}`, 'Keep reading', onMap(e) + moreEn);
   fs.writeFileSync(path.join(OUT, 'essays', `${e.slug}.html`), page({
     title: docTitle(e.title, 'Lost Tribes Institute'),
     desc: e.summary || e.title,
@@ -556,6 +574,24 @@ ${essays.map(e => `- [${e.title}](${SITE}/essays/${e.slug}): ${clip(e.summary ||
       if (!fs.existsSync(path.join(ROOT, file))) return all;
       const d = when(file); return d ? `<url><loc>${loc}</loc><lastmod>${d}</lastmod></url>` : all;
     }));
+  }
+}
+
+// 6e. World map: each people's entry lists its essays, and /map#e-<id> opens that entry
+{
+  const mp = path.join(OUT, 'map.html');
+  if (fs.existsSync(mp) && entryEssays.size) {
+    let h = fs.readFileSync(mp, 'utf8');
+    const data = Object.fromEntries([...entryEssays].map(([id, list]) => [id, list.map(e => [`/essays/${e.slug}`, e.title])]));
+    const fn = `const ESSAYS_BY=${JSON.stringify(data).replace(/</g, '\\u003c')};const escT=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));function essaysHTML(id){const m=ESSAYS_BY[id];if(!m)return '';return \`<div class="media"><h4>Essays on this site</h4><ul>\${m.map(x=>\`<li><span class="k a">Essay</span><span><a href="\${x[0]}">\${escT(x[1])}</a></span></li>\`).join('')}</ul></div>\`;}\n`;
+    const call = '${mediaHTML(d.id)}</div>`;';
+    if (h.includes(call) && h.includes('function mediaHTML(id){')) {
+      h = h.replace('function mediaHTML(id){', fn + 'function mediaHTML(id){').replace(call, '${mediaHTML(d.id)}${essaysHTML(d.id)}</div>`;');
+      const i = h.lastIndexOf('</script>\n</main>');
+      if (i > -1) h = h.slice(0, i) + "if(/^#e-[\\w-]+$/.test(location.hash)&&document.getElementById(location.hash.slice(1)))setTimeout(()=>jump(location.hash.slice(3)),60);\n" + h.slice(i);
+      fs.writeFileSync(mp, h);
+      console.log(`Map: essays listed under ${entryEssays.size} peoples`);
+    } else console.warn('map.html changed shape; essays not added to map entries');
   }
 }
 
