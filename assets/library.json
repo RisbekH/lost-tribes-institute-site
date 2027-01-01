@@ -106,6 +106,36 @@
   "lang": "en"
  },
  {
+  "author": "Jaap Timmer",
+  "availability": "online",
+  "entries": [
+   "malaita"
+  ],
+  "kind": "book",
+  "note": "Berghahn (ASAO Studies in Pacific Anthropology 16): Michael Maeliau's movement in north Malaita and its belief in descent from ancient Israel.",
+  "publicDomain": false,
+  "title": "Prophetic Histories: Time, Theology, and Theocracy in Solomon Islands",
+  "url": "https://www.berghahnbooks.com/title/TimmerSea",
+  "year": 2025,
+  "id": "book-timmer-prophetic-histories",
+  "lang": "en"
+ },
+ {
+  "author": "Meshach Maetoloa",
+  "availability": "online",
+  "entries": [
+   "malaita"
+  ],
+  "kind": "paper",
+  "note": "In Loeliger and Trompf (eds), New Religious Movements in Melanesia, pp. 120–148; bibliographic entry only.",
+  "publicDomain": false,
+  "title": "The Remnant Church: Two Studies",
+  "url": "https://www.solomonencyclopaedia.net/bib/P00001207.htm",
+  "year": 1985,
+  "id": "paper-maetoloa-the-remnant-church-two-studies",
+  "lang": "en"
+ },
+ {
   "author": "",
   "availability": "online",
   "entries": [
@@ -2563,6 +2593,51 @@
   "url": "https://www.algemeiner.com/2012/03/13/the-new-jews-of-cameroon/",
   "year": 2012,
   "id": "article-starr-the-new-jews-of-cameroon",
+  "lang": "en"
+ },
+ {
+  "author": "Divine Che Neba (recorder)",
+  "availability": "online",
+  "entries": [
+   "cam"
+  ],
+  "kind": "article",
+  "note": "Oral Myths of Cameroon survey: a Bassa elder's account, recorded at Edea, of the creator Nyambe and the pierced rock Ngog Lituba.",
+  "publicDomain": false,
+  "title": "Ngok Lituba and the Tree of Rejuvenation",
+  "url": "https://omc.obta.al.uw.edu.pl/myth-survey/item/438",
+  "year": 2018,
+  "id": "article-omc-ngok-lituba-and-the-tree-of-rejuvenation",
+  "lang": "en"
+ },
+ {
+  "author": "Divine Che Neba (recorder)",
+  "availability": "online",
+  "entries": [
+   "cam"
+  ],
+  "kind": "article",
+  "note": "Oral Myths of Cameroon survey: a Bassa traditional priest's creation account.",
+  "publicDomain": false,
+  "title": "Myth of Creation of the Bassa'a",
+  "url": "https://omc.obta.al.uw.edu.pl/myth-survey/item/445",
+  "year": 2018,
+  "id": "article-omc-myth-of-creation-of-the-bassaa",
+  "lang": "en"
+ },
+ {
+  "author": "Stopblablacam",
+  "availability": "online",
+  "entries": [
+   "cam"
+  ],
+  "kind": "article",
+  "note": "Cameroonian fact-check site on the Bassa legend of flight from Egypt to the cave of Ngog Lituba, quoting a Mbombog priest.",
+  "publicDomain": false,
+  "title": "Bassa'a forefathers might have come from Egypt",
+  "url": "https://www.stopblablacam.com/culture-and-society/1402-431-bassa-a-forefathers-might-have-come-from-egypt",
+  "year": 2017,
+  "id": "article-stopblablacam-bassa-forefathers-egypt",
   "lang": "en"
  },
  {
@@ -5055,6 +5130,36 @@
   "url": "https://www.jewishencyclopedia.com/articles/6134-firkovich-abraham-b-samuel-aben-reshef",
   "year": 1906,
   "id": "article-jewish-encyclopedia-firkovich-abraham",
+  "lang": "en"
+ },
+ {
+  "author": "Zsuzsanna Olach",
+  "availability": "online",
+  "entries": [
+   "karaim"
+  ],
+  "kind": "paper",
+  "note": "Acta Orientalia Vilnensia 13: how the Turkic-speaking Karaim wrote their language in Hebrew letters; about fifty speakers of Trakai Karaim remain.",
+  "publicDomain": false,
+  "title": "Emergence of a New Written Culture: The use of Hebrew script among the Krimchaks and the Karaim",
+  "url": "https://www.zurnalai.vu.lt/acta-orientalia-vilnensia/article/download/10638/8645",
+  "year": 2016,
+  "id": "paper-olach-hebrew-script-krimchaks-and-karaim",
+  "lang": "en"
+ },
+ {
+  "author": "",
+  "availability": "online",
+  "entries": [
+   "karaim"
+  ],
+  "kind": "article",
+  "note": "Self-name, history, census figures from 1783 to 1979, and the move of Crimean Karaite families to Trakai in 1397.",
+  "publicDomain": false,
+  "title": "The Red Book of the Peoples of the Russian Empire: The Karaims",
+  "url": "https://www.eki.ee/books/redbook/karaims.shtml",
+  "year": null,
+  "id": "article-red-book-the-karaims",
   "lang": "en"
  },
  {
@@ -7716,6 +7821,51 @@
   "url": "https://jurnal.uinsu.ac.id/index.php/JISA/article/view/5405",
   "year": 2019,
   "id": "paper-suharyanto-parmalim-worship",
+  "lang": "en"
+ },
+ {
+  "author": "Shigehiro Ikegami",
+  "availability": "online",
+  "entries": [
+   "batak"
+  ],
+  "kind": "paper",
+  "note": "Southeast Asian Studies 34(4): fieldwork on mangongkal holi, the exhumation and reburial of ancestors' bones, the buffalo portions given by kin role, and the rise of concrete family tombs.",
+  "publicDomain": false,
+  "title": "Historical Changes of Toba Batak Reburial Tombs: A Case Study of a Rural Community in the Central Highland of North Sumatra",
+  "url": "https://kyoto-seas.org/pdf/34/4/340404.pdf",
+  "year": 1997,
+  "id": "paper-ikegami-toba-batak-reburial-tombs",
+  "lang": "en"
+ },
+ {
+  "author": "Rismawati",
+  "availability": "online",
+  "entries": [
+   "batak"
+  ],
+  "kind": "paper",
+  "note": "Jurnal Academica (Indonesian): dalihan na tolu, asymmetric cross-cousin marriage, bride-wealth (sinamot) and ulos gifts among the Toba Batak.",
+  "publicDomain": false,
+  "title": "Perkawinan dan Pertukaran Batak Toba (Sebuah Tinjauan Strukturalisme Antropologi)",
+  "url": "https://media.neliti.com/media/publications/28525-ID-perkawinan-dan-pertukaran-batak-toba-sebuah-tinjauan-strukturalisme-antropologi.pdf",
+  "year": 2011,
+  "id": "paper-rismawati-perkawinan-dan-pertukaran-batak-toba",
+  "lang": "en"
+ },
+ {
+  "author": "Roberta Zollo",
+  "availability": "online",
+  "entries": [
+   "batak"
+  ],
+  "kind": "paper",
+  "note": "Manuscript Cultures 14: the pustaha bark books of the Batak datu, their divination, medicine and protective magic.",
+  "publicDomain": false,
+  "title": "The Content of the Batak Written Artefacts",
+  "url": "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc14-2-2.pdf",
+  "year": null,
+  "id": "paper-zollo-content-of-the-batak-written-artefacts",
   "lang": "en"
  },
  {
