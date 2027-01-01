@@ -222,7 +222,7 @@ const essaysListHtml = page({
   title: 'Essays — Lost Tribes Institute',
   desc: 'Short essays from the Lost Tribes Institute on peoples who trace their descent to ancient Israel, newest first.',
   url: '/essays',
-  body: `<p class="eyebrow">Essays</p><h1>Essays</h1><p class="lead">Short pieces from the Institute's ongoing research, newest first. <a href="/essays.xml">Follow by RSS</a>.</p>${essayLangBar('en', 'Essays in other languages')}${essays.length ? `${topicNav()}<div class="es-search" id="es-search"><input type="search" id="es-q" placeholder="Search essays by title, summary or author" aria-label="Search the essays"></div><p class="es-count" id="es-count" role="status">${essays.length} essays</p>` : ''}${list}${essays.length ? `<p class="empty" id="es-none" hidden>No essays match that search.</p>${essaySearchScript}${topicScript()}` : ''}`,
+  body: `<p class="eyebrow">Essays</p><h1>Essays</h1><p class="lead">Short pieces from the Institute's ongoing research, newest first. New here? Start with <a href="/about">About &amp; Method</a>. <a href="/essays.xml">Follow by RSS</a>.</p>${essayLangBar('en', 'Essays in other languages')}${essays.length ? `${topicNav()}<div class="es-search" id="es-search"><input type="search" id="es-q" placeholder="Search essays by title, summary or author" aria-label="Search the essays"></div><p class="es-count" id="es-count" role="status">${essays.length} essays</p>` : ''}${list}${essays.length ? `<p class="empty" id="es-none" hidden>No essays match that search.</p>${essaySearchScript}${topicScript()}` : ''}`,
 });
 // The language drop-down on the English essays list points at each language's essays list, where there is one
 fs.writeFileSync(path.join(OUT, 'essays.html'), essaysListHtml.replace(/<a class="lang" href="\/(ky|ru|es|as|zh|yue)\/"/g, (m, l) => essayCount(l) ? `<a class="lang" href="/${l}/essays.html"` : m));
@@ -563,6 +563,7 @@ ${essays.map(e => `- [${e.title}](${SITE}/essays/${e.slug}): ${clip(e.summary ||
   }
   const ep = path.join(ROOT, 'assets', 'entries.json'), hp = path.join(OUT, 'index.html');
   if (fs.existsSync(ep) && fs.existsSync(hp)) { const n = JSON.parse(fs.readFileSync(ep, 'utf8')).length; fs.writeFileSync(hp, fs.readFileSync(hp, 'utf8').replace(/world map of \d+ claims/g, `world map of ${n} claims`).replace(/<b>\d+<\/b><span>ethnic claims mapped<\/span>/, `<b>${n}</b><span>ethnic claims mapped</span>`)); }
+  { const ap2 = path.join(OUT, 'about.html'), ep2 = path.join(ROOT, 'assets', 'entries.json'); if (fs.existsSync(ap2) && fs.existsSync(ep2)) { const n = JSON.parse(fs.readFileSync(ep2, 'utf8')).length; fs.writeFileSync(ap2, fs.readFileSync(ap2, 'utf8').replace(/with \d+ claims mapped/g, `with ${n} claims mapped`)); } }
   let shallow = true;
   try { shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { cwd: ROOT }).toString().trim() !== 'false'; } catch { }
   const sm = path.join(OUT, 'sitemap.xml');
