@@ -628,6 +628,32 @@ const addNav = d => {
 };
 addNav(OUT);
 
+// Links inside the site point to the clean address each page is indexed under (/map, not /map.html).
+// Only links whose page exists in dist/ are changed; files such as PDFs and the posting screen are left alone.
+{
+  let changed = 0;
+  const fix = d => {
+    for (const name of fs.readdirSync(d)) {
+      const f = path.join(d, name);
+      if (fs.statSync(f).isDirectory()) { if (name !== 'admin') fix(f); continue; }
+      if (!name.endsWith('.html')) continue;
+      const here = path.dirname(f);
+      const html = fs.readFileSync(f, 'utf8');
+      const out = html.replace(/href="((?!https?:|mailto:|\/\/|#)[^"#?]*?)\.html([?#][^"]*)?"/g, (all, p, rest = '') => {
+        let target; try { target = decodeURIComponent(p); } catch { return all; }
+        const file = target.startsWith('/') ? path.join(OUT, target + '.html') : path.join(here, target + '.html');
+        if (!fs.existsSync(file) || /(^|\/)admin\//.test(target)) return all;
+        changed++;
+        const clean = /(^|\/)index$/.test(p) ? p.replace(/index$/, '') || './' : p;
+        return `href="${clean}${rest}"`;
+      });
+      if (out !== html) fs.writeFileSync(f, out);
+    }
+  };
+  fix(OUT);
+  console.log(`Clean addresses: ${changed} links updated`);
+}
+
 if (redirects.length) fs.appendFileSync(path.join(OUT, '_redirects'), redirects.join('\n') + '\n');
 
 console.log(`Built ${essays.length} essay(s) into dist/`);
